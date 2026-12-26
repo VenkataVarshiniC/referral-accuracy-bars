@@ -1,0 +1,10 @@
+policy,cost_per_referral,low,high,fields_automated,staff_checks_per_referral,machine_mistakes_per_referral,automated_readings,mistakes_in_automated_readings
+Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+One 90% bar,21.0227,14.5278,27.9326,1,3.9968e-15,2.61778,972,298
+One 95% bar,21.0227,14.5278,27.9326,1,3.9968e-15,2.61778,972,298
+One 97% bar,18.4133,12.5542,24.6238,0.888889,1,2.31556,864,263
+One 99% bar,16.3728,11.321,21.6765,0.777778,2,2.09333,756,239
+Version 2 separate bars,18.4133,12.5542,24.6238,0.888889,1,2.31556,864,263
+"One bar, chosen fields",18.4133,12.5542,24.6238,0.888889,1,2.31556,864,263
+Quality-aware,14.3769,8.93581,20.3215,0.755556,2.2,1.76944,656,171
+Known scan quality,16.9449,11.607,22.6008,0.82,1.62,2.13111,648,194

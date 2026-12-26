@@ -1,0 +1,91 @@
+case,policy,cost_per_referral,low,high,fields_automated,staff_checks_per_referral,machine_mistakes_per_referral,automated_readings,mistakes_in_automated_readings
+Equal mix of scans,Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+Equal mix of scans,One 90% bar,22.136,15.5981,28.9837,1,-1.19904e-14,2.75926,972,298
+Equal mix of scans,One 95% bar,19.319,13.4611,25.4817,0.888889,1,2.43519,864,263
+Equal mix of scans,One 97% bar,18.0654,12.602,23.8022,0.777778,2,2.24074,756,242
+Equal mix of scans,One 99% bar,6.73677,4.74165,8.9164,0.222222,7,0.583333,216,63
+Equal mix of scans,Version 2 separate bars,18.0654,12.602,23.8022,0.777778,2,2.24074,756,242
+Equal mix of scans,"One bar, chosen fields",16.025,11.3539,20.873,0.666667,3,2.01852,648,218
+Equal mix of scans,Quality-aware,10.3512,6.31557,14.8535,0.490741,4.58333,1.13889,477,123
+Equal mix of scans,Known scan quality,14.3912,10.0558,18.9337,0.666667,3,1.7963,648,194
+"Half clean, 30% moderate, 20% poor",Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+"Half clean, 30% moderate, 20% poor",One 90% bar,21.5409,15.0706,28.4004,1,-3.9968e-15,2.68333,972,298
+"Half clean, 30% moderate, 20% poor",One 95% bar,18.8471,12.9978,25.041,0.888889,1,2.37222,864,263
+"Half clean, 30% moderate, 20% poor",One 97% bar,18.8471,12.9978,25.041,0.888889,1,2.37222,864,263
+"Half clean, 30% moderate, 20% poor",One 99% bar,11.2406,7.86876,14.8386,0.444444,5,1.34444,432,149
+"Half clean, 30% moderate, 20% poor",Version 2 separate bars,18.8471,12.9978,25.041,0.888889,1,2.37222,864,263
+"Half clean, 30% moderate, 20% poor","One bar, chosen fields",18.8471,12.9978,25.041,0.888889,1,2.37222,864,263
+"Half clean, 30% moderate, 20% poor",Quality-aware,13.7848,8.63077,19.4188,0.716049,2.55556,1.68056,656,171
+"Half clean, 30% moderate, 20% poor",Known scan quality,15.6863,10.8197,20.7699,0.744444,2.3,1.96667,648,194
+Only clean scans,Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+Only clean scans,One 90% bar,20.735,14.1992,27.6771,1,0,2.58333,972,298
+Only clean scans,One 95% bar,20.735,14.1992,27.6771,1,0,2.58333,972,298
+Only clean scans,One 97% bar,18.0939,12.2436,24.3162,0.888889,1,2.27778,864,263
+Only clean scans,One 99% bar,18.0939,12.2436,24.3162,0.888889,1,2.27778,864,263
+Only clean scans,Version 2 separate bars,18.0939,12.2436,24.3162,0.888889,1,2.27778,864,263
+Only clean scans,"One bar, chosen fields",18.0939,12.2436,24.3162,0.888889,1,2.27778,864,263
+Only clean scans,Quality-aware,16.8763,10.4874,23.7458,0.805556,1.75,2.05556,558,160
+Only clean scans,Known scan quality,18.0939,12.2436,24.3162,0.888889,1,2.27778,648,194
+Only moderate scans,Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+Only moderate scans,One 90% bar,20.3883,13.7414,27.3585,1,0,2.52778,972,298
+Only moderate scans,One 95% bar,20.3883,13.7414,27.3585,1,0,2.52778,972,298
+Only moderate scans,One 97% bar,16.2346,11.0398,21.6134,0.777778,2,2.05556,756,239
+Only moderate scans,One 99% bar,16.2346,11.0398,21.6134,0.777778,2,2.05556,756,239
+Only moderate scans,Version 2 separate bars,16.2346,11.0398,21.6134,0.777778,2,2.05556,756,239
+Only moderate scans,"One bar, chosen fields",16.2346,11.0398,21.6134,0.777778,2,2.05556,756,239
+Only moderate scans,Quality-aware,16.2346,11.0398,21.6134,0.777778,2,2.05556,756,239
+Only moderate scans,Known scan quality,16.2346,11.0398,21.6134,0.777778,2,2.05556,648,194
+Only poor scans,Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+Only poor scans,One 90% bar,19.9067,14.4885,25.5418,0.777778,2,2.5,756,242
+Only poor scans,One 95% bar,14.9388,10.8135,19.2777,0.555556,4,1.80556,540,173
+Only poor scans,One 97% bar,7.20621,5.11871,9.36871,0.222222,7,0.638889,216,63
+Only poor scans,One 99% bar,7.20621,5.11871,9.36871,0.222222,7,0.638889,216,63
+Only poor scans,Version 2 separate bars,8.84514,6.4751,11.348,0.333333,6,1.05556,324,100
+Only poor scans,"One bar, chosen fields",8.84514,6.4751,11.348,0.333333,6,1.05556,324,100
+Only poor scans,Quality-aware,8.25125,4.43963,12.9965,0.410494,5.30556,0.861111,532,134
+Only poor scans,Known scan quality,8.84514,6.4751,11.348,0.333333,6,1.05556,648,194
+Blanks go to staff,Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+Blanks go to staff,One 90% bar,2.10046,1.21866,3.19006,1,3.9968e-15,2.61778,972,298
+Blanks go to staff,One 95% bar,2.10046,1.21866,3.19006,1,3.9968e-15,2.61778,972,298
+Blanks go to staff,One 97% bar,1.70821,1.18947,2.30021,0.888889,1,2.31556,864,263
+Blanks go to staff,One 99% bar,1.85863,1.34543,2.4423,0.777778,2,2.09333,756,239
+Blanks go to staff,Version 2 separate bars,1.70821,1.18947,2.30021,0.888889,1,2.31556,864,263
+Blanks go to staff,"One bar, chosen fields",1.70821,1.18947,2.30021,0.888889,1,2.31556,864,263
+Blanks go to staff,Quality-aware,1.7883,1.28421,2.36912,0.755556,2.2,1.76944,656,171
+Blanks go to staff,Known scan quality,1.73169,1.20845,2.3223,0.82,1.62,2.13111,648,194
+Optimistic prices,Check everything,1.7895,1.7895,1.7895,0,9,0,0,0
+Optimistic prices,One 90% bar,8.2383,5.69101,10.9611,1,3.9968e-15,2.61778,972,298
+Optimistic prices,One 95% bar,8.2383,5.69101,10.9611,1,3.9968e-15,2.61778,972,298
+Optimistic prices,One 97% bar,7.18932,4.93943,9.58895,0.888889,1,2.31556,864,263
+Optimistic prices,One 99% bar,6.37764,4.45936,8.39355,0.777778,2,2.09333,756,239
+Optimistic prices,Version 2 separate bars,7.18932,4.93943,9.58895,0.888889,1,2.31556,864,263
+Optimistic prices,"One bar, chosen fields",8.2383,5.69101,10.9611,1,3.9968e-15,2.61778,972,298
+Optimistic prices,Quality-aware,6.72962,4.38445,9.27431,0.866667,1.2,2.05778,774,204
+Optimistic prices,Known scan quality,8.00089,5.51795,10.6522,0.973333,0.24,2.54222,864,264
+Pessimistic prices,Check everything,3.0946,3.0946,3.0946,0,9,0,0,0
+Pessimistic prices,One 90% bar,45.9557,31.7229,61.046,1,3.9968e-15,2.61778,972,298
+Pessimistic prices,One 95% bar,45.9557,31.7229,61.046,1,3.9968e-15,2.61778,972,298
+Pessimistic prices,One 97% bar,38.9045,26.473,52.1037,0.888889,1,2.31556,864,263
+Pessimistic prices,One 99% bar,33.8293,23.2409,44.9844,0.777778,2,2.09333,756,239
+Pessimistic prices,Version 2 separate bars,38.9045,26.473,52.1037,0.888889,1,2.31556,864,263
+Pessimistic prices,"One bar, chosen fields",38.9045,26.473,52.1037,0.888889,1,2.31556,864,263
+Pessimistic prices,Quality-aware,28.692,16.6451,41.8802,0.660556,3.055,1.55667,477,123
+Pessimistic prices,Known scan quality,35.3188,24.0199,47.3499,0.811111,1.7,2.09778,612,179
+Seen layouts only,Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+Seen layouts only,One 90% bar,2.81895,0.691366,5.80166,1,6.99441e-15,0.36,432,22
+Seen layouts only,One 95% bar,2.81895,0.691366,5.80166,1,6.99441e-15,0.36,432,22
+Seen layouts only,One 97% bar,1.97624,0.631495,3.92192,0.888889,1,0.24375,384,16
+Seen layouts only,One 99% bar,1.73991,0.902162,2.74848,0.777778,2,0.195,336,14
+Seen layouts only,Version 2 separate bars,1.97624,0.631495,3.92192,0.888889,1,0.24375,384,16
+Seen layouts only,"One bar, chosen fields",1.97624,0.631495,3.92192,0.888889,1,0.24375,384,16
+Seen layouts only,Quality-aware,1.87825,0.572563,3.73269,0.854444,1.31,0.21875,336,11
+Seen layouts only,Known scan quality,1.84531,0.534036,3.7073,0.82,1.62,0.20875,288,9
+Unseen layouts only,Check everything,2.2296,2.2296,2.2296,0,9,0,0,0
+Unseen layouts only,One 90% bar,35.5857,28.3671,42.7367,1,8.99281e-15,4.424,540,276
+Unseen layouts only,One 95% bar,35.5857,28.3671,42.7367,1,8.99281e-15,4.424,540,276
+Unseen layouts only,One 97% bar,31.5629,24.8029,38.0241,0.888889,1,3.973,480,247
+Unseen layouts only,One 99% bar,28.0792,22.5359,33.2056,0.777778,2,3.612,420,225
+Unseen layouts only,Version 2 separate bars,31.5629,24.8029,38.0241,0.888889,1,3.973,480,247
+Unseen layouts only,"One bar, chosen fields",31.5629,24.8029,38.0241,0.888889,1,3.973,480,247
+Unseen layouts only,Quality-aware,24.3758,16.5488,32.2255,0.676444,2.912,3.01,320,160
+Unseen layouts only,Known scan quality,29.0246,22.7977,34.9048,0.82,1.62,3.669,360,185
