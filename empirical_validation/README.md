@@ -2,7 +2,7 @@
 
 Tests Version 2's automation advice against the mistakes of a real extraction pipeline. Read [REPORT.md](REPORT.md) for the findings and [PREREGISTRATION.md](PREREGISTRATION.md) for the rules set in advance. Version 2 in the parent folder is unchanged.
 
-Everything on the forms is fictional. Dollar figures are simulations. This project is not affiliated with Tennr.
+Everything on the forms is fictional. Dollar figures are simulations. Findings describe the simple extraction pipeline tested here. This project is not affiliated with Tennr.
 
 ## Reproduce
 
@@ -25,7 +25,12 @@ python charts.py
 python -m pytest -q tests                   # from the parent folder, `pytest tests` runs the original 40
 ```
 
-I reread 24 held-out images and Tesseract gave identical predictions. Another version may read some characters differently.
+I rebuilt everything from a fresh copy in a new Python environment on the same system. Predictions, results and charts matched exactly for both engines. Only processing times differed. Another version may read some characters differently.
+
+## Corrections before release
+
+- The saved tables in `results/development/` came from an earlier run than the saved development predictions. They were regenerated. For RapidOCR this changed 609 of 648 right readings to 630. For Tesseract only the rounding of confidence scores changed. Policies were always computed from the final predictions, so no held-out result, cost or hypothesis changed.
+- One policy cost in the report was rounded wrongly, $16.95 instead of $16.94.
 
 ## Files
 
@@ -43,4 +48,4 @@ I reread 24 held-out images and Tesseract gave identical predictions. Another ve
 | `outputs/` | Raw OCR words and predictions for each engine |
 | `results/` | Tables, summaries and charts |
 
-FUNSD images and annotations are not included. Dataset: G. Jaume, H. K. Ekenel and J.-P. Thiran, "FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents", 2019.
+FUNSD is licensed for non-commercial, research and educational use, and its images remain under copyright. No FUNSD images, annotations or text are included, only total scores. The MIT license in the parent folder does not cover FUNSD. Dataset: G. Jaume, H. K. Ekenel and J.-P. Thiran, "FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents", 2019.

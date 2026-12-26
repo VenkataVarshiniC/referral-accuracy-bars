@@ -38,7 +38,7 @@ def accuracy():
     ax.set_yticks([])
     ax.set_ylim(0, 125)
     ax.legend(ncol=3, frameon=False, loc="lower right", bbox_to_anchor=(1, 0.93))
-    fig.text(0.02, 0.95, "Unfamiliar label wording hurt far more than poor scans", fontsize=14, weight="bold")
+    fig.text(0.02, 0.95, "Accuracy was lowest where label wording was unfamiliar", fontsize=14, weight="bold")
     fig.text(0.02, 0.895, "Share of field readings that were right, held-out forms, Tesseract. Lines show 95% intervals.", color=SOFT)
     fig.subplots_adjust(top=0.86, left=0.02, right=0.98, bottom=0.13)
     fig.savefig(OUT / "accuracy.png", dpi=160)
@@ -69,7 +69,7 @@ def costs():
         ax.xaxis.set_major_formatter(lambda v, _: f"${v:g}")
         ax.grid(axis="x", color=GRID, lw=0.8)
         ax.set_axisbelow(True)
-    fig.text(0.02, 0.94, "Automation only looks affordable if blanks are caught", fontsize=14, weight="bold")
+    fig.text(0.02, 0.94, "Modeled cost depended heavily on how blanks are handled", fontsize=14, weight="bold")
     fig.text(0.02, 0.88, "Modeled cost per referral, 95% intervals. The two panels use different scales.", color=SOFT)
     fig.subplots_adjust(top=0.72, left=0.13, right=0.98, bottom=0.09, wspace=0.07)
     fig.savefig(OUT / "policy_costs.png", dpi=160)
@@ -78,7 +78,7 @@ def costs():
 def examples():
     m = pd.read_csv(HERE / "data/manifest_held_out.csv").set_index(["referral", "condition"]).image
     r = pd.read_csv(R / "readings.csv", dtype=str, keep_default_na=False).set_index(["referral", "condition", "field"])
-    cases = [("T22", "clean", "practitioner", (850, 180, 1640, 720), "Unfamiliar wording: the value is legible but its label is not known"),
+    cases = [("T22", "clean", "practitioner", (850, 180, 1640, 720), "Unfamiliar wording: the label is not in the extractor's list"),
              ("T01", "clean", "item", (100, 60, 1200, 812), "Wrong place: the title was mistaken for a label"),
              ("T23", "poor", "order_date", (850, 180, 1640, 720), "Misread character: 2026 became 2626 on a fax")]
     fig, axes = plt.subplots(1, 3, figsize=(11, 4.4))

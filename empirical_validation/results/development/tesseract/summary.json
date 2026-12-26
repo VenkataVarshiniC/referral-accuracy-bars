@@ -2,9 +2,9 @@
  "images": 72,
  "failed_images": 0,
  "median_seconds": {
-  "clean": 0.54,
-  "moderate": 0.81,
-  "poor": 0.53
+  "clean": 1.2,
+  "moderate": 1.67,
+  "poor": 0.95
  },
  "tests": {
   "H1": {

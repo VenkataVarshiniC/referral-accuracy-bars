@@ -1,10 +1,10 @@
 # What happens to the policy advice when real extraction errors replace assumed ones?
 
-**Short answer.** Version 2 assumed every field is read right 90% to 99.9% of the time. A real extraction pipeline did reach 95% on form layouts it had been built on. On layouts it had never seen, accuracy fell to 49%. The cause was unfamiliar label wording, not poor scans.
+**Short answer.** Version 2 assumed every field is read right 90% to 99.9% of the time. A real extraction pipeline did reach 95% on form layouts it had been built on. On layouts it had never seen, accuracy fell to 49%. Most of the lost accuracy was on labels whose wording the extractor had not seen. Poor scans were associated with a smaller drop.
 
-Every policy that automated fields passed its accuracy check on development forms, then failed on new ones. Under Version 2's cost rules, one 97% bar would cost **$18.41** per referral (95% interval $12.55 to $24.62), against **$2.23** for staff checking everything.
+Fields were automated when their observed accuracy on 24 development referrals met the bar. That is not statistical proof that they meet it. On held-out forms, none of those fields reached 90%. Under Version 2's cost rules, one 97% bar would cost **$18.41** per referral (95% interval $12.55 to $24.62), against **$2.23** for staff checking everything.
 
-The result turns on how blanks are handled. 89% of the mistakes were blanks, which staff can see. If blanks go to staff instead of counting as hidden mistakes, the same 97% bar costs **$1.71** ($1.19 to $2.30).
+The modeled cost depends heavily on how blanks are handled. 89% of the mistakes were blanks, which staff can see. If blanks go to staff instead of counting as hidden mistakes, the same 97% bar costs **$1.71** ($1.19 to $2.30).
 
 These costs are simulations. They combine measured extraction errors with made-up prices, and they depend on how many unfamiliar forms I chose to include.
 
@@ -23,7 +23,7 @@ This is an independent project. It is not affiliated with or endorsed by Tennr. 
 - 60 fictional referrals, each with a clean, moderate and poor (fax) scan: 180 images and nine text fields.
 - 24 referrals on four layouts were used to build the extractor.
 - 36 were held out: 16 on those same four layouts, and 20 on four new layouts. About half the labels on the new layouts used wording the extractor had never seen, such as "Prescriber" for "Ordering physician".
-- The hypotheses, scoring rules, extractor and policies were committed before the held-out forms were generated. The held-out forms were run once. No image failed to process.
+- The hypotheses, scoring rules, extractor and policies were committed before the held-out forms were generated. The held-out forms were run once for the results. A later rebuild, to check that the results could be reproduced, gave the same predictions. No image failed to process.
 
 Results below are for Tesseract, the main engine. RapidOCR gave the same overall picture.
 
@@ -39,8 +39,11 @@ Results below are for Tesseract, the main engine. RapidOCR gave the same overall
 | New layouts, familiar wording | 234 of 255 | 91.8% | 85.6% to 96.4% |
 | New layouts, unfamiliar wording | 30 of 285 | 10.5% | 5.4% to 16.9% |
 
-- **The new layouts themselves were not the main problem.** With familiar wording, accuracy on them was 92%.
-- **Scan quality mattered less.** Accuracy was 71.3% on clean, 71.9% on moderate and 64.8% on poor scans (324 readings each).
+Wording was assigned at random for each label on the new layouts, but only this extractor, with its fixed list of wording, was tested. The gap describes this pipeline. It is not an estimate for other systems.
+
+- **Familiar wording on new layouts:** accuracy was 92%, close to the 95% on development layouts.
+- **Unfamiliar wording:** accuracy was 11%. Of the 30 right readings, 6 were fields with nothing printed that were correctly left blank.
+- **Scan quality:** the difference was smaller. Accuracy was 71.3% on clean, 71.9% on moderate and 64.8% on poor scans (324 readings each).
 - **RapidOCR** got 656 of 972 right (67.5%), with 416 of 432 on familiar layouts and 240 of 540 on new ones.
 - **Exact matches** were 671 of 972, so the matching rules changed little.
 
@@ -58,7 +61,7 @@ Results below are for Tesseract, the main engine. RapidOCR gave the same overall
 | Quantity | 67 | 62.0% | 12 |
 | Practitioner | 59 | 54.6% | 14 |
 
-Practitioner is last partly because it happened to draw unfamiliar wording most often. This table should not be read as a ranking of which fields are hard. Results for each field and scan are in `results/held_out/`.
+Practitioner had the lowest accuracy and also drew unfamiliar wording most often. The study cannot separate the two, so this is not a ranking of which fields are hard. Results for each field and scan are in `results/held_out/`.
 
 ## Whole referrals
 
@@ -68,32 +71,32 @@ Practitioner is last partly because it happened to draw unfamiliar wording most 
 | Moderate | 14 of 36 (39%) | 4.9% |
 | Poor | 6 of 36 (17%) | 1.8% |
 
-Errors look heavily clustered, but a follow-up check shows why. Every complete referral was on a familiar layout, and none of the 60 scans on new layouts was complete. Within familiar layouts, observed and expected results were close: 75% against 67% on clean scans, 88% against 88% on moderate, and 38% against 39% on poor.
+Errors look heavily clustered. A follow-up check, not registered in advance, shows where. Every complete referral was on a familiar layout, and none of the 60 scans on new layouts was complete. Within familiar layouts, observed and expected results were close: 75% against 67% on clean scans, 88% against 88% on moderate, and 38% against 39% on poor.
 
-So errors gathered in **unfamiliar forms**, not in **poor scans**. This matters for Version 2's finding that ten fields at 95% leave about 40 in 100 referrals with a mistake. That figure assumes unrelated errors. It held up roughly for familiar forms, but an average taken over familiar and unfamiliar forms together describes neither.
+In this study, errors were concentrated in **forms from new layouts**, with no clear clustering within familiar layouts, including on poor scans. With 16 familiar-layout referrals, modest clustering could be missed. This matters for Version 2's finding that ten fields at 95% leave about 40 in 100 referrals with a mistake. That figure assumes unrelated errors. It held up roughly for familiar forms, but an average taken over familiar and unfamiliar forms together describes neither.
 
-## Why mistakes happened
+## What the mistakes looked like
 
-298 of 972 held-out readings were wrong.
+298 of 972 held-out readings were wrong. Each was sorted by what was observed, using fixed rules in `explore.py`.
 
-| Cause | Mistakes | Printed value was in the OCR text |
+| Pattern | Mistakes | Printed value appeared in the OCR text |
 |---|---|---|
-| Label wording not known, left blank | 243 | 222 |
+| Label wording not in the extractor's list, left blank | 243 | 222 |
 | Label or value not found, left blank | 21 | 18 |
 | Text taken from the wrong place | 19 | 16 |
 | Characters misread or value cut short | 15 | 0 |
 
-In 256 of 298 mistakes, OCR had read the value correctly. The pipeline could not tell what the value was for. All 36 readings where nothing was printed were correctly left blank.
+In 256 of 298 mistakes, the printed value appeared somewhere in the OCR text. This suggests that finding the right value was the more common difficulty, not reading it. The check ignores position, so a short value such as a quantity could match by chance. 41 of the 256 are quantities. All 36 readings where nothing was printed were correctly left blank.
 
 ![Three failure examples](results/charts/failure_examples.png)
 
-**OCR confidence** did not work as a probability of being right. Among values Tesseract filled in, those with confidence under 0.60 were right 16 times in 18, and those above 0.95 were right 385 times in 401. It says nothing about a label the extractor failed to recognise.
+**OCR confidence** did not work as a probability of being right. Among values Tesseract filled in, those with confidence under 0.60 were right 16 times in 18, and those above 0.95 were right 385 times in 401. A blank has no confidence score, so this check does not cover values the extractor failed to find.
 
-**Signature check (exploratory).** The check looks for ink beside a signature label. Where it found the label, it was right on all 75 scans. It could not find the label on 33 of 108 scans, 21 signed and 12 unsigned, all because of unfamiliar wording. No signed form was called unsigned and no unsigned form was called signed. The marks were drawn by my own code, so this says little about real signatures and nothing about whether one is genuine.
+**Signature check (exploratory).** The check looks for ink beside a signature label. Where it found the label, it was right on all 75 scans. It did not find the label on 33 of 108 scans, 21 signed and 12 unsigned. All 33 used wording that was not in its list. No signed form was called unsigned and no unsigned form was called signed. The marks were drawn by my own code, so this says little about real signatures and nothing about whether one is genuine.
 
 ## Policies
 
-Fields were chosen using development forms, then costed on held-out forms. Prices are Version 2's baseline. Scans are weighted 70% clean, 22% moderate and 8% poor, which is also an assumption.
+Fields were chosen using development forms, then costed on held-out forms. A field met a bar when its **observed** development accuracy, weighted to the scan mix, was at or above it. No lower confidence bound was required. With only 24 development referrals, even a field that was right every time would have a one-sided 95% lower bound of about 88%, so no field was shown to meet 90% or higher. Prices are Version 2's baseline. Scans are weighted 70% clean, 22% moderate and 8% poor, which is also an assumption.
 
 | Policy | Cost per referral | 95% interval | Fields automated | Staff checks per referral | Mistakes in automated readings |
 |---|---|---|---|---|---|
@@ -105,13 +108,13 @@ Fields were chosen using development forms, then costed on held-out forms. Price
 | Version 2's separate bars | $18.41 | $12.55 to $24.62 | 89% | 1.0 | 263 of 864 |
 | One bar, chosen fields | $18.41 | $12.55 to $24.62 | 89% | 1.0 | 263 of 864 |
 | Quality-aware | $14.38 | $8.94 to $20.32 | 76% | 2.2 | 171 of 656 |
-| Known scan quality (upper limit) | $16.95 | $11.61 to $22.60 | 82% | 1.6 | 194 of 648 |
+| Known scan quality (upper limit) | $16.94 | $11.61 to $22.60 | 82% | 1.6 | 194 of 648 |
 
 ![Policy costs under two rules for blanks](results/charts/policy_costs.png)
 
-- **A high bar did not help.** On development forms, eight of nine fields met 97% and seven met 99%. None reached 90% on the held-out forms. The bar was checked on forms like the ones the extractor was built on.
+- **Passing a bar on development forms did not carry over.** Eight of nine fields had observed development accuracy of at least 97%, and seven had at least 99%. None reached 90% on the held-out forms. The bars were checked on the same forms the extractor was built on.
 - **Separate bars made no difference.** Version 2's separate bars and the single 97% bar automated the same eight fields, so the saving was zero.
-- **Blanks decide the outcome.** With blanks sent to staff, the 97% bar cost $0.52 less than checking everything, but the interval runs from $0.07 more to $1.04 less. That is not settled.
+- **The treatment of blanks changed the ranking.** With blanks sent to staff, the 97% bar cost $0.52 less than checking everything, but the interval runs from $0.07 more to $1.04 less. That is not settled.
 - **On familiar layouts alone,** the 97% bar cost $1.98 ($0.63 to $3.92), too uncertain to separate from $2.23.
 - **Other prices and scan mixes** did not change the order. Under the main rule, checking everything stayed cheapest in all seven alternatives. RapidOCR agreed.
 
@@ -129,15 +132,34 @@ Accuracies here are weighted to the 70/22/8 scan mix.
 
 | Hypothesis | Result | Estimate | What it really means |
 |---|---|---|---|
-| H1 Poor scans are less accurate | Supported | 6.5 points lower than clean (3.4 to 9.9) | Expected, and small next to the wording effect |
-| H2 Errors differ by field | Supported | adjusted p = 0.0005 | Partly due to which fields drew unfamiliar wording |
-| H3 Errors cluster in documents | Passed its test, but not for the reason stated | 34 points above independence on moderate scans (21 to 44) | They cluster in unfamiliar forms. Within familiar layouts there was no clear clustering |
-| H4 Quality-aware review is cheaper | Passed with Tesseract, not RapidOCR | $4.04 saved ($1.34 to $7.54) | Still cost over six times as much as checking everything, and the gain disappears if blanks go to staff |
+| H1 Poor scans are less accurate | Supported | 6.5 points lower than clean (3.4 to 9.9) | Expected by design. The drop was smaller than the gap between familiar and unfamiliar wording |
+| H2 Errors differ by field | Supported | adjusted p = 0.0005 | Unfamiliar wording was not spread evenly across fields, so this does not show that some fields are harder in general |
+| H3 Errors cluster in documents | Supported by the registered test | 34 points above independence on moderate scans (21 to 44) | The follow-up check found the clustering between familiar and new layouts, not within familiar ones. This does not show that poor scans were the source |
+| H4 Quality-aware review is cheaper | Supported with Tesseract, the main engine. Not with RapidOCR | $4.04 saved ($1.34 to $7.54) | Still cost over six times as much as checking everything, and the gain disappears if blanks go to staff |
 | H5 Version 2's advice changes | Inconclusive | $0.00 | Development data also picked the 97% bar, so the test compared that policy with itself |
 
-H5 was badly designed. I should have compared the 97% bar with checking everything. That comparison is clear in the policy table, but it was not the registered test.
+H5 stays as registered, and its result is inconclusive. The test could only find a change if development data picked a different policy, and it did not. The policy table shows how the 97% bar compares with checking everything, but that comparison was not registered and does not change the H5 result.
 
-H4 also needs care. The confidence cut-off sent 16 of 36 poor scans to staff, but also 12 of the 15 scans on one new layout. Some of its gain came from catching an unfamiliar form by luck.
+H4 also needs care. The confidence cut-off sent 16 of 36 poor scans to staff, but also 12 of the 15 scans on one new layout. So its gain cannot be credited to scan quality alone.
+
+## How uncertainty was measured
+
+| Item | Method |
+|---|---|
+| Accuracy, whole-referral, cost and cost-difference intervals | Percentile bootstrap: the 2.5th and 97.5th percentiles of 10,000 resamples |
+| What is resampled | Whole referrals. A referral's three scans and nine fields always stay together, so its 27 readings are never treated as independent |
+| Random seed | 77 (`seeds.statistics` in `config.json`), NumPy's default generator |
+| Comparisons (H1, H4, H5) | Paired within each referral |
+| p-values for H1, H3, H4 and H5 | Twice the smaller share of resamples on either side of zero. The smallest possible value is 0.0002 |
+| H2 | 10,000 shuffles of the field labels, done separately within each scan |
+| Five hypotheses | Holm's adjustment |
+| One field in one scan condition (`accuracy_by_field.csv`) | Exact Clopper-Pearson interval. Each referral appears once |
+| Development qualification rates | 2,000 resamples of the 24 development referrals, seed 78 |
+| FUNSD | 10,000 resamples of whole forms, seed 77 |
+
+**Shared layouts.** The registered unit is the referral. Several referrals share each layout and tend to succeed or fail together, so these intervals are likely too narrow for claims about other layouts. H1 was also resampled by layout, giving 3.2 to 10.3 points.
+
+**Development choices.** The automated fields and the confidence cut-off are held fixed. The intervals do not include the uncertainty in choosing them from 24 referrals.
 
 ## Outside check: FUNSD
 
@@ -150,23 +172,23 @@ H4 also needs care. The confidence cut-off sent 16 of 36 poor scans to staff, bu
 | Right answer returned, exact | 143 of 489 (29%) | 162 of 489 (33%) |
 | Right answer returned, close | 195 of 489 (40%) | 190 of 489 (39%) |
 
-It points the same way on forms I did not design: reading words was easier than connecting them. It also shows that knowing the wording is not enough on real layouts, so the 92% above is probably optimistic. FUNSD's forms are old tobacco industry documents, and its annotations [contain known errors](https://arxiv.org/pdf/2010.05322).
+On these forms too, this pipeline read most words but returned far fewer correct answers. Exact answers were scarce even when it was given the question's wording, so the 92% above should not be expected to carry over to real layouts. FUNSD's forms are old tobacco industry documents, and its annotations [contain known errors](https://arxiv.org/pdf/2010.05322).
 
-## What this changes
+## What this suggests
 
-1. **Version 2's advice depends on where accuracy was measured.** One 97% bar may still be reasonable, but only if the accuracy comes from the kinds of forms that will arrive.
-2. **Check accuracy by sender or form type, not only by field.** A field average hid the difference between 95% and 49%.
-3. **Send blanks to staff.** In this study that mattered far more than which bar was chosen.
-4. **Unfamiliar forms are a better reason for review than poor scans.** A useful next rule would flag forms with labels the system does not recognise.
+These points apply to the pipeline and forms tested here. They are not advice about any company's product.
 
-These are suggestions from a small experiment, not advice about any company's product.
+1. **For this pipeline, accuracy on development forms was a poor guide to new forms.** Version 2's 97% bar depends on accuracy measured on the kinds of forms that will arrive.
+2. **Accuracy by form type was more informative than accuracy by field alone.** The overall average hid the difference between 95% and 49%.
+3. **The rule for blanks changed the modeled cost more than the choice of bar did.** Sending blanks to staff is worth testing before fine-tuning bars.
+4. **For this pipeline, unfamiliar wording went with more mistakes than poor scans did.** A different extractor, or worse scans, could reverse that.
 
 ## Limits
 
 - **I chose the share of unfamiliar wording.** Half the labels on new layouts were new, and over half the held-out forms were new layouts. A different share would move the $18.41 a lot. The direction is informative, but the size is not a forecast.
 - **One author made the forms and the extractor.** I wrote the layouts first and held four back, but I knew what they looked like.
-- **The extractor is basic.** It uses a fixed list of label wording. A modern document model would probably handle "Prescriber" without trouble.
-- **The sample is small.** There are 36 held-out referrals and eight layouts. No field can be shown to meet 97% or 99% from this.
+- **The extractor is basic.** It uses a fixed list of label wording. Other kinds of extraction system were not tested, so nothing here says how they would perform.
+- **The sample is small.** There are 36 held-out referrals and eight layouts. The intervals do not fully reflect that referrals share layouts. No field can be shown to meet 97% or 99% from this.
 - **The forms are tidy.** They have no handwriting, stamps, multiple pages or crossed-out text.
 - **Prices are still assumptions.** The study tested none of them.
 
@@ -180,4 +202,4 @@ These are suggestions from a small experiment, not advice about any company's pr
 
 ## How the project got here
 
-Version 1 costed ten fields and set bars from made-up accuracies. Version 2 corrected the cost formula and found that separate bars saved only 2.1 cents. Its largest limit was that nothing had been measured. This study measured one part, extraction errors, and found that the choice between bars matters less than whether the accuracy behind the bar applies to the next form.
+Version 1 costed ten fields and set bars from made-up accuracies. Version 2 corrected the cost formula and found that separate bars saved only 2.1 cents. Its largest limit was that nothing had been measured. This study measured one part, extraction errors, and found that, for this pipeline, accuracy measured on familiar forms did not carry over to new ones.
