@@ -1,0 +1,649 @@
+referral,layout,condition,image,field,label,new_wording,printed,predicted,outcome,confidence
+D01,A,clean,0815d0747705.png,patient_name,Name of patient,False,Maya Lindqvist,Maya Lindqvist,correct value,0.93
+D01,A,clean,0815d0747705.png,date_of_birth,Birth date,False,06/08/1979,06/08/1979,correct value,0.96
+D01,A,clean,0815d0747705.png,member_id,Member ID,False,GHG-7763358,GHG-7763358,correct value,0.88
+D01,A,clean,0815d0747705.png,payer,Insurance,False,,,correct blank,
+D01,A,clean,0815d0747705.png,practitioner,Ordering physician,False,Dr. Ben Owens,Dr. Ben Owens,correct value,0.96
+D01,A,clean,0815d0747705.png,order_date,Date of order,False,11/15/2026,11/15/2026,correct value,0.96
+D01,A,clean,0815d0747705.png,item,Equipment,False,Heated humidifier,Heated humidifier,correct value,0.96
+D01,A,clean,0815d0747705.png,quantity,Qty,False,12,12,correct value,0.96
+D01,A,clean,0815d0747705.png,diagnosis_code,Dx code,False,R66.9,R66.9,correct value,0.93
+D01,A,moderate,84502de8efa7.jpg,patient_name,Name of patient,False,Maya Lindqvist,Maya Lindqvist,correct value,0.95
+D01,A,moderate,84502de8efa7.jpg,date_of_birth,Birth date,False,06/08/1979,06/08/1979,correct value,0.96
+D01,A,moderate,84502de8efa7.jpg,member_id,Member ID,False,GHG-7763358,GHG-7763358,correct value,0.92
+D01,A,moderate,84502de8efa7.jpg,payer,Insurance,False,,,correct blank,
+D01,A,moderate,84502de8efa7.jpg,practitioner,Ordering physician,False,Dr. Ben Owens,Dr. Ben Owens,correct value,0.96
+D01,A,moderate,84502de8efa7.jpg,order_date,Date of order,False,11/15/2026,11/15/2026,correct value,0.96
+D01,A,moderate,84502de8efa7.jpg,item,Equipment,False,Heated humidifier,Heated humidifier,correct value,0.96
+D01,A,moderate,84502de8efa7.jpg,quantity,Qty,False,12,12,correct value,0.96
+D01,A,moderate,84502de8efa7.jpg,diagnosis_code,Dx code,False,R66.9,R66.9,correct value,0.92
+D01,A,poor,cc09a6bc79d6.png,patient_name,Name of patient,False,Maya Lindqvist,Maya Lindqvist,correct value,0.92
+D01,A,poor,cc09a6bc79d6.png,date_of_birth,Birth date,False,06/08/1979,06/08/1979,correct value,0.96
+D01,A,poor,cc09a6bc79d6.png,member_id,Member ID,False,GHG-7763358,GHG-7763358,correct value,0.91
+D01,A,poor,cc09a6bc79d6.png,payer,Insurance,False,,,correct blank,
+D01,A,poor,cc09a6bc79d6.png,practitioner,Ordering physician,False,Dr. Ben Owens,Or. Ben Owens,wrong value,0.953333
+D01,A,poor,cc09a6bc79d6.png,order_date,Date of order,False,11/15/2026,11/15/2026,correct value,0.96
+D01,A,poor,cc09a6bc79d6.png,item,Equipment,False,Heated humidifier,Heated humidifier,correct value,0.955
+D01,A,poor,cc09a6bc79d6.png,quantity,Qty,False,12,12,correct value,0.96
+D01,A,poor,cc09a6bc79d6.png,diagnosis_code,Dx code,False,R66.9,R66.9,correct value,0.92
+D02,A,clean,1851cbb2abb1.png,patient_name,Patient,False,"Kowalski, Marcus","Kowalski, Marcus",correct value,0.96
+D02,A,clean,1851cbb2abb1.png,date_of_birth,Date of birth,False,08-27-1937,08-27-1937,correct value,0.96
+D02,A,clean,1851cbb2abb1.png,member_id,Policy number,False,0143-43426,0143-43426,correct value,0.95
+D02,A,clean,1851cbb2abb1.png,payer,Payer,False,Summit Valley Insurance,Summit Valley Insurance,correct value,0.956667
+D02,A,clean,1851cbb2abb1.png,practitioner,Referring provider,False,"Omar Brown, MD","Omar Brown, MD",correct value,0.956667
+D02,A,clean,1851cbb2abb1.png,order_date,Order date,False,,,correct blank,
+D02,A,clean,1851cbb2abb1.png,item,Equipment,False,Oxygen concentrator,Oxygen concentrator,correct value,0.96
+D02,A,clean,1851cbb2abb1.png,quantity,Quantity,False,10,10,correct value,0.96
+D02,A,clean,1851cbb2abb1.png,diagnosis_code,ICD-10 code,False,R26.70,R26.70,correct value,0.92
+D02,A,moderate,783c1f22ce83.jpg,patient_name,Patient,False,"Kowalski, Marcus","Kowalski, Marcus",correct value,0.955
+D02,A,moderate,783c1f22ce83.jpg,date_of_birth,Date of birth,False,08-27-1937,08-27-1937,correct value,0.95
+D02,A,moderate,783c1f22ce83.jpg,member_id,Policy number,False,0143-43426,0143-43426,correct value,0.95
+D02,A,moderate,783c1f22ce83.jpg,payer,Payer,False,Summit Valley Insurance,Summit Valley Insurance,correct value,0.96
+D02,A,moderate,783c1f22ce83.jpg,practitioner,Referring provider,False,"Omar Brown, MD","Omar Brown, MD",correct value,0.96
+D02,A,moderate,783c1f22ce83.jpg,order_date,Order date,False,,,correct blank,
+D02,A,moderate,783c1f22ce83.jpg,item,Equipment,False,Oxygen concentrator,Oxygen concentrator,correct value,0.96
+D02,A,moderate,783c1f22ce83.jpg,quantity,Quantity,False,10,10,correct value,0.96
+D02,A,moderate,783c1f22ce83.jpg,diagnosis_code,ICD-10 code,False,R26.70,R26.70,correct value,0.91
+D02,A,poor,0919dc0a6ac7.png,patient_name,Patient,False,"Kowalski, Marcus","Kowalski, Marcus",correct value,0.96
+D02,A,poor,0919dc0a6ac7.png,date_of_birth,Date of birth,False,08-27-1937,08-27-1937,correct value,0.94
+D02,A,poor,0919dc0a6ac7.png,member_id,Policy number,False,0143-43426,0143-43426,correct value,0.95
+D02,A,poor,0919dc0a6ac7.png,payer,Payer,False,Summit Valley Insurance,Summit Valley Insurance,correct value,0.956667
+D02,A,poor,0919dc0a6ac7.png,practitioner,Referring provider,False,"Omar Brown, MD","Omar Brown, MD",correct value,0.96
+D02,A,poor,0919dc0a6ac7.png,order_date,Order date,False,,,correct blank,
+D02,A,poor,0919dc0a6ac7.png,item,Equipment,False,Oxygen concentrator,Oxygen concentrator,correct value,0.96
+D02,A,poor,0919dc0a6ac7.png,quantity,Quantity,False,10,10,correct value,0.95
+D02,A,poor,0919dc0a6ac7.png,diagnosis_code,ICD-10 code,False,R26.70,R26.70,correct value,0.91
+D03,A,clean,81bb57a33eda.png,patient_name,Name of patient,False,Leo Turner,Leo Turner,correct value,0.96
+D03,A,clean,81bb57a33eda.png,date_of_birth,Birth date,False,10/03/1956,10/03/1956,correct value,0.96
+D03,A,clean,81bb57a33eda.png,member_id,Member ID,False,RKE-4738382,RKE-4738382,correct value,0.92
+D03,A,clean,81bb57a33eda.png,payer,Insurance,False,Northfield Health,Northfield Health,correct value,0.96
+D03,A,clean,81bb57a33eda.png,practitioner,Referring provider,False,Dr. Dev Hughes,Dr. Dev Hughes,correct value,0.96
+D03,A,clean,81bb57a33eda.png,order_date,Date ordered,False,09/02/2026,09/02/2026,correct value,0.96
+D03,A,clean,81bb57a33eda.png,item,Item,False,Pressure relief mattress,Pressure relief mattress,correct value,0.96
+D03,A,clean,81bb57a33eda.png,quantity,Quantity,False,9,9,correct value,0.96
+D03,A,clean,81bb57a33eda.png,diagnosis_code,Diagnosis code,False,C82.4,C82.4,correct value,0.89
+D03,A,moderate,2dc27d399056.jpg,patient_name,Name of patient,False,Leo Turner,Leo Turner,correct value,0.925
+D03,A,moderate,2dc27d399056.jpg,date_of_birth,Birth date,False,10/03/1956,10/03/1956,correct value,0.96
+D03,A,moderate,2dc27d399056.jpg,member_id,Member ID,False,RKE-4738382,RKE-4738382,correct value,0.92
+D03,A,moderate,2dc27d399056.jpg,payer,Insurance,False,Northfield Health,Northfield Health,correct value,0.96
+D03,A,moderate,2dc27d399056.jpg,practitioner,Referring provider,False,Dr. Dev Hughes,Dr. Dev Hughes,correct value,0.956667
+D03,A,moderate,2dc27d399056.jpg,order_date,Date ordered,False,09/02/2026,09/02/2026,correct value,0.96
+D03,A,moderate,2dc27d399056.jpg,item,Item,False,Pressure relief mattress,Pressure relief mattress,correct value,0.96
+D03,A,moderate,2dc27d399056.jpg,quantity,Quantity,False,9,9,correct value,0.95
+D03,A,moderate,2dc27d399056.jpg,diagnosis_code,Diagnosis code,False,C82.4,C82.4,correct value,0.9
+D03,A,poor,16214876f579.png,patient_name,Name of patient,False,Leo Turner,Leo Turner,correct value,0.96
+D03,A,poor,16214876f579.png,date_of_birth,Birth date,False,10/03/1956,10/03. 1956,correct value,0.385
+D03,A,poor,16214876f579.png,member_id,Member ID,False,RKE-4738382,RKE-4738382,correct value,0.92
+D03,A,poor,16214876f579.png,payer,Insurance,False,Northfield Health,Northfield Health,correct value,0.955
+D03,A,poor,16214876f579.png,practitioner,Referring provider,False,Dr. Dev Hughes,Dr. Dev Hughes,correct value,0.956667
+D03,A,poor,16214876f579.png,order_date,Date ordered,False,09/02/2026,09/02/2026,correct value,0.96
+D03,A,poor,16214876f579.png,item,Item,False,Pressure relief mattress,,missed value,
+D03,A,poor,16214876f579.png,quantity,Quantity,False,9,9,correct value,0.93
+D03,A,poor,16214876f579.png,diagnosis_code,Diagnosis code,False,C82.4,C82.4,correct value,0.82
+D04,A,clean,5bf5b9188180.png,patient_name,Patient name,False,Harriet Young,Harriet Young,correct value,0.95
+D04,A,clean,5bf5b9188180.png,date_of_birth,DOB,False,"Sep 21, 1974","Sep 21, 1974",correct value,0.953333
+D04,A,clean,5bf5b9188180.png,member_id,Policy number,False,0547-96901,0547-96901,correct value,0.96
+D04,A,clean,5bf5b9188180.png,payer,Payer,False,Atlas Family Coverage,Atlas Family Coverage,correct value,0.96
+D04,A,clean,5bf5b9188180.png,practitioner,Ordering practitioner,False,Dr. Priya Brown,Dr. Priya Brown,correct value,0.96
+D04,A,clean,5bf5b9188180.png,order_date,Date of order,False,"Aug 09, 2026","Aug 09, 2026",correct value,0.96
+D04,A,clean,5bf5b9188180.png,item,Item ordered,False,Lightweight manual wheelchair,Lightweight manual wheelchair,correct value,0.956667
+D04,A,clean,5bf5b9188180.png,quantity,Qty,False,1,1,correct value,0.95
+D04,A,clean,5bf5b9188180.png,diagnosis_code,Diagnosis code,False,M76.01,M76.01,correct value,0.87
+D04,A,moderate,998a43321b85.jpg,patient_name,Patient name,False,Harriet Young,Harriet Young,correct value,0.96
+D04,A,moderate,998a43321b85.jpg,date_of_birth,DOB,False,"Sep 21, 1974","Sep 21, 1974",correct value,0.956667
+D04,A,moderate,998a43321b85.jpg,member_id,Policy number,False,0547-96901,0547-96901,correct value,0.96
+D04,A,moderate,998a43321b85.jpg,payer,Payer,False,Atlas Family Coverage,Atlas Family Coverage,correct value,0.96
+D04,A,moderate,998a43321b85.jpg,practitioner,Ordering practitioner,False,Dr. Priya Brown,Dr. Priya Brown,correct value,0.96
+D04,A,moderate,998a43321b85.jpg,order_date,Date of order,False,"Aug 09, 2026","Aug 09, 2026",correct value,0.96
+D04,A,moderate,998a43321b85.jpg,item,Item ordered,False,Lightweight manual wheelchair,Lightweight manual wheelchair,correct value,0.96
+D04,A,moderate,998a43321b85.jpg,quantity,Qty,False,1,1,correct value,0.96
+D04,A,moderate,998a43321b85.jpg,diagnosis_code,Diagnosis code,False,M76.01,M76.01,correct value,0.89
+D04,A,poor,7ca0eecb7c1a.png,patient_name,Patient name,False,Harriet Young,Harriet Young,correct value,0.71
+D04,A,poor,7ca0eecb7c1a.png,date_of_birth,DOB,False,"Sep 21, 1974","Sep 21, 1974",correct value,0.96
+D04,A,poor,7ca0eecb7c1a.png,member_id,Policy number,False,0547-96901,0547-96901,correct value,0.96
+D04,A,poor,7ca0eecb7c1a.png,payer,Payer,False,Atlas Family Coverage,Auas Family Coverage,wrong value,0.943333
+D04,A,poor,7ca0eecb7c1a.png,practitioner,Ordering practitioner,False,Dr. Priya Brown,Dr. Priya Brown,correct value,0.956667
+D04,A,poor,7ca0eecb7c1a.png,order_date,Date of order,False,"Aug 09, 2026","Aug 09, 2026",correct value,0.956667
+D04,A,poor,7ca0eecb7c1a.png,item,Item ordered,False,Lightweight manual wheelchair,Lightweight manual wheelchair,correct value,0.946667
+D04,A,poor,7ca0eecb7c1a.png,quantity,Qty,False,1,1,correct value,0.82
+D04,A,poor,7ca0eecb7c1a.png,diagnosis_code,Diagnosis code,False,M76.01,M76.01,correct value,0.74
+D05,A,clean,bcafc187f07f.png,patient_name,Patient name,False,Harriet Diaz,Harriet Diaz,correct value,0.96
+D05,A,clean,bcafc187f07f.png,date_of_birth,Birth date,False,05/28/1973,05/28/1973,correct value,0.96
+D05,A,clean,bcafc187f07f.png,member_id,Member ID,False,M607611299,M607611299,correct value,0.91
+D05,A,clean,bcafc187f07f.png,payer,Insurance,False,Atlas Family Coverage,Atlas Family Coverage,correct value,0.956667
+D05,A,clean,bcafc187f07f.png,practitioner,Referring provider,False,"Priya Nguyen, MD","Priya Nguyen, MD",correct value,0.956667
+D05,A,clean,bcafc187f07f.png,order_date,Date ordered,False,10/11/2026,10/11/2026,correct value,0.95
+D05,A,clean,bcafc187f07f.png,item,Equipment,False,Hospital bed,Referral,wrong value,0.96
+D05,A,clean,bcafc187f07f.png,quantity,Quantity,False,3,3,correct value,0.96
+D05,A,clean,bcafc187f07f.png,diagnosis_code,Diagnosis code,False,N81.68,N81.68,correct value,0.9
+D05,A,moderate,5c332512908e.jpg,patient_name,Patient name,False,Harriet Diaz,Harriet Diaz,correct value,0.955
+D05,A,moderate,5c332512908e.jpg,date_of_birth,Birth date,False,05/28/1973,05/28/1973,correct value,0.95
+D05,A,moderate,5c332512908e.jpg,member_id,Member ID,False,M607611299,M607611299,correct value,0.91
+D05,A,moderate,5c332512908e.jpg,payer,Insurance,False,Atlas Family Coverage,Atlas Family Coverage,correct value,0.96
+D05,A,moderate,5c332512908e.jpg,practitioner,Referring provider,False,"Priya Nguyen, MD","Priya Nguyen, MD",correct value,0.956667
+D05,A,moderate,5c332512908e.jpg,order_date,Date ordered,False,10/11/2026,10/11/2026,correct value,0.96
+D05,A,moderate,5c332512908e.jpg,item,Equipment,False,Hospital bed,Referral,wrong value,0.95
+D05,A,moderate,5c332512908e.jpg,quantity,Quantity,False,3,3,correct value,0.96
+D05,A,moderate,5c332512908e.jpg,diagnosis_code,Diagnosis code,False,N81.68,N81.68,correct value,0.9
+D05,A,poor,8f3f55672e00.png,patient_name,Patient name,False,Harriet Diaz,Harriet Diaz,correct value,0.955
+D05,A,poor,8f3f55672e00.png,date_of_birth,Birth date,False,05/28/1973,05/28/1973,correct value,0.94
+D05,A,poor,8f3f55672e00.png,member_id,Member ID,False,M607611299,M607611299,correct value,0.68
+D05,A,poor,8f3f55672e00.png,payer,Insurance,False,Atlas Family Coverage,Atlas Family Coverage,correct value,0.953333
+D05,A,poor,8f3f55672e00.png,practitioner,Referring provider,False,"Priya Nguyen, MD","Priya Nguyen, MD",correct value,0.956667
+D05,A,poor,8f3f55672e00.png,order_date,Date ordered,False,10/11/2026,10/11/2026,correct value,0.86
+D05,A,poor,8f3f55672e00.png,item,Equipment,False,Hospital bed,Referral,wrong value,0.95
+D05,A,poor,8f3f55672e00.png,quantity,Quantity,False,3,3,correct value,0.96
+D05,A,poor,8f3f55672e00.png,diagnosis_code,Diagnosis code,False,N81.68,N81.68,correct value,0.9
+D06,A,clean,bf5cd1d73e3a.png,patient_name,Patient,False,Omar Hughes,Omar Hughes,correct value,0.96
+D06,A,clean,bf5cd1d73e3a.png,date_of_birth,Date of birth,False,02/28/1973,02/28/1973,correct value,0.96
+D06,A,clean,bf5cd1d73e3a.png,member_id,Policy number,False,M972644803,M972644803,correct value,0.9
+D06,A,clean,bf5cd1d73e3a.png,payer,Insurance,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.953333
+D06,A,clean,bf5cd1d73e3a.png,practitioner,Referring provider,False,"Zoe Kowalski, NP","Zoe Kowalski, NP",correct value,0.96
+D06,A,clean,bf5cd1d73e3a.png,order_date,Order date,False,07/20/2026,07/20/2026,correct value,0.96
+D06,A,clean,bf5cd1d73e3a.png,item,Item,False,Patient lift with sling,Patient lift with sling,correct value,0.96
+D06,A,clean,bf5cd1d73e3a.png,quantity,Quantity,False,10,10,correct value,0.96
+D06,A,clean,bf5cd1d73e3a.png,diagnosis_code,Dx code,False,S51.36,S51.36,correct value,0.89
+D06,A,moderate,73a5aeee48e0.jpg,patient_name,Patient,False,Omar Hughes,Omar Hughes,correct value,0.96
+D06,A,moderate,73a5aeee48e0.jpg,date_of_birth,Date of birth,False,02/28/1973,02/28/1973,correct value,0.96
+D06,A,moderate,73a5aeee48e0.jpg,member_id,Policy number,False,M972644803,M972644803,correct value,0.89
+D06,A,moderate,73a5aeee48e0.jpg,payer,Insurance,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.96
+D06,A,moderate,73a5aeee48e0.jpg,practitioner,Referring provider,False,"Zoe Kowalski, NP","Zoe Kowalski, NP",correct value,0.96
+D06,A,moderate,73a5aeee48e0.jpg,order_date,Order date,False,07/20/2026,07/20/2026,correct value,0.96
+D06,A,moderate,73a5aeee48e0.jpg,item,Item,False,Patient lift with sling,Patient lift with sling,correct value,0.96
+D06,A,moderate,73a5aeee48e0.jpg,quantity,Quantity,False,10,10,correct value,0.96
+D06,A,moderate,73a5aeee48e0.jpg,diagnosis_code,Dx code,False,S51.36,S51.36,correct value,0.91
+D06,A,poor,dbfd03b1a792.png,patient_name,Patient,False,Omar Hughes,Omar Hughes,correct value,0.955
+D06,A,poor,dbfd03b1a792.png,date_of_birth,Date of birth,False,02/28/1973,02/28/1973,correct value,0.96
+D06,A,poor,dbfd03b1a792.png,member_id,Policy number,False,M972644803,M972644803,correct value,0.65
+D06,A,poor,dbfd03b1a792.png,payer,Insurance,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.96
+D06,A,poor,dbfd03b1a792.png,practitioner,Referring provider,False,"Zoe Kowalski, NP","Zoe Kowalski, NP",correct value,0.96
+D06,A,poor,dbfd03b1a792.png,order_date,Order date,False,07/20/2026,07/20/2026,correct value,0.96
+D06,A,poor,dbfd03b1a792.png,item,Item,False,Patient lift with sling,Patient lift with sling,correct value,0.955
+D06,A,poor,dbfd03b1a792.png,quantity,Quantity,False,10,10,correct value,0.96
+D06,A,poor,dbfd03b1a792.png,diagnosis_code,Dx code,False,S51.36,S51.36,correct value,0.95
+D07,B,clean,a1cacb115511.png,patient_name,Name of patient,False,Ana Khan,Ana Khan,correct value,0.96
+D07,B,clean,a1cacb115511.png,date_of_birth,Date of birth,False,06/17/1994,06/17/1994,correct value,0.96
+D07,B,clean,a1cacb115511.png,member_id,Subscriber ID,False,8846-16496,8846-16496,correct value,0.96
+D07,B,clean,a1cacb115511.png,payer,Payer,False,Evergreen Assurance,Evergreen Assurance,correct value,0.955
+D07,B,clean,a1cacb115511.png,practitioner,Ordering physician,False,"Lillian Adams, MD","Lillian Adams, MD",correct value,0.96
+D07,B,clean,a1cacb115511.png,order_date,Date of order,False,,,correct blank,
+D07,B,clean,a1cacb115511.png,item,Item ordered,False,Patient lift with sling,Patient lift with sling,correct value,0.96
+D07,B,clean,a1cacb115511.png,quantity,Qty,False,8,8,correct value,0.96
+D07,B,clean,a1cacb115511.png,diagnosis_code,ICD-10 code,False,S02.5,S02.5,correct value,0.92
+D07,B,moderate,a7ee17003598.jpg,patient_name,Name of patient,False,Ana Khan,Ana Khan,correct value,0.96
+D07,B,moderate,a7ee17003598.jpg,date_of_birth,Date of birth,False,06/17/1994,06/17/1994,correct value,0.96
+D07,B,moderate,a7ee17003598.jpg,member_id,Subscriber ID,False,8846-16496,8846-16496,correct value,0.96
+D07,B,moderate,a7ee17003598.jpg,payer,Payer,False,Evergreen Assurance,Evergreen Assurance,correct value,0.96
+D07,B,moderate,a7ee17003598.jpg,practitioner,Ordering physician,False,"Lillian Adams, MD","Lillian Adams, MD",correct value,0.96
+D07,B,moderate,a7ee17003598.jpg,order_date,Date of order,False,,,correct blank,
+D07,B,moderate,a7ee17003598.jpg,item,Item ordered,False,Patient lift with sling,Patient lift with sling,correct value,0.96
+D07,B,moderate,a7ee17003598.jpg,quantity,Qty,False,8,8,correct value,0.96
+D07,B,moderate,a7ee17003598.jpg,diagnosis_code,ICD-10 code,False,S02.5,S02.5,correct value,0.87
+D07,B,poor,c26404ae013d.png,patient_name,Name of patient,False,Ana Khan,Ana Khan,correct value,0.955
+D07,B,poor,c26404ae013d.png,date_of_birth,Date of birth,False,06/17/1994,06/17/1994,correct value,0.95
+D07,B,poor,c26404ae013d.png,member_id,Subscriber ID,False,8846-16496,8846-16496,correct value,0.95
+D07,B,poor,c26404ae013d.png,payer,Payer,False,Evergreen Assurance,Evergreen Assurance,correct value,0.96
+D07,B,poor,c26404ae013d.png,practitioner,Ordering physician,False,"Lillian Adams, MD","Lillian Adams, MD",correct value,0.953333
+D07,B,poor,c26404ae013d.png,order_date,Date of order,False,,,correct blank,
+D07,B,poor,c26404ae013d.png,item,Item ordered,False,Patient lift with sling,Patient lift with sling,correct value,0.96
+D07,B,poor,c26404ae013d.png,quantity,Qty,False,8,8,correct value,0.96
+D07,B,poor,c26404ae013d.png,diagnosis_code,ICD-10 code,False,S02.5,S02.5,correct value,0.84
+D08,B,clean,8386dcb3dcba.png,patient_name,Patient,False,Maya Whitfield,Maya Whitfield,correct value,0.945
+D08,B,clean,8386dcb3dcba.png,date_of_birth,DOB,False,"Sep 01, 1955","Sep 01, 1955",correct value,0.953333
+D08,B,clean,8386dcb3dcba.png,member_id,Member ID,False,M239112441,M239112441,correct value,0.9
+D08,B,clean,8386dcb3dcba.png,payer,Payer,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.96
+D08,B,clean,8386dcb3dcba.png,practitioner,Ordering physician,False,"Farid Whitfield, NP","Farid Whitfield, NP",correct value,0.953333
+D08,B,clean,8386dcb3dcba.png,order_date,Date ordered,False,,,correct blank,
+D08,B,clean,8386dcb3dcba.png,item,Item,False,CPAP device,CPAP device,correct value,0.955
+D08,B,clean,8386dcb3dcba.png,quantity,Quantity,False,7,7,correct value,0.96
+D08,B,clean,8386dcb3dcba.png,diagnosis_code,ICD-10 code,False,G12.9,G12.9,correct value,0.91
+D08,B,moderate,045fcbd131cd.jpg,patient_name,Patient,False,Maya Whitfield,Maya Whitfield,correct value,0.96
+D08,B,moderate,045fcbd131cd.jpg,date_of_birth,DOB,False,"Sep 01, 1955","Sep 01, 1955",correct value,0.94
+D08,B,moderate,045fcbd131cd.jpg,member_id,Member ID,False,M239112441,M239112441,correct value,0.91
+D08,B,moderate,045fcbd131cd.jpg,payer,Payer,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.96
+D08,B,moderate,045fcbd131cd.jpg,practitioner,Ordering physician,False,"Farid Whitfield, NP","Farid Whitfield, NP",correct value,0.96
+D08,B,moderate,045fcbd131cd.jpg,order_date,Date ordered,False,,,correct blank,
+D08,B,moderate,045fcbd131cd.jpg,item,Item,False,CPAP device,CPAP device,correct value,0.955
+D08,B,moderate,045fcbd131cd.jpg,quantity,Quantity,False,7,7,correct value,0.96
+D08,B,moderate,045fcbd131cd.jpg,diagnosis_code,ICD-10 code,False,G12.9,G12.9,correct value,0.91
+D08,B,poor,ab8c789ab9a0.png,patient_name,Patient,False,Maya Whitfield,Maya Whitfield,correct value,0.615
+D08,B,poor,ab8c789ab9a0.png,date_of_birth,DOB,False,"Sep 01, 1955",,missed value,
+D08,B,poor,ab8c789ab9a0.png,member_id,Member ID,False,M239112441,M239112441,correct value,0.9
+D08,B,poor,ab8c789ab9a0.png,payer,Payer,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.953333
+D08,B,poor,ab8c789ab9a0.png,practitioner,Ordering physician,False,"Farid Whitfield, NP","Farid Whitfield, NP",correct value,0.96
+D08,B,poor,ab8c789ab9a0.png,order_date,Date ordered,False,,,correct blank,
+D08,B,poor,ab8c789ab9a0.png,item,Item,False,CPAP device,CPAP device,correct value,0.96
+D08,B,poor,ab8c789ab9a0.png,quantity,Quantity,False,7,7,correct value,0.95
+D08,B,poor,ab8c789ab9a0.png,diagnosis_code,ICD-10 code,False,G12.9,G12.9,correct value,0.88
+D09,B,clean,8c3d4e6ed403.png,patient_name,Name of patient,False,"Delacroix, Yusuf","Delacroix, Yusuf",correct value,0.96
+D09,B,clean,8c3d4e6ed403.png,date_of_birth,Birth date,False,"Jul 08, 1954","Jul 08, 1954",correct value,0.953333
+D09,B,clean,8c3d4e6ed403.png,member_id,Subscriber ID,False,3452-69290,3452-69290,correct value,0.96
+D09,B,clean,8c3d4e6ed403.png,payer,Insurance,False,Copper River Mutual,Copper River Mutual,correct value,0.96
+D09,B,clean,8c3d4e6ed403.png,practitioner,Referring provider,False,Dr. Yusuf Diaz,Dr. Yusuf Diaz,correct value,0.96
+D09,B,clean,8c3d4e6ed403.png,order_date,Date of order,False,"May 03, 2026","May 03, 2026",correct value,0.96
+D09,B,clean,8c3d4e6ed403.png,item,Item ordered,False,Heated humidifier,Heated humidifier,correct value,0.96
+D09,B,clean,8c3d4e6ed403.png,quantity,Qty,False,2,2,correct value,0.97
+D09,B,clean,8c3d4e6ed403.png,diagnosis_code,Diagnosis code,False,S94.93,S94.93,correct value,0.93
+D09,B,moderate,8847fefd5d17.jpg,patient_name,Name of patient,False,"Delacroix, Yusuf","Delacroix, Yusuf",correct value,0.96
+D09,B,moderate,8847fefd5d17.jpg,date_of_birth,Birth date,False,"Jul 08, 1954","Jul 08, 1954",correct value,0.95
+D09,B,moderate,8847fefd5d17.jpg,member_id,Subscriber ID,False,3452-69290,3452-69290,correct value,0.96
+D09,B,moderate,8847fefd5d17.jpg,payer,Insurance,False,Copper River Mutual,Copper River Mutual,correct value,0.96
+D09,B,moderate,8847fefd5d17.jpg,practitioner,Referring provider,False,Dr. Yusuf Diaz,Dr. Yusuf Diaz,correct value,0.953333
+D09,B,moderate,8847fefd5d17.jpg,order_date,Date of order,False,"May 03, 2026","May 03, 2026",correct value,0.96
+D09,B,moderate,8847fefd5d17.jpg,item,Item ordered,False,Heated humidifier,Heated humidifier,correct value,0.96
+D09,B,moderate,8847fefd5d17.jpg,quantity,Qty,False,2,2,correct value,0.96
+D09,B,moderate,8847fefd5d17.jpg,diagnosis_code,Diagnosis code,False,S94.93,S94.93,correct value,0.96
+D09,B,poor,da63643ba52d.png,patient_name,Name of patient,False,"Delacroix, Yusuf","Delacroix, Yusuf",correct value,0.96
+D09,B,poor,da63643ba52d.png,date_of_birth,Birth date,False,"Jul 08, 1954","Jul 08, 1954",correct value,0.913333
+D09,B,poor,da63643ba52d.png,member_id,Subscriber ID,False,3452-69290,3452-69290,correct value,0.71
+D09,B,poor,da63643ba52d.png,payer,Insurance,False,Copper River Mutual,Copper River Mutual,correct value,0.956667
+D09,B,poor,da63643ba52d.png,practitioner,Referring provider,False,Dr. Yusuf Diaz,Dr. Yusuf Diaz,correct value,0.943333
+D09,B,poor,da63643ba52d.png,order_date,Date of order,False,"May 03, 2026","May 03, 2026",correct value,0.873333
+D09,B,poor,da63643ba52d.png,item,Item ordered,False,Heated humidifier,Heated humidifier,correct value,0.955
+D09,B,poor,da63643ba52d.png,quantity,Qty,False,2,,missed value,
+D09,B,poor,da63643ba52d.png,diagnosis_code,Diagnosis code,False,S94.93,S94.93,correct value,0.93
+D10,B,clean,e5469e5d9497.png,patient_name,Patient,False,Ana Silva,Ana Silva,correct value,0.96
+D10,B,clean,e5469e5d9497.png,date_of_birth,Date of birth,False,"Sep 30, 1973","Sep 30, 1973",correct value,0.953333
+D10,B,clean,e5469e5d9497.png,member_id,Subscriber ID,False,7611-28356,7611-28356,correct value,0.96
+D10,B,clean,e5469e5d9497.png,payer,Insurance,False,Bluestone Mutual,Bluestone Mutual,correct value,0.96
+D10,B,clean,e5469e5d9497.png,practitioner,Ordering physician,False,"Omar Adams, NP","Omar Adams, NP",correct value,0.956667
+D10,B,clean,e5469e5d9497.png,order_date,Date of order,False,"Jan 26, 2026","Jan 26, 2026",correct value,0.956667
+D10,B,clean,e5469e5d9497.png,item,Item,False,Standard wheelchair,Standard wheelchair,correct value,0.92
+D10,B,clean,e5469e5d9497.png,quantity,Quantity,False,3,3,correct value,0.96
+D10,B,clean,e5469e5d9497.png,diagnosis_code,Dx code,False,Z63.22,Z63.22,correct value,0.49
+D10,B,moderate,1fb7088d30d9.jpg,patient_name,Patient,False,Ana Silva,Ana Silva,correct value,0.96
+D10,B,moderate,1fb7088d30d9.jpg,date_of_birth,Date of birth,False,"Sep 30, 1973","Sep 30, 1973",correct value,0.96
+D10,B,moderate,1fb7088d30d9.jpg,member_id,Subscriber ID,False,7611-28356,7611-28356,correct value,0.96
+D10,B,moderate,1fb7088d30d9.jpg,payer,Insurance,False,Bluestone Mutual,Bluestone Mutual,correct value,0.96
+D10,B,moderate,1fb7088d30d9.jpg,practitioner,Ordering physician,False,"Omar Adams, NP","Omar Adams, NP",correct value,0.963333
+D10,B,moderate,1fb7088d30d9.jpg,order_date,Date of order,False,"Jan 26, 2026","Jan 26, 2026",correct value,0.946667
+D10,B,moderate,1fb7088d30d9.jpg,item,Item,False,Standard wheelchair,Standard wheelchair,correct value,0.96
+D10,B,moderate,1fb7088d30d9.jpg,quantity,Quantity,False,3,3,correct value,0.96
+D10,B,moderate,1fb7088d30d9.jpg,diagnosis_code,Dx code,False,Z63.22,Z63.22,correct value,0.58
+D10,B,poor,77e53a4b2239.png,patient_name,Patient,False,Ana Silva,Ana Silva,correct value,0.945
+D10,B,poor,77e53a4b2239.png,date_of_birth,Date of birth,False,"Sep 30, 1973","Sep 30, 1973",correct value,0.953333
+D10,B,poor,77e53a4b2239.png,member_id,Subscriber ID,False,7611-28356,7611-28356,correct value,0.94
+D10,B,poor,77e53a4b2239.png,payer,Insurance,False,Bluestone Mutual,Bluestone Mutual,correct value,0.955
+D10,B,poor,77e53a4b2239.png,practitioner,Ordering physician,False,"Omar Adams, NP","Omar Adams, NP",correct value,0.96
+D10,B,poor,77e53a4b2239.png,order_date,Date of order,False,"Jan 26, 2026","Jan 26, 2026",correct value,0.96
+D10,B,poor,77e53a4b2239.png,item,Item,False,Standard wheelchair,Standard wheelchair,correct value,0.95
+D10,B,poor,77e53a4b2239.png,quantity,Quantity,False,3,3,correct value,0.97
+D10,B,poor,77e53a4b2239.png,diagnosis_code,Dx code,False,Z63.22,Z63.22,correct value,0.9
+D11,B,clean,600b51c614fd.png,patient_name,Patient name,False,Tess Ito,Tess Ito,correct value,0.955
+D11,B,clean,600b51c614fd.png,date_of_birth,DOB,False,"Feb 27, 1952","Feb 27, 1952",correct value,0.946667
+D11,B,clean,600b51c614fd.png,member_id,Member ID,False,XVA-8261246,XVA-8261246,correct value,0.92
+D11,B,clean,600b51c614fd.png,payer,Payer,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.953333
+D11,B,clean,600b51c614fd.png,practitioner,Ordering physician,False,"Grace Marchetti, MD","Grace Marchetti, MD",correct value,0.96
+D11,B,clean,600b51c614fd.png,order_date,Date of order,False,"Apr 19, 2026","Apr 19, 2026",correct value,0.946667
+D11,B,clean,600b51c614fd.png,item,Equipment,False,Heated humidifier,Heated humidifier,correct value,0.95
+D11,B,clean,600b51c614fd.png,quantity,Quantity,False,2,2,correct value,0.96
+D11,B,clean,600b51c614fd.png,diagnosis_code,Diagnosis code,False,J29.7,J29.7,correct value,0.89
+D11,B,moderate,ec95b0f7a10d.jpg,patient_name,Patient name,False,Tess Ito,Tess Ito,correct value,0.96
+D11,B,moderate,ec95b0f7a10d.jpg,date_of_birth,DOB,False,"Feb 27, 1952","Feb 27, 1952",correct value,0.953333
+D11,B,moderate,ec95b0f7a10d.jpg,member_id,Member ID,False,XVA-8261246,XVA-8261246,correct value,0.92
+D11,B,moderate,ec95b0f7a10d.jpg,payer,Payer,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.96
+D11,B,moderate,ec95b0f7a10d.jpg,practitioner,Ordering physician,False,"Grace Marchetti, MD","Grace Marchetti, MD",correct value,0.96
+D11,B,moderate,ec95b0f7a10d.jpg,order_date,Date of order,False,"Apr 19, 2026","Apr 19, 2026",correct value,0.96
+D11,B,moderate,ec95b0f7a10d.jpg,item,Equipment,False,Heated humidifier,Heated humidifier,correct value,0.955
+D11,B,moderate,ec95b0f7a10d.jpg,quantity,Quantity,False,2,2,correct value,0.96
+D11,B,moderate,ec95b0f7a10d.jpg,diagnosis_code,Diagnosis code,False,J29.7,J29.7,correct value,0.83
+D11,B,poor,f72388a32f75.png,patient_name,Patient name,False,Tess Ito,Tess Ito,correct value,0.96
+D11,B,poor,f72388a32f75.png,date_of_birth,DOB,False,"Feb 27, 1952",,missed value,
+D11,B,poor,f72388a32f75.png,member_id,Member ID,False,XVA-8261246,XVA -8261246,correct value,0.83
+D11,B,poor,f72388a32f75.png,payer,Payer,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.953333
+D11,B,poor,f72388a32f75.png,practitioner,Ordering physician,False,"Grace Marchetti, MD","Grace Marchetti, MD",correct value,0.933333
+D11,B,poor,f72388a32f75.png,order_date,Date of order,False,"Apr 19, 2026","Apr 19, 2026",correct value,0.95
+D11,B,poor,f72388a32f75.png,item,Equipment,False,Heated humidifier,Heated humidifier,correct value,0.95
+D11,B,poor,f72388a32f75.png,quantity,Quantity,False,2,2,correct value,0.96
+D11,B,poor,f72388a32f75.png,diagnosis_code,Diagnosis code,False,J29.7,J29.7,correct value,0.3
+D12,B,clean,e321e162adf4.png,patient_name,Patient,False,Elena Turner,Elena Turner,correct value,0.96
+D12,B,clean,e321e162adf4.png,date_of_birth,Birth date,False,03/25/1951,03/25/1951,correct value,0.95
+D12,B,clean,e321e162adf4.png,member_id,Member ID,False,M752337932,M752337932,correct value,0.91
+D12,B,clean,e321e162adf4.png,payer,Insurance plan,False,Northfield Health,Northfield Health,correct value,0.96
+D12,B,clean,e321e162adf4.png,practitioner,Ordering practitioner,False,Dr. Dev Miller,Dr. Dev Miller,correct value,0.96
+D12,B,clean,e321e162adf4.png,order_date,Order date,False,05/01/2026,05/01/2026,correct value,0.96
+D12,B,clean,e321e162adf4.png,item,Item,False,Oxygen concentrator,Oxygen concentrator,correct value,0.955
+D12,B,clean,e321e162adf4.png,quantity,Quantity,False,10,10,correct value,0.96
+D12,B,clean,e321e162adf4.png,diagnosis_code,ICD-10 code,False,N45.3,N45.3,correct value,0.9
+D12,B,moderate,68a1d64291ec.jpg,patient_name,Patient,False,Elena Turner,Elena Turner,correct value,0.96
+D12,B,moderate,68a1d64291ec.jpg,date_of_birth,Birth date,False,03/25/1951,03/25/1951,correct value,0.96
+D12,B,moderate,68a1d64291ec.jpg,member_id,Member ID,False,M752337932,M752337932,correct value,0.9
+D12,B,moderate,68a1d64291ec.jpg,payer,Insurance plan,False,Northfield Health,Northfield Health,correct value,0.955
+D12,B,moderate,68a1d64291ec.jpg,practitioner,Ordering practitioner,False,Dr. Dev Miller,Dr. Dev Miller,correct value,0.96
+D12,B,moderate,68a1d64291ec.jpg,order_date,Order date,False,05/01/2026,05/01/2026,correct value,0.96
+D12,B,moderate,68a1d64291ec.jpg,item,Item,False,Oxygen concentrator,Oxygen concentrator,correct value,0.96
+D12,B,moderate,68a1d64291ec.jpg,quantity,Quantity,False,10,10,correct value,0.96
+D12,B,moderate,68a1d64291ec.jpg,diagnosis_code,ICD-10 code,False,N45.3,N45.3,correct value,0.91
+D12,B,poor,c9780515f2e5.png,patient_name,Patient,False,Elena Turner,Elena Turner,correct value,0.96
+D12,B,poor,c9780515f2e5.png,date_of_birth,Birth date,False,03/25/1951,03/25/1951,correct value,0.95
+D12,B,poor,c9780515f2e5.png,member_id,Member ID,False,M752337932,M752337932,correct value,0.92
+D12,B,poor,c9780515f2e5.png,payer,Insurance plan,False,Northfield Health,Northfield Health,correct value,0.945
+D12,B,poor,c9780515f2e5.png,practitioner,Ordering practitioner,False,Dr. Dev Miller,Dr. Dev Miller,correct value,0.77
+D12,B,poor,c9780515f2e5.png,order_date,Order date,False,05/01/2026,05/01/2026,correct value,0.96
+D12,B,poor,c9780515f2e5.png,item,Item,False,Oxygen concentrator,,missed value,
+D12,B,poor,c9780515f2e5.png,quantity,Quantity,False,10,10,correct value,0.95
+D12,B,poor,c9780515f2e5.png,diagnosis_code,ICD-10 code,False,N45.3,N45,wrong value,0.44
+D13,C,clean,f711ca8a79a1.png,patient_name,Patient name,False,Dev Flores,Dev Flores,correct value,0.96
+D13,C,clean,f711ca8a79a1.png,date_of_birth,Date of birth,False,"May 25, 1951","May 25, 1951",correct value,0.96
+D13,C,clean,f711ca8a79a1.png,member_id,Policy number,False,0126-97066,0126-97066,correct value,0.95
+D13,C,clean,f711ca8a79a1.png,payer,Payer,False,,,correct blank,
+D13,C,clean,f711ca8a79a1.png,practitioner,Referring provider,False,"Dev Okafor, NP","Dev Okafor, NP",correct value,0.953333
+D13,C,clean,f711ca8a79a1.png,order_date,Order date,False,"May 28, 2026","May 28, 2026",correct value,0.96
+D13,C,clean,f711ca8a79a1.png,item,Item,False,Lightweight manual wheelchair,Lightweight manual wheelchair,correct value,0.96
+D13,C,clean,f711ca8a79a1.png,quantity,Qty,False,7,7,correct value,0.96
+D13,C,clean,f711ca8a79a1.png,diagnosis_code,Diagnosis code,False,M81.9,M81.9,correct value,0.89
+D13,C,moderate,b3549c6f4fa4.jpg,patient_name,Patient name,False,Dev Flores,Dev Flores,correct value,0.96
+D13,C,moderate,b3549c6f4fa4.jpg,date_of_birth,Date of birth,False,"May 25, 1951","May 25, 1951",correct value,0.953333
+D13,C,moderate,b3549c6f4fa4.jpg,member_id,Policy number,False,0126-97066,0126-97066,correct value,0.96
+D13,C,moderate,b3549c6f4fa4.jpg,payer,Payer,False,,,correct blank,
+D13,C,moderate,b3549c6f4fa4.jpg,practitioner,Referring provider,False,"Dev Okafor, NP","Dev Okafor, NP",correct value,0.96
+D13,C,moderate,b3549c6f4fa4.jpg,order_date,Order date,False,"May 28, 2026","May 28, 2026",correct value,0.96
+D13,C,moderate,b3549c6f4fa4.jpg,item,Item,False,Lightweight manual wheelchair,Lightweight manual wheelchair,correct value,0.96
+D13,C,moderate,b3549c6f4fa4.jpg,quantity,Qty,False,7,7,correct value,0.96
+D13,C,moderate,b3549c6f4fa4.jpg,diagnosis_code,Diagnosis code,False,M81.9,M81.9,correct value,0.87
+D13,C,poor,6831c9a2b474.png,patient_name,Patient name,False,Dev Flores,Dev Flores,correct value,0.96
+D13,C,poor,6831c9a2b474.png,date_of_birth,Date of birth,False,"May 25, 1951","May 25, 1951",correct value,0.956667
+D13,C,poor,6831c9a2b474.png,member_id,Policy number,False,0126-97066,0126-97066,correct value,0.95
+D13,C,poor,6831c9a2b474.png,payer,Payer,False,,,correct blank,
+D13,C,poor,6831c9a2b474.png,practitioner,Referring provider,False,"Dev Okafor, NP","Dev Okafor, NP",correct value,0.96
+D13,C,poor,6831c9a2b474.png,order_date,Order date,False,"May 28, 2026","May 28, 2026",correct value,0.956667
+D13,C,poor,6831c9a2b474.png,item,Item,False,Lightweight manual wheelchair,Lightweight manual wheelchair,correct value,0.956667
+D13,C,poor,6831c9a2b474.png,quantity,Qty,False,7,7,correct value,0.96
+D13,C,poor,6831c9a2b474.png,diagnosis_code,Diagnosis code,False,M81.9,M81.9,correct value,0.81
+D14,C,clean,e281923cf0d2.png,patient_name,Patient name,False,Victor Lopez,Victor Lopez,correct value,0.96
+D14,C,clean,e281923cf0d2.png,date_of_birth,Birth date,False,"Apr 20, 1983","Apr 20, 1983",correct value,0.95
+D14,C,clean,e281923cf0d2.png,member_id,Member ID,False,,,correct blank,
+D14,C,clean,e281923cf0d2.png,payer,Insurance plan,False,Evergreen Assurance,Evergreen Assurance,correct value,0.96
+D14,C,clean,e281923cf0d2.png,practitioner,Ordering physician,False,Dr. Wendy Adams,Dr. Wendy Adams,correct value,0.953333
+D14,C,clean,e281923cf0d2.png,order_date,Date ordered,False,"Apr 17, 2026","Apr 17, 2026",correct value,0.96
+D14,C,clean,e281923cf0d2.png,item,Equipment,False,Walker,Walker,correct value,0.96
+D14,C,clean,e281923cf0d2.png,quantity,Qty,False,5,5,correct value,0.94
+D14,C,clean,e281923cf0d2.png,diagnosis_code,Dx code,False,M07.15,M07.15,correct value,0.68
+D14,C,moderate,f77cfac5ada3.jpg,patient_name,Patient name,False,Victor Lopez,Victor Lopez,correct value,0.96
+D14,C,moderate,f77cfac5ada3.jpg,date_of_birth,Birth date,False,"Apr 20, 1983","Apr 20, 1983",correct value,0.956667
+D14,C,moderate,f77cfac5ada3.jpg,member_id,Member ID,False,,,correct blank,
+D14,C,moderate,f77cfac5ada3.jpg,payer,Insurance plan,False,Evergreen Assurance,Evergreen Assurance,correct value,0.96
+D14,C,moderate,f77cfac5ada3.jpg,practitioner,Ordering physician,False,Dr. Wendy Adams,Dr. Wendy Adams,correct value,0.96
+D14,C,moderate,f77cfac5ada3.jpg,order_date,Date ordered,False,"Apr 17, 2026","Apr 17, 2026",correct value,0.96
+D14,C,moderate,f77cfac5ada3.jpg,item,Equipment,False,Walker,Walker,correct value,0.96
+D14,C,moderate,f77cfac5ada3.jpg,quantity,Qty,False,5,5,correct value,0.96
+D14,C,moderate,f77cfac5ada3.jpg,diagnosis_code,Dx code,False,M07.15,M00.7,wrong value,0.39
+D14,C,poor,da77fea290de.png,patient_name,Patient name,False,Victor Lopez,Victor Lopez,correct value,0.96
+D14,C,poor,da77fea290de.png,date_of_birth,Birth date,False,"Apr 20, 1983","Apr 20, 1983",correct value,0.95
+D14,C,poor,da77fea290de.png,member_id,Member ID,False,,,correct blank,
+D14,C,poor,da77fea290de.png,payer,Insurance plan,False,Evergreen Assurance,Evergreen Assurance,correct value,0.955
+D14,C,poor,da77fea290de.png,practitioner,Ordering physician,False,Dr. Wendy Adams,Dr. Wendy Adams,correct value,0.956667
+D14,C,poor,da77fea290de.png,order_date,Date ordered,False,"Apr 17, 2026","Apr 17, 2026",correct value,0.92
+D14,C,poor,da77fea290de.png,item,Equipment,False,Walker,Walker,correct value,0.96
+D14,C,poor,da77fea290de.png,quantity,Qty,False,5,,missed value,
+D14,C,poor,da77fea290de.png,diagnosis_code,Dx code,False,M07.15,M07.15,correct value,0.87
+D15,C,clean,c8c538b82885.png,patient_name,Patient name,False,"Evans, Uma","Evans, Uma",correct value,0.96
+D15,C,clean,c8c538b82885.png,date_of_birth,DOB,False,03-16-1987,03-16-1987,correct value,0.96
+D15,C,clean,c8c538b82885.png,member_id,Subscriber ID,False,0194-00732,0194-00732,correct value,0.96
+D15,C,clean,c8c538b82885.png,payer,Insurance,False,Pinewood Benefit Trust,Pinewood Benefit Trust,correct value,0.96
+D15,C,clean,c8c538b82885.png,practitioner,Referring provider,False,"Victor Reed, MD","Victor Reed, MD",correct value,0.96
+D15,C,clean,c8c538b82885.png,order_date,Date ordered,False,09-21-2026,09-21-2026,correct value,0.95
+D15,C,clean,c8c538b82885.png,item,Item ordered,False,Folding commode chair,Folding commode chair,correct value,0.943333
+D15,C,clean,c8c538b82885.png,quantity,Quantity,False,4,4,correct value,0.96
+D15,C,clean,c8c538b82885.png,diagnosis_code,Dx code,False,I65.4,I65.4,correct value,0.95
+D15,C,moderate,9ee5d524e145.jpg,patient_name,Patient name,False,"Evans, Uma","Evans, Uma",correct value,0.96
+D15,C,moderate,9ee5d524e145.jpg,date_of_birth,DOB,False,03-16-1987,03-16-1987,correct value,0.96
+D15,C,moderate,9ee5d524e145.jpg,member_id,Subscriber ID,False,0194-00732,0194-00732,correct value,0.95
+D15,C,moderate,9ee5d524e145.jpg,payer,Insurance,False,Pinewood Benefit Trust,Pinewood Benefit Trust,correct value,0.956667
+D15,C,moderate,9ee5d524e145.jpg,practitioner,Referring provider,False,"Victor Reed, MD","Victor Reed, MD",correct value,0.96
+D15,C,moderate,9ee5d524e145.jpg,order_date,Date ordered,False,09-21-2026,09-21-2026,correct value,0.96
+D15,C,moderate,9ee5d524e145.jpg,item,Item ordered,False,Folding commode chair,Folding commode chair,correct value,0.95
+D15,C,moderate,9ee5d524e145.jpg,quantity,Quantity,False,4,4,correct value,0.96
+D15,C,moderate,9ee5d524e145.jpg,diagnosis_code,Dx code,False,I65.4,I65.4,correct value,0.96
+D15,C,poor,ef59dde2014d.png,patient_name,Patient name,False,"Evans, Uma","Evans, Uma",correct value,0.95
+D15,C,poor,ef59dde2014d.png,date_of_birth,DOB,False,03-16-1987,03-16-1987,correct value,0.96
+D15,C,poor,ef59dde2014d.png,member_id,Subscriber ID,False,0194-00732,0194-00732,correct value,0.96
+D15,C,poor,ef59dde2014d.png,payer,Insurance,False,Pinewood Benefit Trust,Pinewood Benefit Trust,correct value,0.953333
+D15,C,poor,ef59dde2014d.png,practitioner,Referring provider,False,"Victor Reed, MD","Victor Reed, MD",correct value,0.956667
+D15,C,poor,ef59dde2014d.png,order_date,Date ordered,False,09-21-2026,09-21-2026,correct value,0.95
+D15,C,poor,ef59dde2014d.png,item,Item ordered,False,Folding commode chair,Folding commode chair,correct value,0.956667
+D15,C,poor,ef59dde2014d.png,quantity,Quantity,False,4,4,correct value,0.96
+D15,C,poor,ef59dde2014d.png,diagnosis_code,Dx code,False,I65.4,I65.4,correct value,0.95
+D16,C,clean,740ed6d540e4.png,patient_name,Patient,False,Maya Okafor,Maya Okafor,correct value,0.96
+D16,C,clean,740ed6d540e4.png,date_of_birth,DOB,False,"Nov 07, 1994","Nov 07, 1994",correct value,0.96
+D16,C,clean,740ed6d540e4.png,member_id,Subscriber ID,False,5130-17910,5130-17910,correct value,0.96
+D16,C,clean,740ed6d540e4.png,payer,Payer,False,Red Mesa Health Partners,Red Mesa Health Partners,correct value,0.96
+D16,C,clean,740ed6d540e4.png,practitioner,Referring provider,False,"Dev Gupta, MD","Dev Gupta, MD",correct value,0.956667
+D16,C,clean,740ed6d540e4.png,order_date,Date ordered,False,"Oct 10, 2026","Oct 10, 2026",correct value,0.953333
+D16,C,clean,740ed6d540e4.png,item,Equipment,False,Hospital bed,Hospital bed,correct value,0.96
+D16,C,clean,740ed6d540e4.png,quantity,Qty,False,7,7,correct value,0.96
+D16,C,clean,740ed6d540e4.png,diagnosis_code,ICD-10 code,False,Z09.32,Z09.32,correct value,0.9
+D16,C,moderate,5253a6865f44.jpg,patient_name,Patient,False,Maya Okafor,Maya Okafor,correct value,0.96
+D16,C,moderate,5253a6865f44.jpg,date_of_birth,DOB,False,"Nov 07, 1994","Nov 07, 1994",correct value,0.96
+D16,C,moderate,5253a6865f44.jpg,member_id,Subscriber ID,False,5130-17910,5130-17910,correct value,0.94
+D16,C,moderate,5253a6865f44.jpg,payer,Payer,False,Red Mesa Health Partners,Red Mesa Health Partners,correct value,0.96
+D16,C,moderate,5253a6865f44.jpg,practitioner,Referring provider,False,"Dev Gupta, MD","Dev Gupta, MD",correct value,0.96
+D16,C,moderate,5253a6865f44.jpg,order_date,Date ordered,False,"Oct 10, 2026","Oct 10, 2026",correct value,0.963333
+D16,C,moderate,5253a6865f44.jpg,item,Equipment,False,Hospital bed,Hospital bed,correct value,0.96
+D16,C,moderate,5253a6865f44.jpg,quantity,Qty,False,7,7,correct value,0.96
+D16,C,moderate,5253a6865f44.jpg,diagnosis_code,ICD-10 code,False,Z09.32,Z09.32,correct value,0.9
+D16,C,poor,73367a77da20.png,patient_name,Patient,False,Maya Okafor,Maya Okafor,correct value,0.95
+D16,C,poor,73367a77da20.png,date_of_birth,DOB,False,"Nov 07, 1994",,missed value,
+D16,C,poor,73367a77da20.png,member_id,Subscriber ID,False,5130-17910,5130-17910,correct value,0.62
+D16,C,poor,73367a77da20.png,payer,Payer,False,Red Mesa Health Partners,Red Mesa Health Partners,correct value,0.925
+D16,C,poor,73367a77da20.png,practitioner,Referring provider,False,"Dev Gupta, MD","Dev Gupta, MD",correct value,0.953333
+D16,C,poor,73367a77da20.png,order_date,Date ordered,False,"Oct 10, 2026","Oct 10, 2026",correct value,0.95
+D16,C,poor,73367a77da20.png,item,Equipment,False,Hospital bed,Hospital bed,correct value,0.96
+D16,C,poor,73367a77da20.png,quantity,Qty,False,7,7,correct value,0.94
+D16,C,poor,73367a77da20.png,diagnosis_code,ICD-10 code,False,Z09.32,Z09.32,correct value,0.22
+D17,C,clean,74622ceb2dd8.png,patient_name,Name of patient,False,Jamal Hughes,Jamal Hughes,correct value,0.96
+D17,C,clean,74622ceb2dd8.png,date_of_birth,Date of birth,False,11/23/1935,11/23/1935,correct value,0.95
+D17,C,clean,74622ceb2dd8.png,member_id,Member ID,False,M173739542,M173739542,correct value,0.92
+D17,C,clean,74622ceb2dd8.png,payer,Payer,False,Bluestone Mutual,Bluestone Mutual,correct value,0.96
+D17,C,clean,74622ceb2dd8.png,practitioner,Referring provider,False,"Leo Owens, NP","Leo Owens, NP",correct value,0.96
+D17,C,clean,74622ceb2dd8.png,order_date,Order date,False,09/12/2026,09/12/2026,correct value,0.96
+D17,C,clean,74622ceb2dd8.png,item,Item ordered,False,Nebulizer,Nebulizer,correct value,0.95
+D17,C,clean,74622ceb2dd8.png,quantity,Qty,False,7,7,correct value,0.94
+D17,C,clean,74622ceb2dd8.png,diagnosis_code,Dx code,False,G45.87,G45.87,correct value,0.91
+D17,C,moderate,f20c9a9d3d5e.jpg,patient_name,Name of patient,False,Jamal Hughes,Jamal Hughes,correct value,0.96
+D17,C,moderate,f20c9a9d3d5e.jpg,date_of_birth,Date of birth,False,11/23/1935,11/23/1935,correct value,0.96
+D17,C,moderate,f20c9a9d3d5e.jpg,member_id,Member ID,False,M173739542,M173739542,correct value,0.88
+D17,C,moderate,f20c9a9d3d5e.jpg,payer,Payer,False,Bluestone Mutual,Bluestone Mutual,correct value,0.96
+D17,C,moderate,f20c9a9d3d5e.jpg,practitioner,Referring provider,False,"Leo Owens, NP","Leo Owens, NP",correct value,0.96
+D17,C,moderate,f20c9a9d3d5e.jpg,order_date,Order date,False,09/12/2026,09/12/2026,correct value,0.96
+D17,C,moderate,f20c9a9d3d5e.jpg,item,Item ordered,False,Nebulizer,Nebulizer,correct value,0.96
+D17,C,moderate,f20c9a9d3d5e.jpg,quantity,Qty,False,7,7,correct value,0.96
+D17,C,moderate,f20c9a9d3d5e.jpg,diagnosis_code,Dx code,False,G45.87,G45.87,correct value,0.91
+D17,C,poor,553bab0ef332.png,patient_name,Name of patient,False,Jamal Hughes,Jamal Hughes,correct value,0.91
+D17,C,poor,553bab0ef332.png,date_of_birth,Date of birth,False,11/23/1935,11/23/1935,correct value,0.96
+D17,C,poor,553bab0ef332.png,member_id,Member ID,False,M173739542,M173739542,correct value,0.91
+D17,C,poor,553bab0ef332.png,payer,Payer,False,Bluestone Mutual,Bluestone Mutual,correct value,0.96
+D17,C,poor,553bab0ef332.png,practitioner,Referring provider,False,"Leo Owens, NP","Leo Owens, NP",correct value,0.956667
+D17,C,poor,553bab0ef332.png,order_date,Order date,False,09/12/2026,09/12/2026,correct value,0.96
+D17,C,poor,553bab0ef332.png,item,Item ordered,False,Nebulizer,Nebulizer,correct value,0.96
+D17,C,poor,553bab0ef332.png,quantity,Qty,False,7,7,correct value,0.96
+D17,C,poor,553bab0ef332.png,diagnosis_code,Dx code,False,G45.87,G45.87,correct value,0.88
+D18,C,clean,89bc845707c7.png,patient_name,Patient,False,"Evans, Leo","Evans, Leo",correct value,0.96
+D18,C,clean,89bc845707c7.png,date_of_birth,DOB,False,"Apr 28, 1940","Apr 28, 1940",correct value,0.96
+D18,C,clean,89bc845707c7.png,member_id,Policy number,False,M591257853,M591257853,correct value,0.9
+D18,C,clean,89bc845707c7.png,payer,Payer,False,Silver Birch Senior Plan,Silver Birch Senior Plan,correct value,0.96
+D18,C,clean,89bc845707c7.png,practitioner,Ordering practitioner,False,"Uma Lopez, MD","Uma Lopez, MD",correct value,0.956667
+D18,C,clean,89bc845707c7.png,order_date,Date ordered,False,"Mar 05, 2026","Mar 05, 2026",correct value,0.95
+D18,C,clean,89bc845707c7.png,item,Item ordered,False,Folding commode chair,Folding commode chair,correct value,0.96
+D18,C,clean,89bc845707c7.png,quantity,Qty,False,10,10,correct value,0.96
+D18,C,clean,89bc845707c7.png,diagnosis_code,ICD-10 code,False,J42.86,J42.86,correct value,0.91
+D18,C,moderate,262aca6f6d91.jpg,patient_name,Patient,False,"Evans, Leo","Evans, Leo",correct value,0.96
+D18,C,moderate,262aca6f6d91.jpg,date_of_birth,DOB,False,"Apr 28, 1940","Apr 28, 1940",correct value,0.953333
+D18,C,moderate,262aca6f6d91.jpg,member_id,Policy number,False,M591257853,M591257853,correct value,0.91
+D18,C,moderate,262aca6f6d91.jpg,payer,Payer,False,Silver Birch Senior Plan,Silver Birch Senior Plan,correct value,0.96
+D18,C,moderate,262aca6f6d91.jpg,practitioner,Ordering practitioner,False,"Uma Lopez, MD","Uma Lopez, MD",correct value,0.956667
+D18,C,moderate,262aca6f6d91.jpg,order_date,Date ordered,False,"Mar 05, 2026","Mar 05, 2026",correct value,0.96
+D18,C,moderate,262aca6f6d91.jpg,item,Item ordered,False,Folding commode chair,Folding commode chair,correct value,0.956667
+D18,C,moderate,262aca6f6d91.jpg,quantity,Qty,False,10,10,correct value,0.96
+D18,C,moderate,262aca6f6d91.jpg,diagnosis_code,ICD-10 code,False,J42.86,J42.86,correct value,0.84
+D18,C,poor,bfb54cf2aa28.png,patient_name,Patient,False,"Evans, Leo","Evans, Leo",correct value,0.96
+D18,C,poor,bfb54cf2aa28.png,date_of_birth,DOB,False,"Apr 28, 1940","Apr 28, 1940",correct value,0.953333
+D18,C,poor,bfb54cf2aa28.png,member_id,Policy number,False,M591257853,M591257853,correct value,0.92
+D18,C,poor,bfb54cf2aa28.png,payer,Payer,False,Silver Birch Senior Plan,Silver Birch Senior Plan,correct value,0.96
+D18,C,poor,bfb54cf2aa28.png,practitioner,Ordering practitioner,False,"Uma Lopez, MD","Uma Lopez, MD",correct value,0.95
+D18,C,poor,bfb54cf2aa28.png,order_date,Date ordered,False,"Mar 05, 2026","Mar 05, 2026",correct value,0.96
+D18,C,poor,bfb54cf2aa28.png,item,Item ordered,False,Folding commode chair,Folding commode chair,correct value,0.956667
+D18,C,poor,bfb54cf2aa28.png,quantity,Qty,False,10,10,correct value,0.96
+D18,C,poor,bfb54cf2aa28.png,diagnosis_code,ICD-10 code,False,J42.86,J42.86,correct value,0.27
+D19,D,clean,4cb734812de3.png,patient_name,Patient name,False,Jamal Reed,Jamal Reed,correct value,0.96
+D19,D,clean,4cb734812de3.png,date_of_birth,Birth date,False,03/05/1992,03/05/1992,correct value,0.95
+D19,D,clean,4cb734812de3.png,member_id,Member ID,False,,,correct blank,
+D19,D,clean,4cb734812de3.png,payer,Insurance plan,False,Pinewood Benefit Trust,Pinewood Benefit Trust,correct value,0.956667
+D19,D,clean,4cb734812de3.png,practitioner,Ordering physician,False,Dr. Lillian Gupta,Dr. Lillian Gupta,correct value,0.96
+D19,D,clean,4cb734812de3.png,order_date,Date ordered,False,02/27/2026,02/27/2026,correct value,0.96
+D19,D,clean,4cb734812de3.png,item,Item ordered,False,CPAP device,CPAP device,correct value,0.955
+D19,D,clean,4cb734812de3.png,quantity,Qty,False,2,2,correct value,0.95
+D19,D,clean,4cb734812de3.png,diagnosis_code,Dx code,False,E02.7,E02.7,correct value,0.72
+D19,D,moderate,88c3952af750.jpg,patient_name,Patient name,False,Jamal Reed,Jamal Reed,correct value,0.96
+D19,D,moderate,88c3952af750.jpg,date_of_birth,Birth date,False,03/05/1992,03/05/1992,correct value,0.88
+D19,D,moderate,88c3952af750.jpg,member_id,Member ID,False,,,correct blank,
+D19,D,moderate,88c3952af750.jpg,payer,Insurance plan,False,Pinewood Benefit Trust,Pinewood Benefit Trust,correct value,0.96
+D19,D,moderate,88c3952af750.jpg,practitioner,Ordering physician,False,Dr. Lillian Gupta,Dr. Lillian Gupta,correct value,0.96
+D19,D,moderate,88c3952af750.jpg,order_date,Date ordered,False,02/27/2026,02/27/2026,correct value,0.55
+D19,D,moderate,88c3952af750.jpg,item,Item ordered,False,CPAP device,CPAP device,correct value,0.955
+D19,D,moderate,88c3952af750.jpg,quantity,Qty,False,2,2,correct value,0.96
+D19,D,moderate,88c3952af750.jpg,diagnosis_code,Dx code,False,E02.7,E02.7,correct value,0.88
+D19,D,poor,39512edfc747.png,patient_name,Patient name,False,Jamal Reed,Jamal Reed,correct value,0.96
+D19,D,poor,39512edfc747.png,date_of_birth,Birth date,False,03/05/1992,03/05/1992,correct value,0.96
+D19,D,poor,39512edfc747.png,member_id,Member ID,False,,,correct blank,
+D19,D,poor,39512edfc747.png,payer,Insurance plan,False,Pinewood Benefit Trust,Pinewood Benefit Trust,correct value,0.95
+D19,D,poor,39512edfc747.png,practitioner,Ordering physician,False,Dr. Lillian Gupta,Dr. Lillian Gupta,correct value,0.953333
+D19,D,poor,39512edfc747.png,order_date,Date ordered,False,02/27/2026,02/27/2026,correct value,0.92
+D19,D,poor,39512edfc747.png,item,Item ordered,False,CPAP device,CPAP device,correct value,0.955
+D19,D,poor,39512edfc747.png,quantity,Qty,False,2,2,correct value,0.96
+D19,D,poor,39512edfc747.png,diagnosis_code,Dx code,False,E02.7,E02.7,correct value,0.75
+D20,D,clean,101a048d0036.png,patient_name,Name of patient,False,Omar Khan,Omar Khan,correct value,0.96
+D20,D,clean,101a048d0036.png,date_of_birth,DOB,False,"Feb 27, 1968","Feb 27, 1968",correct value,0.96
+D20,D,clean,101a048d0036.png,member_id,Subscriber ID,False,TFA-3265382,TFA-3265382,correct value,0.91
+D20,D,clean,101a048d0036.png,payer,Insurance plan,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.96
+D20,D,clean,101a048d0036.png,practitioner,Ordering practitioner,False,"Grace Diaz, MD","Grace Diaz, MD",correct value,0.963333
+D20,D,clean,101a048d0036.png,order_date,Order date,False,"Oct 05, 2026","Oct 05, 2026",correct value,0.953333
+D20,D,clean,101a048d0036.png,item,Item ordered,False,Walker,Walker,correct value,0.95
+D20,D,clean,101a048d0036.png,quantity,Quantity,False,,,correct blank,
+D20,D,clean,101a048d0036.png,diagnosis_code,ICD-10 code,False,G00.80,G00.80,correct value,0.75
+D20,D,moderate,54aa5aa3153d.jpg,patient_name,Name of patient,False,Omar Khan,Omar Khan,correct value,0.96
+D20,D,moderate,54aa5aa3153d.jpg,date_of_birth,DOB,False,"Feb 27, 1968","Feb 27, 1968",correct value,0.96
+D20,D,moderate,54aa5aa3153d.jpg,member_id,Subscriber ID,False,TFA-3265382,TFA-3265382,correct value,0.91
+D20,D,moderate,54aa5aa3153d.jpg,payer,Insurance plan,False,Lakeshore Community Plan,Lakeshore Community Plan,correct value,0.96
+D20,D,moderate,54aa5aa3153d.jpg,practitioner,Ordering practitioner,False,"Grace Diaz, MD","Grace Diaz, MD",correct value,0.96
+D20,D,moderate,54aa5aa3153d.jpg,order_date,Order date,False,"Oct 05, 2026","Oct 05, 2026",correct value,0.96
+D20,D,moderate,54aa5aa3153d.jpg,item,Item ordered,False,Walker,Walker,correct value,0.96
+D20,D,moderate,54aa5aa3153d.jpg,quantity,Quantity,False,,,correct blank,
+D20,D,moderate,54aa5aa3153d.jpg,diagnosis_code,ICD-10 code,False,G00.80,G00.80,correct value,0.78
+D20,D,poor,cbd874d58abd.png,patient_name,Name of patient,False,Omar Khan,Omar Khan,correct value,0.955
+D20,D,poor,cbd874d58abd.png,date_of_birth,DOB,False,"Feb 27, 1968","Feb 27, 1968",correct value,0.96
+D20,D,poor,cbd874d58abd.png,member_id,Subscriber ID,False,TFA-3265382,TFA-3265382,correct value,0.88
+D20,D,poor,cbd874d58abd.png,payer,Insurance plan,False,Lakeshore Community Plan,takeshore Community Plan,wrong value,0.926667
+D20,D,poor,cbd874d58abd.png,practitioner,Ordering practitioner,False,"Grace Diaz, MD","Grace Diaz, MD",correct value,0.963333
+D20,D,poor,cbd874d58abd.png,order_date,Order date,False,"Oct 05, 2026","Oct 05, 2026",correct value,0.946667
+D20,D,poor,cbd874d58abd.png,item,Item ordered,False,Walker,Walker,correct value,0.96
+D20,D,poor,cbd874d58abd.png,quantity,Quantity,False,,,correct blank,
+D20,D,poor,cbd874d58abd.png,diagnosis_code,ICD-10 code,False,G00.80,G00.80,correct value,0.36
+D21,D,clean,765c5f4f9c19.png,patient_name,Patient name,False,Hugo Marchetti,Hugo Marchetti,correct value,0.96
+D21,D,clean,765c5f4f9c19.png,date_of_birth,Birth date,False,02/24/2001,02/24/2001,correct value,0.96
+D21,D,clean,765c5f4f9c19.png,member_id,Member ID,False,8901-16539,8901-16539,correct value,0.96
+D21,D,clean,765c5f4f9c19.png,payer,Payer,False,Silver Birch Senior Plan,Silver Birch Senior Plan,correct value,0.91
+D21,D,clean,765c5f4f9c19.png,practitioner,Referring provider,False,"Dev Okafor, MD","Dev Okafor, MD",correct value,0.96
+D21,D,clean,765c5f4f9c19.png,order_date,Date of order,False,11/30/2026,11/30/2026,correct value,0.96
+D21,D,clean,765c5f4f9c19.png,item,Item ordered,False,Oxygen concentrator,Oxygen concentrator,correct value,0.96
+D21,D,clean,765c5f4f9c19.png,quantity,Quantity,False,6,6,correct value,0.93
+D21,D,clean,765c5f4f9c19.png,diagnosis_code,ICD-10 code,False,G95.6,G95.6,correct value,0.77
+D21,D,moderate,990f4f294955.jpg,patient_name,Patient name,False,Hugo Marchetti,Hugo Marchetti,correct value,0.96
+D21,D,moderate,990f4f294955.jpg,date_of_birth,Birth date,False,02/24/2001,02/24/2001,correct value,0.96
+D21,D,moderate,990f4f294955.jpg,member_id,Member ID,False,8901-16539,8901-16539,correct value,0.96
+D21,D,moderate,990f4f294955.jpg,payer,Payer,False,Silver Birch Senior Plan,Silver Birch Senior Plan,correct value,0.96
+D21,D,moderate,990f4f294955.jpg,practitioner,Referring provider,False,"Dev Okafor, MD","Dev Okafor, MD",correct value,0.96
+D21,D,moderate,990f4f294955.jpg,order_date,Date of order,False,11/30/2026,11/30/2026,correct value,0.93
+D21,D,moderate,990f4f294955.jpg,item,Item ordered,False,Oxygen concentrator,Oxygen concentrator,correct value,0.86
+D21,D,moderate,990f4f294955.jpg,quantity,Quantity,False,6,6,correct value,0.93
+D21,D,moderate,990f4f294955.jpg,diagnosis_code,ICD-10 code,False,G95.6,G95.6,correct value,0.9
+D21,D,poor,18044439506d.png,patient_name,Patient name,False,Hugo Marchetti,Hugo Marchetti,correct value,0.955
+D21,D,poor,18044439506d.png,date_of_birth,Birth date,False,02/24/2001,02/24/2001,correct value,0.9
+D21,D,poor,18044439506d.png,member_id,Member ID,False,8901-16539,8901-16539,correct value,0.87
+D21,D,poor,18044439506d.png,payer,Payer,False,Silver Birch Senior Plan,Silver Birch Senior Plan,correct value,0.9575
+D21,D,poor,18044439506d.png,practitioner,Referring provider,False,"Dev Okafor, MD",Dev Okafor. MD,correct value,0.906667
+D21,D,poor,18044439506d.png,order_date,Date of order,False,11/30/2026,11/30/2026,correct value,0.86
+D21,D,poor,18044439506d.png,item,Item ordered,False,Oxygen concentrator,Oxygen concentrator,correct value,0.92
+D21,D,poor,18044439506d.png,quantity,Quantity,False,6,6,correct value,0.9
+D21,D,poor,18044439506d.png,diagnosis_code,ICD-10 code,False,G95.6,G95.6,correct value,0.46
+D22,D,clean,7d449126eb58.png,patient_name,Patient name,False,"Turner, Leo","Turner, Leo",correct value,0.96
+D22,D,clean,7d449126eb58.png,date_of_birth,Birth date,False,07-03-1955,07-03-1955,correct value,0.96
+D22,D,clean,7d449126eb58.png,member_id,Member ID,False,M718772671,M718772671,correct value,0.92
+D22,D,clean,7d449126eb58.png,payer,Insurance plan,False,Harbor Life Plan,Harbor Life Plan,correct value,0.96
+D22,D,clean,7d449126eb58.png,practitioner,Referring provider,False,Dr. Farid Kowalski,Dr. Farid Kowalski,correct value,0.96
+D22,D,clean,7d449126eb58.png,order_date,Date ordered,False,06-06-2026,06-06-2026,correct value,0.96
+D22,D,clean,7d449126eb58.png,item,Item ordered,False,Walker,Walker,correct value,0.96
+D22,D,clean,7d449126eb58.png,quantity,Qty,False,9,9,correct value,0.93
+D22,D,clean,7d449126eb58.png,diagnosis_code,ICD-10 code,False,G95.1,G95.1,correct value,0.9
+D22,D,moderate,4242f786c1f2.jpg,patient_name,Patient name,False,"Turner, Leo","Turner, Leo",correct value,0.955
+D22,D,moderate,4242f786c1f2.jpg,date_of_birth,Birth date,False,07-03-1955,07-03-1955,correct value,0.96
+D22,D,moderate,4242f786c1f2.jpg,member_id,Member ID,False,M718772671,M718772671,correct value,0.69
+D22,D,moderate,4242f786c1f2.jpg,payer,Insurance plan,False,Harbor Life Plan,Harbor Life Plan,correct value,0.963333
+D22,D,moderate,4242f786c1f2.jpg,practitioner,Referring provider,False,Dr. Farid Kowalski,Dr. Farid Kowalski,correct value,0.96
+D22,D,moderate,4242f786c1f2.jpg,order_date,Date ordered,False,06-06-2026,06-06-2026,correct value,0.96
+D22,D,moderate,4242f786c1f2.jpg,item,Item ordered,False,Walker,Walker,correct value,0.96
+D22,D,moderate,4242f786c1f2.jpg,quantity,Qty,False,9,9,correct value,0.93
+D22,D,moderate,4242f786c1f2.jpg,diagnosis_code,ICD-10 code,False,G95.1,G95.1,correct value,0.86
+D22,D,poor,b07825484db7.png,patient_name,Patient name,False,"Turner, Leo","Tumer, Leo,",wrong value,0.82
+D22,D,poor,b07825484db7.png,date_of_birth,Birth date,False,07-03-1955,07-03-1955,correct value,0.84
+D22,D,poor,b07825484db7.png,member_id,Member ID,False,M718772671,M7 18772671,correct value,0
+D22,D,poor,b07825484db7.png,payer,Insurance plan,False,Harbor Life Plan,Harbor Life Plan,correct value,0.93
+D22,D,poor,b07825484db7.png,practitioner,Referring provider,False,Dr. Farid Kowalski,Dr. Farid Kowalski,correct value,0.926667
+D22,D,poor,b07825484db7.png,order_date,Date ordered,False,06-06-2026,06 06 2026,correct value,0.913333
+D22,D,poor,b07825484db7.png,item,Item ordered,False,Walker,Walker,correct value,0.79
+D22,D,poor,b07825484db7.png,quantity,Qty,False,9,9,correct value,0.93
+D22,D,poor,b07825484db7.png,diagnosis_code,ICD-10 code,False,G95.1,G95.1,correct value,0.07
+D23,D,clean,d2f9fd91694c.png,patient_name,Patient,False,"Diaz, Victor","Diaz, Victor",correct value,0.96
+D23,D,clean,d2f9fd91694c.png,date_of_birth,Date of birth,False,03-28-1956,03-28-1956,correct value,0.96
+D23,D,clean,d2f9fd91694c.png,member_id,Policy number,False,M781643942,M78 1643942,correct value,0.44
+D23,D,clean,d2f9fd91694c.png,payer,Insurance,False,Red Mesa Health Partners,Red Mesa Health Partners,correct value,0.9575
+D23,D,clean,d2f9fd91694c.png,practitioner,Ordering physician,False,Dr. Dev Young,Dr. Dev Young,correct value,0.96
+D23,D,clean,d2f9fd91694c.png,order_date,Order date,False,04-30-2026,04-30-2026,correct value,0.96
+D23,D,clean,d2f9fd91694c.png,item,Item ordered,False,Hospital bed,Hospital bed,correct value,0.96
+D23,D,clean,d2f9fd91694c.png,quantity,Qty,False,7,7,correct value,0.95
+D23,D,clean,d2f9fd91694c.png,diagnosis_code,Dx code,False,J82.5,J82.5,correct value,0.92
+D23,D,moderate,7d1a9c1e4ebf.jpg,patient_name,Patient,False,"Diaz, Victor","Diaz, Victor",correct value,0.955
+D23,D,moderate,7d1a9c1e4ebf.jpg,date_of_birth,Date of birth,False,03-28-1956,03-28-1956,correct value,0.96
+D23,D,moderate,7d1a9c1e4ebf.jpg,member_id,Policy number,False,M781643942,M78 1643942,correct value,0.3
+D23,D,moderate,7d1a9c1e4ebf.jpg,payer,Insurance,False,Red Mesa Health Partners,Red Mesa Health Partners,correct value,0.96
+D23,D,moderate,7d1a9c1e4ebf.jpg,practitioner,Ordering physician,False,Dr. Dev Young,Dr. Dev Young,correct value,0.95
+D23,D,moderate,7d1a9c1e4ebf.jpg,order_date,Order date,False,04-30-2026,04-30-2026,correct value,0.96
+D23,D,moderate,7d1a9c1e4ebf.jpg,item,Item ordered,False,Hospital bed,Hospital bed,correct value,0.945
+D23,D,moderate,7d1a9c1e4ebf.jpg,quantity,Qty,False,7,7,correct value,0.94
+D23,D,moderate,7d1a9c1e4ebf.jpg,diagnosis_code,Dx code,False,J82.5,J82.5,correct value,0.91
+D23,D,poor,0841a2852e32.png,patient_name,Patient,False,"Diaz, Victor",Diaz. Victor,correct value,0.835
+D23,D,poor,0841a2852e32.png,date_of_birth,Date of birth,False,03-28-1956,03-28 1956,correct value,0.935
+D23,D,poor,0841a2852e32.png,member_id,Policy number,False,M781643942,M78 1643942,correct value,0.31
+D23,D,poor,0841a2852e32.png,payer,Insurance,False,Red Mesa Health Partners,Red Mesa Health Partners,correct value,0.9325
+D23,D,poor,0841a2852e32.png,practitioner,Ordering physician,False,Dr. Dev Young,Dr. Dev Young,correct value,0.873333
+D23,D,poor,0841a2852e32.png,order_date,Order date,False,04-30-2026,04-30 2026,correct value,0.92
+D23,D,poor,0841a2852e32.png,item,Item ordered,False,Hospital bed,Hospital bed,correct value,0.955
+D23,D,poor,0841a2852e32.png,quantity,Qty,False,7,7,correct value,0.96
+D23,D,poor,0841a2852e32.png,diagnosis_code,Dx code,False,J82.5,J82.5,correct value,0.71
+D24,D,clean,cc00057e3e11.png,patient_name,Patient,False,Grace Ito,Grace Ito,correct value,0.93
+D24,D,clean,cc00057e3e11.png,date_of_birth,DOB,False,06/16/1945,06/16/1945,correct value,0.96
+D24,D,clean,cc00057e3e11.png,member_id,Subscriber ID,False,2099-16237,2099-16237,correct value,0.96
+D24,D,clean,cc00057e3e11.png,payer,Payer,False,Summit Valley Insurance,Summit Valley Insurance,correct value,0.956667
+D24,D,clean,cc00057e3e11.png,practitioner,Ordering practitioner,False,"Quinn Reed, NP","Quinn Reed, NP",correct value,0.96
+D24,D,clean,cc00057e3e11.png,order_date,Order date,False,08/31/2026,08/31/2026,correct value,0.96
+D24,D,clean,cc00057e3e11.png,item,Item ordered,False,Heated humidifier,Heated humidifier,correct value,0.96
+D24,D,clean,cc00057e3e11.png,quantity,Qty,False,5,5,correct value,0.95
+D24,D,clean,cc00057e3e11.png,diagnosis_code,Dx code,False,E95.69,E95.69,correct value,0.91
+D24,D,moderate,dfeaa5ead245.jpg,patient_name,Patient,False,Grace Ito,Grace Ito,correct value,0.85
+D24,D,moderate,dfeaa5ead245.jpg,date_of_birth,DOB,False,06/16/1945,06/16/1945,correct value,0.96
+D24,D,moderate,dfeaa5ead245.jpg,member_id,Subscriber ID,False,2099-16237,2099-16237,correct value,0.96
+D24,D,moderate,dfeaa5ead245.jpg,payer,Payer,False,Summit Valley Insurance,Summit Valley Insurance,correct value,0.96
+D24,D,moderate,dfeaa5ead245.jpg,practitioner,Ordering practitioner,False,"Quinn Reed, NP","Quinn Reed, NP",correct value,0.953333
+D24,D,moderate,dfeaa5ead245.jpg,order_date,Order date,False,08/31/2026,08/31/2026,correct value,0.96
+D24,D,moderate,dfeaa5ead245.jpg,item,Item ordered,False,Heated humidifier,Heated humidifier,correct value,0.96
+D24,D,moderate,dfeaa5ead245.jpg,quantity,Qty,False,5,5,correct value,0.96
+D24,D,moderate,dfeaa5ead245.jpg,diagnosis_code,Dx code,False,E95.69,E95.69,correct value,0.92
+D24,D,poor,843b714105c0.png,patient_name,Patient,False,Grace Ito,Grace Ito,correct value,0.935
+D24,D,poor,843b714105c0.png,date_of_birth,DOB,False,06/16/1945,06/16/1945,correct value,0.95
+D24,D,poor,843b714105c0.png,member_id,Subscriber ID,False,2099-16237,2099-16237,correct value,0.96
+D24,D,poor,843b714105c0.png,payer,Payer,False,Summit Valley Insurance,Summit Valley Insurance,correct value,0.866667
+D24,D,poor,843b714105c0.png,practitioner,Ordering practitioner,False,"Quinn Reed, NP","Quinn Reed, NP",correct value,0.956667
+D24,D,poor,843b714105c0.png,order_date,Order date,False,08/31/2026,08/31/2026,correct value,0.72
+D24,D,poor,843b714105c0.png,item,Item ordered,False,Heated humidifier,Heated humidifier,correct value,0.955
+D24,D,poor,843b714105c0.png,quantity,Qty,False,5,5,correct value,0.96
+D24,D,poor,843b714105c0.png,diagnosis_code,Dx code,False,E95.69,E95.69,correct value,0.8

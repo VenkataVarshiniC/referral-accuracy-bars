@@ -1,0 +1,31 @@
+{
+ "note": "Recorded before any held-out form existed. The commit that adds this file is the freeze.",
+ "sha256": {
+  "PREREGISTRATION.md": "0ed376d538451702e914822182ac8dea424e003762d67772b394ed58e80931d1",
+  "config.json": "209288f0856a9939e8519cbc126ef2557f7bbc2635b7dac0c8993428e2783aea",
+  "make_dataset.py": "87bae0e4166cc3382ee1db4c0e6cb1e89f2bc0ca891711906a1ade6f07678cbc",
+  "extract.py": "f779c1d1a3864430481299e051be89eda237b252aae3870da13e346c9d7498e9",
+  "evaluate.py": "6d4d605bb3cb766b72b8eb04b23ac508e464716b057cdfdfa8ea47d05285f437",
+  "policies.py": "03c405fe79779bc25554d7afbf09bcde19fc2b924a577f2934bba4e6bb8429f9"
+ },
+ "engine": "tesseract 5.3.4",
+ "python": "3.13.18",
+ "system": "Ubuntu 24.04",
+ "packages": {
+  "pytesseract": "0.3.13",
+  "rapidocr": "3.10.1",
+  "onnxruntime": "1.32.0",
+  "opencv-python-headless": "5.1.0.95",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "rapidfuzz": "4.0.1"
+ },
+ "tesseract_model_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+ "font_sha256": {
+  "liberation/LiberationSans-Regular.ttf": "4659bc0c58c5028dd488ec928d41d9265db43d9b669fc14ca8b0832daca7b144",
+  "liberation/LiberationSerif-Regular.ttf": "705903ae1382f0150f115d6f10a30f5b2f3d6ade649c474afe6366c39174fb65",
+  "liberation/LiberationMono-Regular.ttf": "395fa5ab8d40c8eba390ced528744ea75a7f69aabf3e68b6f925ca0e39a27370",
+  "dejavu/DejaVuSans.ttf": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280",
+  "freefont/FreeSerif.ttf": "c57bf5de095af4e070c2acb5bce634316409ed4203b5098f4fdadb691dc7b3d2"
+ }
+}

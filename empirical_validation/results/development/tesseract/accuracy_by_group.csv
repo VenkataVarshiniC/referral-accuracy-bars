@@ -1,0 +1,9 @@
+group,condition,referrals,right,readings,accuracy,low,high
+all,clean,24,215,216,0.99537,0.986111,1
+all,moderate,24,214,216,0.990741,0.976852,1
+all,poor,24,203,216,0.939815,0.912037,0.962963
+all,all scans,24,632,648,0.975309,0.962963,0.986111
+seen layouts,clean,24,215,216,0.99537,0.986111,1
+seen layouts,moderate,24,214,216,0.990741,0.976852,1
+seen layouts,poor,24,203,216,0.939815,0.912037,0.962963
+seen layouts,all scans,24,632,648,0.975309,0.962963,0.986111
