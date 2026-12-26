@@ -1,0 +1,109 @@
+image,seconds,failure,mean_confidence,ink,signature
+0033d198e895.jpg,9.065,,0.9943,0.0,unsigned
+0434e114c897.png,4.698,,0.9967,0.0,unsigned
+0cc6b5b0ee6c.jpg,8.178,,0.9861,0.0295,signed
+0f3bdbb3ad46.png,5.708,,0.9966,0.0,unsigned
+12913f285a03.jpg,9.826,,0.9883,,not found
+144a1ae35f3c.png,10.293,,0.9964,0.0,unsigned
+1534535de305.jpg,4.562,,0.9786,,not found
+15a77c7119dc.jpg,4.817,,0.9958,0.0644,signed
+16e63415e90b.png,13.684,,0.9865,,not found
+1ce877abd6b1.png,8.274,,0.8815,,not found
+218582050e65.png,6.183,,0.9945,0.0,unsigned
+2e6939bef1ea.png,4.746,,0.9943,,not found
+2ed5fab016d2.png,10.17,,0.9928,0.0,unsigned
+2fbd42b75da2.png,7.183,,0.9909,0.0576,signed
+374606d6de10.png,5.069,,0.9734,,not found
+38a054f4a2e2.png,5.232,,0.9913,0.0,unsigned
+3a7df15709cb.jpg,4.869,,0.9962,0.0,unsigned
+3c42891d7199.png,4.089,,0.9949,,not found
+40e31f0b4f83.png,5.379,,0.9642,,not found
+424632edc211.png,5.542,,0.9898,,not found
+44752b2b790b.png,5.477,,0.9964,0.0503,signed
+452534ce6b57.jpg,4.701,,0.9816,,not found
+463ca20fd257.png,4.175,,0.9883,0.0471,signed
+4720fe541da4.jpg,4.177,,0.9951,,not found
+4aa6377a909c.jpg,4.503,,0.9865,0.0,unsigned
+51a4ff8ccd0a.jpg,4.167,,0.9822,0.0497,signed
+525106c93ded.jpg,5.453,,0.9876,0.0,unsigned
+5254909f8048.png,4.596,,0.9904,0.0,unsigned
+53adcc20257c.png,4.306,,0.9946,0.0,unsigned
+551d85025c01.png,4.647,,0.9477,,not found
+58bbb4660fd5.png,4.356,,0.9959,0.0,unsigned
+640ac970a1c9.png,4.36,,0.9958,0.0,unsigned
+653ab73f2741.png,4.326,,0.9984,0.0069,unsigned
+65e33c95d630.jpg,4.702,,0.9934,,not found
+6786ecab59fa.png,5.002,,0.9866,0.0669,signed
+67de6c77ee82.png,4.205,,0.9641,0.0667,signed
+6c4d2e9b1706.jpg,3.972,,0.9918,0.0,unsigned
+6cd0c328b00f.png,5.311,,0.9923,0.0,unsigned
+6fc0986b9432.jpg,4.545,,0.9919,,not found
+717368480792.png,5.045,,0.9865,0.0444,signed
+729e2712ed5d.png,5.084,,0.9584,,not found
+742a638f18ff.png,4.481,,0.9935,0.0624,signed
+7e70597a8010.jpg,5.13,,0.9834,0.0471,signed
+7f867fce095d.jpg,5.013,,0.9845,0.031,signed
+825dffc2d77b.jpg,4.106,,0.9902,0.04,signed
+8314f4ff0901.jpg,4.183,,0.9856,0.0,unsigned
+8a9e0130b70b.png,4.47,,0.9848,0.0,unsigned
+8b2303bca52d.jpg,3.861,,0.994,,not found
+8d6a18dc1ea6.png,4.272,,0.9953,0.0496,signed
+8fcb1ce15206.jpg,4.338,,0.9935,0.0,unsigned
+904c4ec6256c.png,4.383,,0.9981,,not found
+92830d922b7d.jpg,4.079,,0.9888,0.0,unsigned
+96602e014c31.jpg,5.202,,0.9839,0.0217,signed
+99829f93f489.png,5.189,,0.9964,0.0,unsigned
+9cea643a6086.png,4.172,,0.9964,0.0,unsigned
+a27b673411b3.png,4.507,,0.993,0.0,unsigned
+a35432ddee57.png,4.57,,0.991,,not found
+a38b19aa3041.png,4.245,,0.9951,0.0359,signed
+a5651e198abd.jpg,5.265,,0.9905,0.0273,signed
+a66ae9f08b21.png,5.535,,0.9979,,not found
+a87c62f4657a.jpg,5.02,,0.993,,not found
+aa7b083f2e73.png,5.341,,0.9932,0.0,unsigned
+ab368c3d25a7.png,4.648,,0.9976,0.0056,unsigned
+ab82bbef698d.png,5.02,,0.9835,0.0777,signed
+ae2db690be04.png,6.258,,0.9911,0.0,unsigned
+b17e413cd948.png,4.354,,0.99,0.0609,signed
+b4b7c07438b2.png,3.892,,0.9752,,not found
+b4e2ef706c2d.png,4.352,,0.986,,not found
+b77efbf8bca9.jpg,4.732,,0.9847,0.0,unsigned
+b8d965b1b69c.png,4.061,,0.9663,0.0,unsigned
+b8e7e63e60eb.png,5.33,,0.9878,0.0,unsigned
+ba3d45161de6.png,5.004,,0.9959,0.0,unsigned
+baa5d00cf817.png,4.232,,0.995,0.0,unsigned
+bdce5fbdd963.jpg,3.985,,0.9833,0.0311,signed
+bf11c7422070.png,4.381,,0.9894,,not found
+c057430a217e.png,5.392,,0.9906,0.0,unsigned
+c083f42fed33.png,4.066,,0.9976,,not found
+c4c6bc3c27db.png,5.192,,0.9897,0.0352,signed
+c552d8bb9069.jpg,4.934,,0.9918,0.0,unsigned
+c6c7272faf05.jpg,4.79,,0.9955,0.0,unsigned
+c6fe45eafddf.png,5.011,,0.99,0.0559,signed
+c90d133fcd6a.png,4.128,,0.9966,,not found
+caca011183de.png,3.976,,0.9895,0.0988,signed
+cb6025b521de.png,4.389,,0.9899,,not found
+cfd87cdcc298.png,4.705,,0.9884,0.0,unsigned
+d0c0128c8f4f.png,3.874,,0.9968,,not found
+d3998aafb291.jpg,3.763,,0.9932,,not found
+d5d02765395e.png,4.063,,0.9977,0.0,unsigned
+d75d44f1d89b.png,4.966,,0.9844,0.0,unsigned
+d88bad540f1a.jpg,4.102,,0.9898,,not found
+da31480c9df4.png,3.984,,0.9955,0.0066,unsigned
+dc8871f5c02a.png,4.212,,0.9932,0.0,unsigned
+de46b1d42040.png,4.282,,0.9954,0.0533,signed
+e29d4dde2bb9.png,4.209,,0.9949,,not found
+e3c8367eb3b6.png,4.147,,0.9795,0.0591,signed
+e5d15c9856b7.png,4.966,,0.9796,0.0495,signed
+e7023c28f1d0.jpg,4.841,,0.996,0.0,unsigned
+e9914c88dcff.jpg,4.609,,0.9966,,not found
+eb9d0a252c75.png,4.968,,0.9951,0.0,unsigned
+efc1dd7e134b.png,4.832,,0.9796,0.0987,signed
+f0017cc9f48f.jpg,5.604,,0.98,0.0,unsigned
+f37e6b259202.jpg,4.344,,0.9931,0.0,unsigned
+f5c3513276c5.png,4.393,,0.9859,,not found
+f80734825712.jpg,4.931,,0.9848,0.0143,signed
+f977a4fba1e6.jpg,4.565,,0.9717,0.0362,signed
+fa983239dce5.png,5.874,,0.9932,0.0356,signed
+ff785c2f9230.png,4.121,,0.9986,,not found
+ff85cbd740ea.png,4.67,,0.9908,0.0,unsigned

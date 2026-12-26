@@ -1,0 +1,361 @@
+referral,field,answer,printed,label,new_wording
+T01,patient_name,Hugo Abernathy,"Abernathy, Hugo",Patient,0
+T01,date_of_birth,1941-12-01,12/01/1941,Date of birth,0
+T01,member_id,M913085766,M913085766,Subscriber ID,0
+T01,payer,,,Insurance,0
+T01,practitioner,Kira Khan,Dr. Kira Khan,Ordering physician,0
+T01,order_date,2026-01-30,01/30/2026,Date of order,0
+T01,item,Pressure relief mattress,Pressure relief mattress,Item,0
+T01,quantity,10,10,Quantity,0
+T01,diagnosis_code,C49.36,C49.36,ICD-10 code,0
+T01,signature,unsigned,,Practitioner signature,0
+T02,patient_name,Uma Flores,Uma Flores,Name of patient,0
+T02,date_of_birth,1997-03-15,03/15/1997,Date of birth,0
+T02,member_id,M454699148,M454699148,Policy number,0
+T02,payer,Silver Birch Senior Plan,Silver Birch Senior Plan,Payer,0
+T02,practitioner,Hugo Kowalski,"Hugo Kowalski, MD",Ordering practitioner,0
+T02,order_date,2026-06-09,06/09/2026,Date ordered,0
+T02,item,Lightweight manual wheelchair,Lightweight manual wheelchair,Equipment,0
+T02,quantity,1,1,Quantity,0
+T02,diagnosis_code,Z05.8,Z05.8,ICD-10 code,0
+T02,signature,unsigned,,Signature,0
+T03,patient_name,Cara Abernathy,"Abernathy, Cara",Patient,0
+T03,date_of_birth,1935-01-16,01-16-1935,DOB,0
+T03,member_id,2041-16881,2041-16881,Policy number,0
+T03,payer,Silver Birch Senior Plan,Silver Birch Senior Plan,Payer,0
+T03,practitioner,Quinn Adams,"Quinn Adams, NP",Ordering practitioner,0
+T03,order_date,2026-04-15,04-15-2026,Date of order,0
+T03,item,Nebulizer,Nebulizer,Equipment,0
+T03,quantity,4,4,Qty,0
+T03,diagnosis_code,J05.2,J05.2,Dx code,0
+T03,signature,unsigned,,Signature,0
+T04,patient_name,Ana Owens,Ana Owens,Patient,0
+T04,date_of_birth,1959-01-29,01-29-1959,DOB,0
+T04,member_id,6206-43635,6206-43635,Subscriber ID,0
+T04,payer,Northfield Health,Northfield Health,Insurance,0
+T04,practitioner,Desmond Khan,"Desmond Khan, MD",Ordering practitioner,0
+T04,order_date,2026-05-24,05-24-2026,Order date,0
+T04,item,Lightweight manual wheelchair,Lightweight manual wheelchair,Item ordered,0
+T04,quantity,6,6,Quantity,0
+T04,diagnosis_code,I42.9,I42.9,Dx code,0
+T04,signature,signed,,Practitioner signature,0
+T05,patient_name,Leo Brown,"Brown, Leo",Patient name,0
+T05,date_of_birth,1942-10-19,10-19-1942,DOB,0
+T05,member_id,4077-38440,4077-38440,Subscriber ID,0
+T05,payer,Copper River Mutual,Copper River Mutual,Payer,0
+T05,practitioner,Hugo Kowalski,Dr. Hugo Kowalski,Ordering physician,0
+T05,order_date,2026-05-07,05-07-2026,Date ordered,0
+T05,item,Standard wheelchair,Standard wheelchair,Item,0
+T05,quantity,5,5,Qty,0
+T05,diagnosis_code,,,ICD-10 code,0
+T05,signature,signed,,Signature,0
+T06,patient_name,Ben Owens,Ben Owens,Patient name,0
+T06,date_of_birth,1968-07-16,"Jul 16, 1968",Date of birth,0
+T06,member_id,M833975725,M833975725,Member ID,0
+T06,payer,Copper River Mutual,Copper River Mutual,Insurance,0
+T06,practitioner,Maya Okafor,"Maya Okafor, MD",Referring provider,0
+T06,order_date,2026-01-25,"Jan 25, 2026",Date of order,0
+T06,item,CPAP device,CPAP device,Item ordered,0
+T06,quantity,7,7,Quantity,0
+T06,diagnosis_code,J14.36,J14.36,ICD-10 code,0
+T06,signature,unsigned,,Signature,0
+T07,patient_name,Priya Marchetti,"Marchetti, Priya",Patient name,0
+T07,date_of_birth,1979-10-12,10-12-1979,Birth date,0
+T07,member_id,2455-36486,2455-36486,Policy number,0
+T07,payer,Lakeshore Community Plan,Lakeshore Community Plan,Payer,0
+T07,practitioner,Yusuf Patel,"Yusuf Patel, NP",Ordering physician,0
+T07,order_date,2026-09-08,09-08-2026,Order date,0
+T07,item,Knee brace,Knee brace,Equipment,0
+T07,quantity,2,2,Qty,0
+T07,diagnosis_code,M78.3,M78.3,Dx code,0
+T07,signature,unsigned,,Signature,0
+T08,patient_name,Noor Young,Noor Young,Name of patient,0
+T08,date_of_birth,1976-05-23,05-23-1976,DOB,0
+T08,member_id,4290-67941,4290-67941,Subscriber ID,0
+T08,payer,Northfield Health,Northfield Health,Insurance plan,0
+T08,practitioner,Farid Brown,Dr. Farid Brown,Referring provider,0
+T08,order_date,2026-03-13,03-13-2026,Order date,0
+T08,item,Knee brace,Knee brace,Item,0
+T08,quantity,6,6,Qty,0
+T08,diagnosis_code,S71.18,S71.18,ICD-10 code,0
+T08,signature,unsigned,,Signature,0
+T09,patient_name,Zoe Turner,"Turner, Zoe",Name of patient,0
+T09,date_of_birth,1992-01-03,01/03/1992,Birth date,0
+T09,member_id,3049-34879,3049-34879,Member ID,0
+T09,payer,Copper River Mutual,Copper River Mutual,Insurance,0
+T09,practitioner,Sam Chen,Dr. Sam Chen,Ordering physician,0
+T09,order_date,,,Date of order,0
+T09,item,Folding commode chair,Folding commode chair,Item,0
+T09,quantity,1,1,Quantity,0
+T09,diagnosis_code,J08.2,J08.2,Dx code,0
+T09,signature,signed,,Practitioner signature,0
+T10,patient_name,Zoe Okafor,"Okafor, Zoe",Name of patient,0
+T10,date_of_birth,1981-10-26,"Oct 26, 1981",Birth date,0
+T10,member_id,M048543136,M048543136,Member ID,0
+T10,payer,Crestline Care,Crestline Care,Insurance plan,0
+T10,practitioner,Yusuf Silva,"Yusuf Silva, MD",Ordering practitioner,0
+T10,order_date,2026-01-13,"Jan 13, 2026",Date of order,0
+T10,item,Knee brace,Knee brace,Equipment,0
+T10,quantity,9,9,Quantity,0
+T10,diagnosis_code,S01.84,S01.84,Diagnosis code,0
+T10,signature,signed,,Practitioner signature,0
+T11,patient_name,Iris Diaz,Iris Diaz,Patient,0
+T11,date_of_birth,1988-04-03,04/03/1988,Birth date,0
+T11,member_id,M603460479,M603460479,Member ID,0
+T11,payer,Atlas Family Coverage,Atlas Family Coverage,Insurance,0
+T11,practitioner,Quinn Adams,"Quinn Adams, NP",Referring provider,0
+T11,order_date,2026-02-05,02/05/2026,Order date,0
+T11,item,Standard wheelchair,Standard wheelchair,Item ordered,0
+T11,quantity,2,2,Quantity,0
+T11,diagnosis_code,G00.61,G00.61,ICD-10 code,0
+T11,signature,unsigned,,Practitioner signature,0
+T12,patient_name,Quinn Diaz,Quinn Diaz,Name of patient,0
+T12,date_of_birth,1964-06-30,"Jun 30, 1964",Birth date,0
+T12,member_id,7974-96112,7974-96112,Member ID,0
+T12,payer,Northfield Health,Northfield Health,Payer,0
+T12,practitioner,Maya Marchetti,Dr. Maya Marchetti,Referring provider,0
+T12,order_date,2026-06-05,"Jun 05, 2026",Order date,0
+T12,item,Standard wheelchair,Standard wheelchair,Item ordered,0
+T12,quantity,10,10,Quantity,0
+T12,diagnosis_code,J47.7,J47.7,ICD-10 code,0
+T12,signature,signed,,Signature,0
+T13,patient_name,Harriet Adams,Harriet Adams,Name of patient,0
+T13,date_of_birth,1963-06-17,"Jun 17, 1963",Birth date,0
+T13,member_id,6548-39721,6548-39721,Subscriber ID,0
+T13,payer,Summit Valley Insurance,Summit Valley Insurance,Payer,0
+T13,practitioner,Elena Oyelaran,"Elena Oyelaran, MD",Referring provider,0
+T13,order_date,2026-09-29,"Sep 29, 2026",Date of order,0
+T13,item,Knee brace,Knee brace,Item,0
+T13,quantity,,,Quantity,0
+T13,diagnosis_code,J39.48,J39.48,Dx code,0
+T13,signature,unsigned,,Practitioner signature,0
+T14,patient_name,Cara Lindqvist,Cara Lindqvist,Patient,0
+T14,date_of_birth,1938-02-23,02/23/1938,DOB,0
+T14,member_id,M871192830,M871192830,Policy number,0
+T14,payer,Crestline Care,Crestline Care,Insurance,0
+T14,practitioner,Anselm Hughes,"Anselm Hughes, MD",Ordering practitioner,0
+T14,order_date,2026-06-08,06/08/2026,Date of order,0
+T14,item,Oxygen concentrator,Oxygen concentrator,Equipment,0
+T14,quantity,3,3,Qty,0
+T14,diagnosis_code,C55.19,C55.19,ICD-10 code,0
+T14,signature,signed,,Signature,0
+T15,patient_name,Cara Turner,"Turner, Cara",Name of patient,0
+T15,date_of_birth,1972-05-07,05/07/1972,Date of birth,0
+T15,member_id,M995508015,M995508015,Subscriber ID,0
+T15,payer,Bluestone Mutual,Bluestone Mutual,Payer,0
+T15,practitioner,Sam Abernathy,Dr. Sam Abernathy,Ordering physician,0
+T15,order_date,2026-08-04,08/04/2026,Order date,0
+T15,item,CPAP device,CPAP device,Item ordered,0
+T15,quantity,12,12,Qty,0
+T15,diagnosis_code,Z21.44,Z21.44,Dx code,0
+T15,signature,signed,,Signature,0
+T16,patient_name,Hugo Nguyen,Hugo Nguyen,Name of patient,0
+T16,date_of_birth,1977-12-16,12/16/1977,Birth date,0
+T16,member_id,M549646308,M549646308,Policy number,0
+T16,payer,Evergreen Assurance,Evergreen Assurance,Insurance plan,0
+T16,practitioner,Leo Kowalski,"Leo Kowalski, MD",Ordering physician,0
+T16,order_date,2026-01-25,01/25/2026,Date of order,0
+T16,item,Walker,Walker,Item,0
+T16,quantity,4,4,Quantity,0
+T16,diagnosis_code,Z74.50,Z74.50,Diagnosis code,0
+T16,signature,unsigned,,Signature,0
+T17,patient_name,Lillian Whitfield,"Whitfield, Lillian",Full name,1
+T17,date_of_birth,1987-11-07,"Nov 07, 1987",Date of birth,0
+T17,member_id,9302-80743,9302-80743,Insurance ID no.,1
+T17,payer,Evergreen Assurance,Evergreen Assurance,Carrier,1
+T17,practitioner,Ben Turner,"Ben Turner, MD",Requesting clinician,1
+T17,order_date,2026-01-10,"Jan 10, 2026",Date written,1
+T17,item,Walker,Walker,Product requested,1
+T17,quantity,2,2,Quantity,0
+T17,diagnosis_code,,,Diagnosis code,0
+T17,signature,unsigned,,Physician signature,1
+T18,patient_name,Lillian Miller,Lillian Miller,Name of patient,0
+T18,date_of_birth,2002-11-14,11/14/2002,Born,1
+T18,member_id,TFA-0419684,TFA-0419684,Policy number,0
+T18,payer,Pinewood Benefit Trust,Pinewood Benefit Trust,Carrier,1
+T18,practitioner,Sam Nguyen,Dr. Sam Nguyen,Requesting clinician,1
+T18,order_date,2026-05-28,05/28/2026,Date ordered,0
+T18,item,Patient lift with sling,Patient lift with sling,Equipment,0
+T18,quantity,3,3,Units,1
+T18,diagnosis_code,,,ICD code,1
+T18,signature,unsigned,,Authorized signature,1
+T19,patient_name,Priya Fitzgerald,Priya Fitzgerald,Patient name,0
+T19,date_of_birth,1949-08-05,08/05/1949,D.O.B.,1
+T19,member_id,3638-10804,3638-10804,Policy number,0
+T19,payer,Silver Birch Senior Plan,Silver Birch Senior Plan,Health plan,1
+T19,practitioner,Kira Flores,Dr. Kira Flores,Prescriber,1
+T19,order_date,2026-06-17,06/17/2026,Order date,0
+T19,item,Oxygen concentrator,Oxygen concentrator,Equipment,0
+T19,quantity,3,3,Quantity,0
+T19,diagnosis_code,J86.9,J86.9,Dx code,0
+T19,signature,signed,,Physician signature,1
+T20,patient_name,Yusuf Marchetti,Yusuf Marchetti,Full name,1
+T20,date_of_birth,1968-01-11,01/11/1968,Date of birth,0
+T20,member_id,7020-63946,7020-63946,Member ID,0
+T20,payer,Red Mesa Health Partners,Red Mesa Health Partners,Health plan,1
+T20,practitioner,Elena Hughes,"Elena Hughes, MD",Ordering physician,0
+T20,order_date,2026-02-03,02/03/2026,Rx date,1
+T20,item,Quad cane,Quad cane,Item ordered,0
+T20,quantity,3,3,Units,1
+T20,diagnosis_code,Z85.4,Z85.4,Primary diagnosis,1
+T20,signature,unsigned,,Authorized signature,1
+T21,patient_name,Victor Ramirez,"Ramirez, Victor",Patient,0
+T21,date_of_birth,1977-07-23,"Jul 23, 1977",D.O.B.,1
+T21,member_id,M073924269,M073924269,Beneficiary number,1
+T21,payer,Bluestone Mutual,Bluestone Mutual,Health plan,1
+T21,practitioner,Wendy Silva,"Wendy Silva, MD",Requesting clinician,1
+T21,order_date,2026-07-28,"Jul 28, 2026",Date written,1
+T21,item,Oxygen concentrator,Oxygen concentrator,Item ordered,0
+T21,quantity,10,10,Units,1
+T21,diagnosis_code,J65.67,J65.67,Primary diagnosis,1
+T21,signature,unsigned,,Physician signature,1
+T22,patient_name,Sam Marchetti,"Marchetti, Sam",Full name,1
+T22,date_of_birth,1944-08-14,08/14/1944,Born,1
+T22,member_id,,,Member ID,0
+T22,payer,Silver Birch Senior Plan,Silver Birch Senior Plan,Payer,0
+T22,practitioner,Wendy Gupta,"Wendy Gupta, MD",Prescriber,1
+T22,order_date,2026-02-18,02/18/2026,Rx date,1
+T22,item,Hospital bed,Hospital bed,Product requested,1
+T22,quantity,2,2,Units,1
+T22,diagnosis_code,R64.8,R64.8,Diagnosis code,0
+T22,signature,signed,,Authorized signature,1
+T23,patient_name,Harriet Owens,Harriet Owens,Client name,1
+T23,date_of_birth,1941-03-14,03-14-1941,Date of birth,0
+T23,member_id,3309-94580,3309-94580,Member ID,0
+T23,payer,Northfield Health,Northfield Health,Payer,0
+T23,practitioner,Leo Hughes,"Leo Hughes, MD",Requesting clinician,1
+T23,order_date,2026-07-29,07-29-2026,Date of order,0
+T23,item,Knee brace,Knee brace,Item,0
+T23,quantity,,,Quantity,0
+T23,diagnosis_code,C71.48,C71.48,ICD-10 code,0
+T23,signature,unsigned,,Practitioner signature,0
+T24,patient_name,Yusuf Whitfield,"Whitfield, Yusuf",Name of patient,0
+T24,date_of_birth,1973-02-20,"Feb 20, 1973",D.O.B.,1
+T24,member_id,4768-58587,4768-58587,Beneficiary number,1
+T24,payer,Evergreen Assurance,Evergreen Assurance,Insurance plan,0
+T24,practitioner,Grace Lopez,"Grace Lopez, MD",Requesting clinician,1
+T24,order_date,2026-03-29,"Mar 29, 2026",Date written,1
+T24,item,Walker,Walker,Item,0
+T24,quantity,3,3,Quantity,0
+T24,diagnosis_code,L90.5,L90.5,Primary diagnosis,1
+T24,signature,signed,,Authorized signature,1
+T25,patient_name,Grace Adams,Grace Adams,Client name,1
+T25,date_of_birth,2002-04-02,04-02-2002,Born,1
+T25,member_id,LDD-4123645,LDD-4123645,Insurance ID no.,1
+T25,payer,Summit Valley Insurance,Summit Valley Insurance,Insurance plan,0
+T25,practitioner,Marcus Kowalski,"Marcus Kowalski, MD",Requesting clinician,1
+T25,order_date,2026-01-19,01-19-2026,Date written,1
+T25,item,Lightweight manual wheelchair,Lightweight manual wheelchair,Description of equipment,1
+T25,quantity,6,6,Units,1
+T25,diagnosis_code,I91.7,I91.7,Primary diagnosis,1
+T25,signature,signed,,Physician signature,1
+T26,patient_name,Grace Turner,"Turner, Grace",Patient,0
+T26,date_of_birth,1947-10-04,"Oct 04, 1947",Born,1
+T26,member_id,M557221802,M557221802,Beneficiary number,1
+T26,payer,Lakeshore Community Plan,Lakeshore Community Plan,Carrier,1
+T26,practitioner,Yusuf Brown,"Yusuf Brown, NP",Referring provider,0
+T26,order_date,2026-04-07,"Apr 07, 2026",Rx date,1
+T26,item,CPAP device,CPAP device,Product requested,1
+T26,quantity,3,3,Quantity,0
+T26,diagnosis_code,N76.78,N76.78,Primary diagnosis,1
+T26,signature,unsigned,,Practitioner signature,0
+T27,patient_name,Jamal Miller,"Miller, Jamal",Patient,0
+T27,date_of_birth,1990-06-09,06-09-1990,D.O.B.,1
+T27,member_id,2026-39925,2026-39925,Member ID,0
+T27,payer,Pinewood Benefit Trust,Pinewood Benefit Trust,Payer,0
+T27,practitioner,Lillian Khan,"Lillian Khan, NP",Ordering practitioner,0
+T27,order_date,2026-03-22,03-22-2026,Rx date,1
+T27,item,CPAP device,CPAP device,Item,0
+T27,quantity,12,12,Qty,0
+T27,diagnosis_code,,,Diagnosis code,0
+T27,signature,unsigned,,Signature,0
+T28,patient_name,Priya Hughes,"Hughes, Priya",Patient name,0
+T28,date_of_birth,1958-08-21,08/21/1958,Date of birth,0
+T28,member_id,JTN-1778965,JTN-1778965,Member ID,0
+T28,payer,,,Carrier,1
+T28,practitioner,Uma Silva,"Uma Silva, MD",Referring provider,0
+T28,order_date,2026-09-14,09/14/2026,Date of order,0
+T28,item,Knee brace,Knee brace,Description of equipment,1
+T28,quantity,4,4,Quantity,0
+T28,diagnosis_code,M85.02,M85.02,ICD code,1
+T28,signature,signed,,Authorized signature,1
+T29,patient_name,Cara Jones,Cara Jones,Full name,1
+T29,date_of_birth,1971-02-02,"Feb 02, 1971",Date of birth,0
+T29,member_id,MHM-5891247,MHM-5891247,Insurance ID no.,1
+T29,payer,Crestline Care,Crestline Care,Insurance,0
+T29,practitioner,Victor Brown,Dr. Victor Brown,Prescriber,1
+T29,order_date,2026-11-17,"Nov 17, 2026",Date ordered,0
+T29,item,Walker,Walker,Description of equipment,1
+T29,quantity,9,9,Units,1
+T29,diagnosis_code,M55.2,M55.2,ICD-10 code,0
+T29,signature,signed,,Practitioner signature,0
+T30,patient_name,Uma Kowalski,Uma Kowalski,Client name,1
+T30,date_of_birth,1989-11-18,11/18/1989,Date of birth,0
+T30,member_id,6706-87353,6706-87353,Insurance ID no.,1
+T30,payer,Copper River Mutual,Copper River Mutual,Insurance plan,0
+T30,practitioner,Quinn Hughes,"Quinn Hughes, NP",Prescriber,1
+T30,order_date,2026-11-05,11/05/2026,Date written,1
+T30,item,Standard wheelchair,Standard wheelchair,Equipment,0
+T30,quantity,6,6,No. of units,1
+T30,diagnosis_code,L58.1,L58.1,ICD code,1
+T30,signature,unsigned,,Practitioner signature,0
+T31,patient_name,Hugo Whitfield,Hugo Whitfield,Patient,0
+T31,date_of_birth,1943-11-17,11-17-1943,D.O.B.,1
+T31,member_id,6383-23875,6383-23875,Beneficiary number,1
+T31,payer,Evergreen Assurance,Evergreen Assurance,Health plan,1
+T31,practitioner,Anselm Hughes,"Anselm Hughes, NP",Prescriber,1
+T31,order_date,2026-07-01,07-01-2026,Order date,0
+T31,item,Insulin pump supplies,Insulin pump supplies,Item,0
+T31,quantity,6,6,Units,1
+T31,diagnosis_code,C35.92,C35.92,Dx code,0
+T31,signature,signed,,Authorized signature,1
+T32,patient_name,Ana Patel,Ana Patel,Name of patient,0
+T32,date_of_birth,1995-11-05,"Nov 05, 1995",Date of birth,0
+T32,member_id,NFB-9388957,NFB-9388957,Subscriber ID,0
+T32,payer,Northfield Health,Northfield Health,Carrier,1
+T32,practitioner,Noor Silva,Dr. Noor Silva,Ordering practitioner,0
+T32,order_date,2026-07-23,"Jul 23, 2026",Date of order,0
+T32,item,Oxygen concentrator,Oxygen concentrator,Description of equipment,1
+T32,quantity,10,10,Qty,0
+T32,diagnosis_code,,,Dx code,0
+T32,signature,signed,,Physician signature,1
+T33,patient_name,Grace Evans,"Evans, Grace",Full name,1
+T33,date_of_birth,1986-04-02,"Apr 02, 1986",Birth date,0
+T33,member_id,YAZ-5082875,YAZ-5082875,Subscriber ID,0
+T33,payer,,,Payer,0
+T33,practitioner,Dev Khan,"Dev Khan, NP",Prescriber,1
+T33,order_date,2026-08-12,"Aug 12, 2026",Date written,1
+T33,item,CPAP device,CPAP device,Item,0
+T33,quantity,2,2,Units,1
+T33,diagnosis_code,I63.09,I63.09,Primary diagnosis,1
+T33,signature,signed,,Practitioner signature,0
+T34,patient_name,Kira Fitzgerald,"Fitzgerald, Kira",Full name,1
+T34,date_of_birth,1973-05-28,05/28/1973,D.O.B.,1
+T34,member_id,M725831253,M725831253,Insurance ID no.,1
+T34,payer,Silver Birch Senior Plan,Silver Birch Senior Plan,Carrier,1
+T34,practitioner,Iris Evans,"Iris Evans, NP",Ordering practitioner,0
+T34,order_date,2026-04-07,04/07/2026,Date ordered,0
+T34,item,Patient lift with sling,Patient lift with sling,Description of equipment,1
+T34,quantity,2,2,No. of units,1
+T34,diagnosis_code,C00.6,C00.6,Primary diagnosis,1
+T34,signature,signed,,Practitioner signature,0
+T35,patient_name,Iris Ramirez,Iris Ramirez,Name of patient,0
+T35,date_of_birth,1996-07-17,07/17/1996,Date of birth,0
+T35,member_id,5179-08712,5179-08712,Beneficiary number,1
+T35,payer,Harbor Life Plan,Harbor Life Plan,Payer,0
+T35,practitioner,Yusuf Evans,"Yusuf Evans, NP",Requesting clinician,1
+T35,order_date,2026-05-22,05/22/2026,Date ordered,0
+T35,item,Standard wheelchair,Standard wheelchair,Item ordered,0
+T35,quantity,2,2,Units,1
+T35,diagnosis_code,G29.8,G29.8,ICD code,1
+T35,signature,unsigned,,Practitioner signature,0
+T36,patient_name,Harriet Miller,"Miller, Harriet",Name of patient,0
+T36,date_of_birth,1942-11-01,11/01/1942,Born,1
+T36,member_id,CBZ-0872386,CBZ-0872386,Member ID,0
+T36,payer,Bluestone Mutual,Bluestone Mutual,Insurance plan,0
+T36,practitioner,Quinn Jones,"Quinn Jones, NP",Requesting clinician,1
+T36,order_date,2026-05-13,05/13/2026,Order date,0
+T36,item,Walker,Walker,Item,0
+T36,quantity,11,11,Units,1
+T36,diagnosis_code,S58.52,S58.52,ICD-10 code,0
+T36,signature,signed,,Signature,0
