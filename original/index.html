@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What an accuracy bar means</title>
+<meta name="claude:search" content="An independent study of what a 90, 95, 97 or 99 percent accuracy bar means when AI reads medical referral forms. Readers change the bar, the number of fields and the cost of mistakes to see how many referrals come out fully correct. Dark green page with a grid of 100 small forms, bar charts and a field-by-field calculator.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a17);--ink:light-dark(#10211d,#e9f1ee);--soft:light-dark(#50635d,#a3b6b0);--line:light-dark(#d5dedb,#29403a);--bar:light-dark(#00705f,#3aa892);--bad:light-dark(#d9432f,#ff7d6e);--tint:light-dark(#eef5e4,#142822)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,b.big{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3vw,34px)}h3{font-size:18px;margin:0 0 12px}
+p{max-width:66ch;margin:12px 0}
+.wrap{max-width:1240px;margin:auto;padding:56px 20px}
+header{background:#00463c;color:#fff}
+header .wrap,.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.two{align-items:start;margin-top:28px}
+.tint{background:var(--tint)}
+#forms{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(4px,.8vw,9px);max-width:480px;margin:auto}
+#forms i{aspect-ratio:3/4;border-radius:3px;background:linear-gradient(#00463c,#00463c) 50% 28%/60% 2px no-repeat,linear-gradient(#00463c,#00463c) 50% 50%/60% 2px no-repeat,linear-gradient(#00463c,#00463c) 50% 72%/60% 2px no-repeat,#e6f5c8}
+#forms i.x{background:#ff6f59;display:grid;place-items:center;font:700 clamp(11px,1.4vw,17px)/1 Inter;color:#3b0d05}#forms i.x::before{content:"×"}
+.cap{text-align:center;margin:14px auto 0;font-size:15px}
+fieldset{border:0;padding:0;margin:22px 0 0}legend,label{font-weight:600;padding:0;font-size:15px}
+.seg{display:flex;gap:6px;margin-top:8px}.seg label{position:relative;flex:1;max-width:92px}
+.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:grid;place-items:center;height:44px;border:1px solid #8fb3a9;border-radius:6px}
+.seg input:checked+span{background:#e6f5c8;color:#00352d;border-color:#e6f5c8}.seg input:focus-visible+span{outline:3px solid #ff6f59;outline-offset:2px}
+input[type=range]{display:block;width:100%;max-width:386px;height:44px;margin:0;accent-color:var(--bar)}header input[type=range]{accent-color:#e6f5c8}
+input[type=number]{font:16px Inter;width:88px;height:44px;padding:0 8px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
+.row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 62px;gap:12px;align-items:center;margin:10px 0;font-size:15px}
+.row div{height:16px;background:var(--line);border-radius:0 4px 4px 0}.row div i{display:block;height:100%;background:var(--bar);border-radius:0 4px 4px 0}.row.hot div i{background:var(--bad)}
+.row b{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:14px;color:var(--soft)}
+.note{color:var(--soft);font-size:14px}a{color:inherit;text-underline-offset:3px}li{margin:8px 0;max-width:70ch}
+.controls{display:flex;flex-wrap:wrap;gap:12px 40px;margin:24px 0}.controls>div{flex:1 1 260px;max-width:386px}
+button{font:600 15px Inter;height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--soft);background:none;color:inherit;cursor:pointer}
+@media(max-width:800px){header .wrap,.two{grid-template-columns:minmax(0,1fr);gap:32px}.wrap{padding:40px 16px}.row{grid-template-columns:minmax(0,118px) minmax(0,1fr) 54px}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:4px 0;padding-inline-start:10em}.stack td::before{content:attr(data-l);float:inline-start;width:9.5em;margin-inline-start:-10em;color:var(--soft)}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<header><div class="wrap"><div>
+<h1 id="head">A 95% accuracy bar still leaves about 40 in 100 referrals with a mistake</h1>
+<p>AI can now fill in referral fields without a person checking each one, once a field meets an accuracy bar. But a referral has many fields, and one wrong field can stop it.</p>
+<fieldset><legend>Accuracy of every field</legend><div class="seg" id="bars"></div></fieldset>
+<fieldset><label for="nf">Fields on the referral: <span id="nfv">10</span></label><input type="range" id="nf" min="1" max="20" value="10"></fieldset>
+</div><div><div id="forms" role="img" aria-label="100 referrals"></div><p class="cap" id="cap"></p></div></div></header>
+
+<section class="wrap"><h2>Bad scans hide inside a good average</h2>
+<p>The grid above assumes every field only just meets the bar and mistakes are unrelated. In practice a blurry fax can spoil many fields at once. I simulated 20,000 made-up referrals where 8% are poor scans.</p>
+<div class="two"><div><h3>Referrals with every field right</h3><div id="scan"></div></div>
+<div><h3>Date of birth accuracy, same field</h3><div id="dob"></div><p>Overall it clears a 97% bar. On poor scans it falls below 90%.</p></div></div>
+<p><strong>What I'd build:</strong> check accuracy by scan quality, and send poor scans to a person even when the field passes overall.</p></section>
+
+<section class="tint"><div class="wrap"><h2>The right bar depends on what a mistake costs</h2>
+<p>Letting AI fill a field saves a short check but risks a mistake. People make mistakes too, so the fair test compares the two. Change any number to use your own.</p>
+<div class="controls"><div><label for="pe">Mistakes people make: <span id="pev"></span></label><input type="range" id="pe" min="0" max="5" step="0.5" value="1"></div>
+<div><label for="rs">Seconds to check a field: <span id="rsv"></span></label><input type="range" id="rs" min="5" max="60" step="5" value="20"></div></div>
+<table class="stack"><thead><tr><th>Field</th><th>Minutes to fix</th><th>Chance of denial, %</th><th>Average cost</th><th>AI must beat</th><th>Bar to set</th></tr></thead><tbody id="costs"></tbody></table>
+<p id="ceil"></p><p><button id="reset" type="button">Reset to my starting numbers</button></p>
+<p class="note">These starting costs are my estimates, not measured data. Staff time is $30 an hour and a denied claim is $118 to rework.</p></div></section>
+
+<section class="wrap"><h2>With careful staff, a low bar costs more than checking everything</h2>
+<p>I scored each approach on 5,000 random mixes of field accuracy between 90% and 99.9%, using the starting costs above and staff who get 1% of fields wrong.</p>
+<div class="two"><div><h3>Average cost per referral</h3><div id="pol"></div></div><div><h3>Best single bar as staff mistakes rise</h3><table><thead><tr><th>Staff mistakes</th><th>Best bar</th><th>Cost</th><th>Checking everything</th></tr></thead><tbody id="staff"></tbody></table></div></div>
+<p><strong>Measure staff accuracy first.</strong> The best single bar drops from 99% to 95% as staff mistakes rise from 0% to 3%. Tuning each field separately adds little beyond the best single bar.</p></section>
+
+<section class="tint"><div class="wrap"><h2>Proving a high bar takes hundreds of checks</h2>
+<div class="two"><div><h3>Checks to prove a field, with 95% confidence</h3><table><thead><tr><th>Bar</th><th>If no mistakes appear</th><th>If it beats the bar by half*</th></tr></thead><tbody id="proof"></tbody></table>
+<p class="note">*The AI makes half the mistakes the bar allows, such as 97.5% accuracy against a 95% bar. This many checks gives an 80% chance of proving it.</p></div>
+<div><h3>Noticing a drop from 97% to 90%, with a 95% bar</h3><table><thead><tr><th>Checks a day</th><th>Typical days to notice</th><th>Healthy field paused within 90 days</th></tr></thead><tbody id="mon"></tbody></table>
+<p class="note">Assumes a field pauses when its latest 200 checks fall below the bar. More checks catch problems sooner but also cause more false pauses.</p></div></div></div></section>
+
+<section class="wrap"><h2>What this can and can't tell you</h2>
+<ul><li>All referrals, scan types and accuracy rates are made up. Nothing here measures any company's product.</li>
+<li>The grid at the top assumes unrelated mistakes. In my bad-scan model, 95% accuracy leaves about 33 in 100 referrals with a mistake instead of 40.</li>
+<li>Many mistakes are caught later and cost little. The cost table is meant to be replaced with real numbers.</li>
+<li>The pause rule is my guess. I haven't seen how any vendor measures accuracy or decides that a field has recovered.</li></ul>
+<h3>Three things to test on real data</h3>
+<ul><li>How often does a field pass overall but fail on the worst scans?</li><li>How often do experienced staff get each field wrong?</li><li>Which fields, when wrong, actually lead to a denial?</li></ul>
+<p class="note">Independent project, not affiliated with Tennr. Prompted by <a href="https://www.tennr.com/resources/tennr-product-updates-december-2026">Tennr's December 2026 product update</a>, which describes bars of 90%, 95%, 97% and 99%. Six of the ten fields follow <a href="https://med.noridianmedicare.com/web/jadme/topics/documentation/standard-written-order">Medicare's written order requirements</a>. The $118 figure is from a <a href="https://www.beckershospitalreview.com/finance/denial-rework-costs-providers-roughly-118-per-claim-4-takeaways.html">Becker's headline</a>.</p></section>
+<script>{
+const D={"bars": [0.9, 0.95, 0.97, 0.99], "wage": 30, "denial": 118, "scan": [{"name": "Clean", "v": 0.8588891271713489}, {"name": "Fair", "v": 0.5287037037037037}, {"name": "Poor", "v": 0.12596096984033117}], "dob": [0.9744, 0.8764044943820225], "fields": [{"field": "patient_name", "m": 4, "d": 0.0}, {"field": "date_of_birth", "m": 4, "d": 0.01}, {"field": "member_id", "m": 6, "d": 0.08}, {"field": "payer", "m": 8, "d": 0.08}, {"field": "practitioner", "m": 6, "d": 0.03}, {"field": "order_date", "m": 6, "d": 0.1}, {"field": "item", "m": 10, "d": 0.1}, {"field": "quantity", "m": 5, "d": 0.02}, {"field": "diagnosis_code", "m": 8, "d": 0.2}, {"field": "signature_present", "m": 10, "d": 0.3}], "policies": [{"policy": "People check everything", "cost_per_referral": 3.0872666666666677, "share_automated": 0.0}, {"policy": "90% bar on every field", "cost_per_referral": 7.2115455927024525, "share_automated": 1.0}, {"policy": "95% bar on every field", "cost_per_referral": 3.357592046921991, "share_automated": 0.49446}, {"policy": "97% bar on every field", "cost_per_referral": 2.834400864088991, "share_automated": 0.29078}, {"policy": "99% bar on every field", "cost_per_referral": 2.881429532158403, "share_automated": 0.0894}, {"policy": "Bar set field by field", "cost_per_referral": 2.74488052535078, "share_automated": 0.20976}], "staff": [{"person_error_rate": 0.0, "best_single_bar": "99%", "best_cost": 1.5872178817311648, "check_everything_cost": 1.6666666666666674}, {"person_error_rate": 0.01, "best_single_bar": "97%", "best_cost": 2.824348895037964, "check_everything_cost": 3.0872666666666677}, {"person_error_rate": 0.02, "best_single_bar": "97%", "best_cost": 3.832283335037964, "check_everything_cost": 4.507866666666666}, {"person_error_rate": 0.03, "best_single_bar": "95%", "best_cost": 4.790849518706673, "check_everything_cost": 5.928466666666666}, {"person_error_rate": 0.05, "best_single_bar": "95%", "best_cost": 6.230696958706673, "check_everything_cost": 8.769666666666666}], "proof": [{"bar": 0.9, "checks_if_perfect": 29, "true_accuracy": 0.95, "checks_if_half_the_errors": 203}, {"bar": 0.95, "checks_if_perfect": 59, "true_accuracy": 0.975, "checks_if_half_the_errors": 434}, {"bar": 0.97, "checks_if_perfect": 99, "true_accuracy": 0.985, "checks_if_half_the_errors": 726}, {"bar": 0.99, "checks_if_perfect": 299, "true_accuracy": 0.995, "checks_if_half_the_errors": 2064}], "monitoring": [{"checks_per_day": 5, "median_days_to_notice": 13.0, "slow_case_days": 26.0, "false_pause_share": 0.262}, {"checks_per_day": 10, "median_days_to_notice": 7.0, "slow_case_days": 13.0, "false_pause_share": 0.42375}, {"checks_per_day": 20, "median_days_to_notice": 4.0, "slow_case_days": 7.0, "false_pause_share": 0.63725}, {"checks_per_day": 50, "median_days_to_notice": 2.0, "slow_case_days": 3.0, "false_pause_share": 0.85475}]};
+const $=i=>document.getElementById(i),pc=(x,d=0)=>(x*100).toFixed(d)+'%',usd=x=>'$'+x.toFixed(2);
+const label=s=>(s[0].toUpperCase()+s.slice(1)).replaceAll('_',' ').replace('Item','Item ordered').replace('Member id','Member ID').replace('Signature present','Signature');
+const bars=(id,rows)=>$(id).innerHTML=rows.map(r=>`<div class="row ${r[3]?'hot':''}" title="${r[0]}: ${r[2]}"><span>${r[0]}</span><div><i style="width:${r[1]*100}%"></i></div><b>${r[2]}</b></div>`).join('');
+$('bars').innerHTML=D.bars.map(b=>`<label><input type="radio" name="bar" id="bar${b*100}" value="${b}" ${b==.95?'checked':''}><span>${pc(b)}</span></label>`).join('');
+const hero=()=>{const b=+document.querySelector('[name=bar]:checked').value,n=+$('nf').value,bad=Math.round(100*(1-b**n));
+ $('nfv').textContent=n;$('head').textContent=`A ${pc(b)} accuracy bar still leaves about ${bad} in 100 referrals with a mistake`;
+ $('forms').innerHTML=Array.from({length:100},(_,i)=>`<i class="${i>=100-bad?'x':''}"></i>`).join('');
+ $('forms').setAttribute('aria-label',`${100-bad} of 100 referrals fully correct, ${bad} with a mistake`);
+ $('cap').textContent=`${100-bad} fully correct, ${bad} with at least one wrong field`};
+document.querySelector('header').addEventListener('input',hero);hero();
+bars('scan',D.scan.map(s=>[s.name+' scan',s.v,pc(s.v),s.name=='Poor']));
+bars('dob',[['All scans',D.dob[0],pc(D.dob[0],1)],['Poor scans',D.dob[1],pc(D.dob[1],1),1]]);
+$('costs').innerHTML=D.fields.map((f,i)=>`<tr><td><strong>${label(f.field)}</strong></td><td><input type="number" id="m${i}" min="0" max="120" value="${f.m}" aria-label="Minutes to fix, ${label(f.field)}"></td><td><input type="number" id="d${i}" min="0" max="100" value="${Math.round(f.d*100)}" aria-label="Chance of denial, ${label(f.field)}"></td><td id="c${i}"></td><td id="a${i}"></td><td id="b${i}" style="font-weight:600"></td></tr>`).join('');
+const cost=()=>{const h=+$('pe').value/100,r=+$('rs').value/3600*D.wage;$('pev').textContent=pc(h,1);$('rsv').textContent=$('rs').value;
+ D.fields.forEach((f,i)=>{const c=Math.max(0,+$('m'+i).value)*D.wage/60+Math.max(0,+$('d'+i).value)/100*D.denial,a=c?1-h-r/c:0,b=D.bars.find(x=>x>=a-1e-12);
+  $('c'+i).textContent=usd(c);$('a'+i).textContent=a<=0?'Any accuracy':pc(a,1);$('b'+i).textContent=b?pc(b):'Keep a person'});
+ const g=.95,k=1-h-g;$('ceil').textContent=k>1e-12?`With these settings, a 95% bar only pays off when an average mistake costs less than ${usd(r/k)}.`:`With these settings, a 95% bar pays off at any cost, because people make mistakes at least as often.`};
+document.querySelector('.tint').addEventListener('input',cost);
+$('reset').onclick=()=>{document.querySelectorAll('.tint input').forEach(e=>{e.value=e.defaultValue});cost()};cost();
+const top=Math.max(...D.policies.map(p=>p.cost_per_referral));
+bars('pol',D.policies.map(p=>[p.policy,p.cost_per_referral/top,usd(p.cost_per_referral),p.policy[0]=='9'&&p.cost_per_referral>D.policies[0].cost_per_referral]));
+$('staff').innerHTML=D.staff.map(s=>`<tr><td>${pc(s.person_error_rate)}</td><td><strong>${s.best_single_bar}</strong></td><td>${usd(s.best_cost)}</td><td>${usd(s.check_everything_cost)}</td></tr>`).join('');
+$('proof').innerHTML=D.proof.map(p=>`<tr><td>${pc(p.bar)}</td><td>${p.checks_if_perfect}</td><td>${p.checks_if_half_the_errors.toLocaleString('en-US')}</td></tr>`).join('');
+$('mon').innerHTML=D.monitoring.map(m=>`<tr><td>${m.checks_per_day}</td><td>${m.median_days_to_notice}</td><td>${pc(m.false_pause_share)}</td></tr>`).join('');
+}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>

@@ -1,0 +1,11 @@
+field,minutes_to_fix,chance_of_denial
+patient_name,5,0.06
+date_of_birth,8,0.08
+member_id,15,0.12
+payer,12,0.12
+practitioner,15,0.10
+order_date,10,0.12
+item,20,0.15
+quantity,10,0.08
+diagnosis_code,20,0.15
+signature_present,20,0.20

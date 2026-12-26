@@ -1,0 +1,11 @@
+field,required_on_medicare_order,true_accuracy,minutes_to_fix,chance_of_denial,reasoning
+patient_name,yes,0.985,4,0.00,Usually spotted and fixed with a quick lookup
+date_of_birth,no,0.975,4,0.01,Eligibility check fails and staff look it up
+member_id,no,0.960,6,0.08,Coverage check or claim is rejected
+payer,no,0.970,8,0.08,Work goes to the wrong insurer
+practitioner,yes,0.965,6,0.03,Staff must confirm who ordered
+order_date,yes,0.955,6,0.10,Order can look expired or undated
+item,yes,0.945,10,0.10,Wrong equipment is prepared or billed
+quantity,yes,0.980,5,0.02,Shipment or claim is corrected
+diagnosis_code,no,0.935,8,0.20,Claim can be denied as not medically necessary
+signature_present,yes,0.950,10,0.30,Unsigned order goes ahead and payment can be refused

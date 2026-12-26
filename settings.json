@@ -1,0 +1,18 @@
+{
+  "seed": 20261225,
+  "referrals": 20000,
+  "bars": [0.90, 0.95, 0.97, 0.99],
+  "scan_quality": {
+    "clean": {"share": 0.70, "error_multiplier": 0.4},
+    "fair":  {"share": 0.22, "error_multiplier": 1.6},
+    "poor":  {"share": 0.08, "error_multiplier": 4.6}
+  },
+  "review_seconds_per_field": 20,
+  "staff_cost_per_hour_usd": 30,
+  "person_error_rate": 0.01,
+  "denial_rework_cost_usd": 118,
+  "policy_test": {"draws": 5000, "lowest_accuracy": 0.90, "highest_accuracy": 0.999},
+  "confidence": 0.95,
+  "monitoring": {"window": 200, "healthy_accuracy": 0.97, "dropped_accuracy": 0.90, "bar": 0.95,
+                 "checks_per_day": [5, 10, 20, 50], "horizon_days": 90, "runs": 4000}
+}

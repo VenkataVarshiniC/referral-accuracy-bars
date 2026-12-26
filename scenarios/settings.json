@@ -1,0 +1,30 @@
+{
+  "note": "Synthetic inputs chosen for this project. None are measured Tennr data.",
+  "highest_caught_share": 0.90,
+  "denial_chance_once_escaped_cap": 0.50,
+  "near_tie_usd": 1.0,
+  "accuracy_range": [0.90, 0.999],
+  "signature": {
+    "signed_read_as_unsigned": {"minutes_to_fix": 4, "chance_of_denial": 0.0, "caught_share": 1.0},
+    "costly_share_default": 0.08,
+    "costly_share_tests": [0.08, 0.25, 0.50, 0.75, 1.00]
+  },
+  "adverse_cases": [
+    {"name": "Member ID denial 5% to 6%", "field": "member_id", "chance_of_denial": 0.06},
+    {"name": "Payer denial 4% to 6%", "field": "payer", "chance_of_denial": 0.06},
+    {"name": "Diagnosis code denial 5% to 2%", "field": "diagnosis_code", "chance_of_denial": 0.02},
+    {"name": "Diagnosis code denial 5% to 10%", "field": "diagnosis_code", "chance_of_denial": 0.10},
+    {"name": "Item ordered denial 5% to 8%", "field": "item", "chance_of_denial": 0.08}
+  ],
+  "global_tests": {
+    "denial_rework_cost_usd": [25, 50, 70, 118, 150, 200, 300],
+    "staff_cost_per_hour_usd": [20, 30, 40, 60],
+    "review_seconds_per_field": [10, 20, 40, 60],
+    "person_error_rate": [0.0, 0.01, 0.02, 0.03, 0.05]
+  },
+  "accuracy_arrangements": {
+    "Most fields near 95%": [0.920, 0.940, 0.944, 0.947, 0.949, 0.951, 0.953, 0.956, 0.960, 0.980],
+    "Most fields near 97%": [0.940, 0.960, 0.964, 0.967, 0.969, 0.971, 0.973, 0.976, 0.980, 0.990],
+    "Most fields near 99%": [0.960, 0.980, 0.984, 0.987, 0.989, 0.991, 0.992, 0.993, 0.995, 0.998]
+  }
+}

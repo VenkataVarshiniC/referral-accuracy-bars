@@ -1,0 +1,365 @@
+{
+  "settings": {
+    "seed": 20261225,
+    "referrals": 20000,
+    "bars": [
+      0.9,
+      0.95,
+      0.97,
+      0.99
+    ],
+    "scan_quality": {
+      "clean": {
+        "share": 0.7,
+        "error_multiplier": 0.4
+      },
+      "fair": {
+        "share": 0.22,
+        "error_multiplier": 1.6
+      },
+      "poor": {
+        "share": 0.08,
+        "error_multiplier": 4.6
+      }
+    },
+    "review_seconds_per_field": 20,
+    "staff_cost_per_hour_usd": 30,
+    "person_error_rate": 0.01,
+    "denial_rework_cost_usd": 118,
+    "policy_test": {
+      "draws": 5000,
+      "lowest_accuracy": 0.9,
+      "highest_accuracy": 0.999
+    },
+    "confidence": 0.95,
+    "monitoring": {
+      "window": 200,
+      "healthy_accuracy": 0.97,
+      "dropped_accuracy": 0.9,
+      "bar": 0.95,
+      "checks_per_day": [
+        5,
+        10,
+        20,
+        50
+      ],
+      "horizon_days": 90,
+      "runs": 4000
+    }
+  },
+  "review_cost_per_field": 0.16666666666666669,
+  "n_fields": 10,
+  "whole_referral": [
+    {
+      "bar": 0.9,
+      "independent": 0.3486784401000001,
+      "clustered": 0.5040297815379783,
+      "worst_scans": 0.5400000000000001
+    },
+    {
+      "bar": 0.95,
+      "independent": 0.5987369392383787,
+      "clustered": 0.6733777691285505,
+      "worst_scans": 0.7699999999999998
+    },
+    {
+      "bar": 0.97,
+      "independent": 0.7374241268949281,
+      "clustered": 0.773035681998681,
+      "worst_scans": 0.8619999999999999
+    },
+    {
+      "bar": 0.99,
+      "independent": 0.9043820750088044,
+      "clustered": 0.9096822959531559,
+      "worst_scans": 0.954
+    }
+  ],
+  "simulated_clean_by_scan": [
+    {
+      "scan_quality": "clean",
+      "referrals": 13989,
+      "fully_correct": 0.8588891271713489,
+      "wrong_fields": 2115.0
+    },
+    {
+      "scan_quality": "fair",
+      "referrals": 4320,
+      "fully_correct": 0.5287037037037037,
+      "wrong_fields": 2642.0
+    },
+    {
+      "scan_quality": "poor",
+      "referrals": 1691,
+      "fully_correct": 0.12596096984033117,
+      "wrong_fields": 3057.0
+    }
+  ],
+  "simulated_clean_overall": 0.7256,
+  "fields": [
+    {
+      "field": "patient_name",
+      "required_on_medicare_order": "yes",
+      "true_accuracy": 0.985,
+      "minutes_to_fix": 4,
+      "chance_of_denial": 0.0,
+      "reasoning": "Usually spotted and fixed with a quick lookup",
+      "accuracy": 0.9852,
+      "cost_if_wrong_usd": 2.0,
+      "break_even": 0.9066666666666666,
+      "suggested_bar": 0.95,
+      "accuracy_on_poor_scans": 0.9337670017740982
+    },
+    {
+      "field": "date_of_birth",
+      "required_on_medicare_order": "no",
+      "true_accuracy": 0.975,
+      "minutes_to_fix": 4,
+      "chance_of_denial": 0.01,
+      "reasoning": "Eligibility check fails and staff look it up",
+      "accuracy": 0.9744,
+      "cost_if_wrong_usd": 3.1799999999999997,
+      "break_even": 0.9375890985324947,
+      "suggested_bar": 0.95,
+      "accuracy_on_poor_scans": 0.8764044943820225
+    },
+    {
+      "field": "member_id",
+      "required_on_medicare_order": "no",
+      "true_accuracy": 0.96,
+      "minutes_to_fix": 6,
+      "chance_of_denial": 0.08,
+      "reasoning": "Coverage check or claim is rejected",
+      "accuracy": 0.9601,
+      "cost_if_wrong_usd": 12.44,
+      "break_even": 0.9766023579849946,
+      "suggested_bar": 0.99,
+      "accuracy_on_poor_scans": 0.8083973979893554
+    },
+    {
+      "field": "payer",
+      "required_on_medicare_order": "no",
+      "true_accuracy": 0.97,
+      "minutes_to_fix": 8,
+      "chance_of_denial": 0.08,
+      "reasoning": "Work goes to the wrong insurer",
+      "accuracy": 0.96735,
+      "cost_if_wrong_usd": 13.44,
+      "break_even": 0.9775992063492064,
+      "suggested_bar": 0.99,
+      "accuracy_on_poor_scans": 0.8432879952690716
+    },
+    {
+      "field": "practitioner",
+      "required_on_medicare_order": "yes",
+      "true_accuracy": 0.965,
+      "minutes_to_fix": 6,
+      "chance_of_denial": 0.03,
+      "reasoning": "Staff must confirm who ordered",
+      "accuracy": 0.9644,
+      "cost_if_wrong_usd": 6.54,
+      "break_even": 0.9645158002038736,
+      "suggested_bar": 0.97,
+      "accuracy_on_poor_scans": 0.8350088704908338
+    },
+    {
+      "field": "order_date",
+      "required_on_medicare_order": "yes",
+      "true_accuracy": 0.955,
+      "minutes_to_fix": 6,
+      "chance_of_denial": 0.1,
+      "reasoning": "Order can look expired or undated",
+      "accuracy": 0.95305,
+      "cost_if_wrong_usd": 14.8,
+      "break_even": 0.9787387387387387,
+      "suggested_bar": 0.99,
+      "accuracy_on_poor_scans": 0.7930218805440568
+    },
+    {
+      "field": "item",
+      "required_on_medicare_order": "yes",
+      "true_accuracy": 0.945,
+      "minutes_to_fix": 10,
+      "chance_of_denial": 0.1,
+      "reasoning": "Wrong equipment is prepared or billed",
+      "accuracy": 0.94535,
+      "cost_if_wrong_usd": 16.8,
+      "break_even": 0.9800793650793651,
+      "suggested_bar": 0.99,
+      "accuracy_on_poor_scans": 0.7504435245416913
+    },
+    {
+      "field": "quantity",
+      "required_on_medicare_order": "yes",
+      "true_accuracy": 0.98,
+      "minutes_to_fix": 5,
+      "chance_of_denial": 0.02,
+      "reasoning": "Shipment or claim is corrected",
+      "accuracy": 0.97975,
+      "cost_if_wrong_usd": 4.859999999999999,
+      "break_even": 0.9557064471879286,
+      "suggested_bar": 0.97,
+      "accuracy_on_poor_scans": 0.9124778237729154
+    },
+    {
+      "field": "diagnosis_code",
+      "required_on_medicare_order": "no",
+      "true_accuracy": 0.935,
+      "minutes_to_fix": 8,
+      "chance_of_denial": 0.2,
+      "reasoning": "Claim can be denied as not medically necessary",
+      "accuracy": 0.9312,
+      "cost_if_wrong_usd": 27.6,
+      "break_even": 0.9839613526570048,
+      "suggested_bar": 0.99,
+      "accuracy_on_poor_scans": 0.6747486694263749
+    },
+    {
+      "field": "signature_present",
+      "required_on_medicare_order": "yes",
+      "true_accuracy": 0.95,
+      "minutes_to_fix": 10,
+      "chance_of_denial": 0.3,
+      "reasoning": "Unsigned order goes ahead and payment can be refused",
+      "accuracy": 0.9485,
+      "cost_if_wrong_usd": 40.4,
+      "break_even": 0.9858745874587459,
+      "suggested_bar": 0.99,
+      "accuracy_on_poor_scans": 0.7646363098758131
+    }
+  ],
+  "bar_cost_ceilings": [
+    {
+      "bar": 0.9,
+      "highest_cost_usd": 1.8518518518518527
+    },
+    {
+      "bar": 0.95,
+      "highest_cost_usd": 4.166666666666663
+    },
+    {
+      "bar": 0.97,
+      "highest_cost_usd": 8.333333333333327
+    },
+    {
+      "bar": 0.99,
+      "highest_cost_usd": null
+    }
+  ],
+  "policies": [
+    {
+      "policy": "People check everything",
+      "cost_per_referral": 3.0872666666666677,
+      "share_automated": 0.0
+    },
+    {
+      "policy": "90% bar on every field",
+      "cost_per_referral": 7.2115455927024525,
+      "share_automated": 1.0
+    },
+    {
+      "policy": "95% bar on every field",
+      "cost_per_referral": 3.357592046921991,
+      "share_automated": 0.49446
+    },
+    {
+      "policy": "97% bar on every field",
+      "cost_per_referral": 2.834400864088991,
+      "share_automated": 0.29078
+    },
+    {
+      "policy": "99% bar on every field",
+      "cost_per_referral": 2.881429532158403,
+      "share_automated": 0.0894
+    },
+    {
+      "policy": "Bar set field by field",
+      "cost_per_referral": 2.74488052535078,
+      "share_automated": 0.20976
+    }
+  ],
+  "best_bar_by_staff_error": [
+    {
+      "person_error_rate": 0.0,
+      "best_single_bar": "99%",
+      "best_cost": 1.5872178817311648,
+      "check_everything_cost": 1.6666666666666674
+    },
+    {
+      "person_error_rate": 0.01,
+      "best_single_bar": "97%",
+      "best_cost": 2.824348895037964,
+      "check_everything_cost": 3.0872666666666677
+    },
+    {
+      "person_error_rate": 0.02,
+      "best_single_bar": "97%",
+      "best_cost": 3.832283335037964,
+      "check_everything_cost": 4.507866666666666
+    },
+    {
+      "person_error_rate": 0.03,
+      "best_single_bar": "95%",
+      "best_cost": 4.790849518706673,
+      "check_everything_cost": 5.928466666666666
+    },
+    {
+      "person_error_rate": 0.05,
+      "best_single_bar": "95%",
+      "best_cost": 6.230696958706673,
+      "check_everything_cost": 8.769666666666666
+    }
+  ],
+  "proof": [
+    {
+      "bar": 0.9,
+      "checks_if_perfect": 29,
+      "true_accuracy": 0.95,
+      "checks_if_half_the_errors": 203
+    },
+    {
+      "bar": 0.95,
+      "checks_if_perfect": 59,
+      "true_accuracy": 0.975,
+      "checks_if_half_the_errors": 434
+    },
+    {
+      "bar": 0.97,
+      "checks_if_perfect": 99,
+      "true_accuracy": 0.985,
+      "checks_if_half_the_errors": 726
+    },
+    {
+      "bar": 0.99,
+      "checks_if_perfect": 299,
+      "true_accuracy": 0.995,
+      "checks_if_half_the_errors": 2064
+    }
+  ],
+  "monitoring": [
+    {
+      "checks_per_day": 5,
+      "median_days_to_notice": 13.0,
+      "slow_case_days": 26.0,
+      "false_pause_share": 0.262
+    },
+    {
+      "checks_per_day": 10,
+      "median_days_to_notice": 7.0,
+      "slow_case_days": 13.0,
+      "false_pause_share": 0.42375
+    },
+    {
+      "checks_per_day": 20,
+      "median_days_to_notice": 4.0,
+      "slow_case_days": 7.0,
+      "false_pause_share": 0.63725
+    },
+    {
+      "checks_per_day": 50,
+      "median_days_to_notice": 2.0,
+      "slow_case_days": 3.0,
+      "false_pause_share": 0.85475
+    }
+  ]
+}
