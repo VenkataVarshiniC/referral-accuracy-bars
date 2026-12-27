@@ -131,3 +131,7 @@ python -m pytest -q tests   # 42 tests; the browser check needs Node.js
 - Mistakes that escape but don't cause a denial count as free. Lost revenue, wrong deliveries, patient delays and compliance problems are left out because I had no defensible numbers.
 
 `METHODOLOGY.md` has the full list.
+
+---
+
+**Project done by Venkata Varshini Chilukamarri**
