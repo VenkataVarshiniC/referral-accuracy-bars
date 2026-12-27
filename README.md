@@ -1,14 +1,32 @@
-# When are separate accuracy bars worth the trouble?
+# A 97% accuracy bar looked like enough. Then the forms changed.
 
-**Research question:** Under what conditions does risk-based, field-specific automation deliver enough incremental economic benefit over a simpler uniform accuracy policy to justify additional operational complexity?
-
-**Answer from the cost model, for the synthetic scenarios tested here:** separate bars saved 1.0% to 5.1% per referral across the four sets of assumptions, using the corrected formula. With my baseline, one 97% bar for every field costs $2.06 per referral and separate bars cost $2.04. That 2.1 cent saving may not justify the extra complexity, and it disappears if separate bars cost more than 2.1 cents per referral to run. These results don't show what would happen with real referrals.
-
-**Then I tested it.** I built a small extraction pipeline and ran it on 36 fictional referrals it hadn't seen. It read 95% of fields correctly on familiar layouts and 49% on new ones. Fields that met a bar on the forms used for development did not reach 90% on the held-out forms, so for this pipeline the 97% bar can't be relied on without testing it on new layouts. [Read the full report](empirical_validation/REPORT.md).
+AI can fill in a medical referral without a person checking every field. This project asks how accurate it should be first, using a cost model and a test on forms the pipeline hadn't seen.
 
 ![The top of the dashboard, with two test forms marked up field by field](images/dashboard.png)
 
-This is an independent project. It is not affiliated with or endorsed by Tennr, and it uses no Tennr data. All referrals, accuracy rates and field costs are made up.
+## What I found
+
+| Result | What it means |
+|---|---|
+| **$2.06 or $2.04** per referral | In the model, one 97% bar for every field costs $2.06. A separate bar for each field costs $2.04. |
+| **95%, then 49%** | Fields the pipeline read correctly on familiar layouts, then on new ones. |
+| **$18.41 or $1.71** per referral | Modeled cost of one 97% bar on the test forms. It's the higher figure if nobody notices blank fields, and the lower one if blanks go to staff. Checking everything costs $2.23. |
+
+## What I'd do with this
+
+1. **Prove a bar on forms like the ones coming in.** Fields that met a bar on the development forms did not reach 90% on the held-out forms.
+2. **Send blanks to a person.** They were 89% of the mistakes, and how they were handled changed the modeled cost more than the choice of bar did.
+3. **Start with one bar.** In the scenarios I tested, separate bars saved 1.0% to 5.1%. On the test forms they saved nothing.
+
+These findings apply only to this small pipeline and these fictional forms. Every price is an assumption. This is an independent project. It is not affiliated with or endorsed by Tennr, and it uses no Tennr data.
+
+**Read more:** [full study report](empirical_validation/REPORT.md) and [methodology](METHODOLOGY.md). To use the dashboard, download `index.html` and open it in a browser.
+
+## Research question
+
+Under what conditions does risk-based, field-specific automation deliver enough incremental economic benefit over a simpler uniform accuracy policy to justify additional operational complexity?
+
+**Answer from the cost model, for the synthetic scenarios tested here:** with my baseline, separate bars save 2.1 cents per referral, or 1.0%. That may not justify the extra complexity, and it disappears if separate bars cost more than 2.1 cents per referral to run. These results don't show what would happen with real referrals.
 
 ## Background
 
@@ -32,6 +50,8 @@ The post does not confirm that each field can have a different bar. Separate bar
 The third ranking is fragile too. The gap between second and third is 45 cents.
 
 ## The extraction test
+
+I built a small extraction pipeline on 24 fictional referrals, then ran it on 36 it hadn't seen. Each was scanned three ways, for 972 test readings.
 
 | Test readings | Read correctly | 95% interval |
 |---|---|---|
@@ -94,7 +114,7 @@ pip install -r requirements.txt
 python generate.py     # makes 20,000 fake referrals
 python analyze.py      # first version's results: results/results.json
 python stress.py       # revised model: results/scenarios.json
-python build_page.py   # writes index.html
+python build_page.py   # writes index.html, using the saved figures from the extraction test
 python -m pytest -q tests   # 42 tests; the browser check needs Node.js
 ```
 
