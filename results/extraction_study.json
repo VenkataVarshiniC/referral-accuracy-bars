@@ -1,0 +1,327 @@
+{
+ "accuracy": [
+  {
+   "name": "Familiar layouts",
+   "right": 410,
+   "readings": 432,
+   "low": 0.921296,
+   "high": 0.974537
+  },
+  {
+   "name": "New layouts",
+   "right": 264,
+   "readings": 540,
+   "low": 0.394444,
+   "high": 0.587037
+  },
+  {
+   "name": "New layouts, familiar labels",
+   "right": 234,
+   "readings": 255,
+   "low": 0.855967,
+   "high": 0.963858
+  },
+  {
+   "name": "New layouts, unfamiliar labels",
+   "right": 30,
+   "readings": 285,
+   "low": 0.0540541,
+   "high": 0.168726
+  },
+  {
+   "name": "Clean scan",
+   "right": 231,
+   "readings": 324,
+   "low": 0.617284,
+   "high": 0.802469
+  },
+  {
+   "name": "Moderate scan",
+   "right": 233,
+   "readings": 324,
+   "low": 0.623457,
+   "high": 0.811728
+  },
+  {
+   "name": "Poor scan",
+   "right": 210,
+   "readings": 324,
+   "low": 0.549383,
+   "high": 0.740741
+  }
+ ],
+ "costs": {
+  "hidden": [
+   {
+    "policy": "One 90% bar",
+    "cost": 21.0227,
+    "low": 14.5278,
+    "high": 27.9326
+   },
+   {
+    "policy": "One 95% bar",
+    "cost": 21.0227,
+    "low": 14.5278,
+    "high": 27.9326
+   },
+   {
+    "policy": "One 97% bar",
+    "cost": 18.4133,
+    "low": 12.5542,
+    "high": 24.6238
+   },
+   {
+    "policy": "One 99% bar",
+    "cost": 16.3728,
+    "low": 11.321,
+    "high": 21.6765
+   },
+   {
+    "policy": "Quality-aware",
+    "cost": 14.3769,
+    "low": 8.93581,
+    "high": 20.3215
+   }
+  ],
+  "staff": [
+   {
+    "policy": "One 90% bar",
+    "cost": 2.10046,
+    "low": 1.21866,
+    "high": 3.19006
+   },
+   {
+    "policy": "One 95% bar",
+    "cost": 2.10046,
+    "low": 1.21866,
+    "high": 3.19006
+   },
+   {
+    "policy": "One 97% bar",
+    "cost": 1.70821,
+    "low": 1.18947,
+    "high": 2.30021
+   },
+   {
+    "policy": "One 99% bar",
+    "cost": 1.85863,
+    "low": 1.34543,
+    "high": 2.4423
+   },
+   {
+    "policy": "Quality-aware",
+    "cost": 1.7883,
+    "low": 1.28421,
+    "high": 2.36912
+   }
+  ]
+ },
+ "check_everything": 2.2296,
+ "mistakes": 298,
+ "blank": 264,
+ "unfamiliar_label": 243,
+ "examples": {
+  "familiar": [
+   {
+    "field": "patient_name",
+    "label": "Patient",
+    "ok": true,
+    "box": [
+     53.39,
+     18.59,
+     15.32,
+     1.68
+    ]
+   },
+   {
+    "field": "date_of_birth",
+    "label": "DOB",
+    "ok": true,
+    "box": [
+     53.55,
+     26.17,
+     15.56,
+     1.68
+    ]
+   },
+   {
+    "field": "member_id",
+    "label": "Subscriber ID",
+    "ok": true,
+    "box": [
+     53.55,
+     33.76,
+     16.29,
+     1.68
+    ]
+   },
+   {
+    "field": "payer",
+    "label": "Insurance",
+    "ok": true,
+    "box": [
+     53.63,
+     41.28,
+     22.98,
+     1.74
+    ]
+   },
+   {
+    "field": "practitioner",
+    "label": "Ordering practitioner",
+    "ok": true,
+    "box": [
+     53.63,
+     48.86,
+     26.69,
+     2.01
+    ]
+   },
+   {
+    "field": "order_date",
+    "label": "Order date",
+    "ok": true,
+    "box": [
+     53.55,
+     56.51,
+     15.56,
+     1.68
+    ]
+   },
+   {
+    "field": "item",
+    "label": "Item ordered",
+    "ok": true,
+    "box": [
+     53.63,
+     64.03,
+     42.82,
+     2.21
+    ]
+   },
+   {
+    "field": "quantity",
+    "label": "Quantity",
+    "ok": true,
+    "box": [
+     53.55,
+     71.68,
+     1.37,
+     1.68
+    ]
+   },
+   {
+    "field": "diagnosis_code",
+    "label": "Dx code",
+    "ok": true,
+    "box": [
+     53.63,
+     79.26,
+     6.45,
+     1.68
+    ]
+   }
+  ],
+  "new": [
+   {
+    "field": "patient_name",
+    "label": "Patient",
+    "ok": true,
+    "box": [
+     15.56,
+     50.0,
+     17.18,
+     2.08
+    ]
+   },
+   {
+    "field": "date_of_birth",
+    "label": "D.O.B.",
+    "ok": true,
+    "box": [
+     15.97,
+     55.23,
+     12.42,
+     1.48
+    ]
+   },
+   {
+    "field": "member_id",
+    "label": "Beneficiary number",
+    "ok": false,
+    "box": [
+     29.84,
+     65.44,
+     13.06,
+     1.48
+    ]
+   },
+   {
+    "field": "payer",
+    "label": "Health plan",
+    "ok": false,
+    "box": [
+     20.73,
+     60.34,
+     22.98,
+     1.95
+    ]
+   },
+   {
+    "field": "practitioner",
+    "label": "Prescriber",
+    "ok": false,
+    "box": [
+     18.87,
+     39.8,
+     22.42,
+     2.08
+    ]
+   },
+   {
+    "field": "order_date",
+    "label": "Order date",
+    "ok": true,
+    "box": [
+     19.6,
+     34.83,
+     12.66,
+     1.48
+    ]
+   },
+   {
+    "field": "item",
+    "label": "Item",
+    "ok": true,
+    "box": [
+     12.98,
+     75.5,
+     24.03,
+     2.08
+    ]
+   },
+   {
+    "field": "quantity",
+    "label": "Units",
+    "ok": false,
+    "box": [
+     13.95,
+     80.74,
+     1.21,
+     1.48
+    ]
+   },
+   {
+    "field": "diagnosis_code",
+    "label": "Dx code",
+    "ok": true,
+    "box": [
+     17.18,
+     70.54,
+     7.74,
+     1.48
+    ]
+   }
+  ]
+ }
+}

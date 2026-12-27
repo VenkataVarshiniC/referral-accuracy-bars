@@ -60,3 +60,27 @@ def test_page_holds_the_current_model_and_results():
     html = (ROOT / "index.html").read_text()
     assert (ROOT / "model.js").read_text() in html
     assert json.dumps(build_page.page_data()) in html
+
+
+def test_figures_written_into_the_page_text_are_current():
+    html = (ROOT / "index.html").read_text()
+    econ = E.Economy()
+    v = E.verdict(E.policies(E.field_costs(E.load_preset("baseline"), econ, CFG).total.tolist(), econ, E.EvenSpread(*RANGE)))
+    assert f"<b>${v['single_cost']:.2f} or ${v['separate_cost']:.2f}</b>" in html
+    shares = [E.verdict(E.policies(E.field_costs(E.load_preset(p), econ, CFG).total.tolist(), econ,
+                                   E.EvenSpread(*RANGE)))["saving_share"] for p in E.PRESETS]
+    assert f"separate bars saved {min(shares):.1%} to {max(shares):.1%}" in html
+
+
+def test_extraction_study_figures_are_consistent():
+    s = json.loads((ROOT / "results/extraction_study.json").read_text())
+    by = {a["name"]: a for a in s["accuracy"]}
+    for whole, parts in {"New layouts": ("New layouts, familiar labels", "New layouts, unfamiliar labels")}.items():
+        for k in ("right", "readings"):
+            assert by[whole][k] == sum(by[p][k] for p in parts)
+    wrong = sum(by[n]["readings"] - by[n]["right"] for n in ("Familiar layouts", "New layouts"))
+    assert wrong == s["mistakes"] == sum(by[n]["readings"] - by[n]["right"] for n in ("Clean scan", "Moderate scan", "Poor scan"))
+    assert [sum(m["ok"] for m in s["examples"][n]) for n in ("familiar", "new")] == [9, 5]
+    readme = (ROOT / "README.md").read_text()
+    for rule in ("hidden", "staff"):
+        assert f"${s['costs'][rule][2]['cost']:.2f}" in readme

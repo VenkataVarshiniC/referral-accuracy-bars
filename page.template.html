@@ -1,109 +1,140 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What an accuracy bar means</title>
-<meta name="claude:search" content="An independent study of whether separate accuracy bars for each medical referral field beat one bar for all. Readers pick assumptions, edit field costs and see policy costs, a cost ranking and stress tests. Dark green opening with a grid of 100 small forms, then tables and bars.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<title>The 97% accuracy bar</title>
+<meta name="claude:search" content="A case study on when AI can fill in medical referral fields without a human check. Shows a cost model, an extraction test on fictional forms, and a calculator with editable costs, rankings and stress tests. Opens on cobalt blue with two scanned forms marked up field by field.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a17);--ink:light-dark(#10211d,#e9f1ee);--soft:light-dark(#50635d,#a3b6b0);--line:light-dark(#d5dedb,#29403a);--bar:light-dark(#00705f,#3aa892);--bad:light-dark(#d9432f,#ff7d6e);--tint:light-dark(#eef5e4,#142822)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1120);--ink:light-dark(#12162b,#eceef8);--soft:light-dark(#545a72,#a7adc6);--line:light-dark(#d6d9e6,#30364e);--panel:light-dark(#f1f3fb,#181d31);--bar:light-dark(#2146c7,#8fa8ff);--bad:light-dark(#d62a20,#ff7f74);--field:light-dark(#1b3bb0,#182f8c)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,b.big{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3vw,34px)}h3{font-size:18px;margin:0 0 12px}
-p{max-width:66ch;margin:12px 0}
-.wrap{max-width:1240px;margin:auto;padding:56px 20px}
-header{background:#00463c;color:#fff}
-header .wrap,.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.two{align-items:start;margin-top:28px}
-.tint{background:var(--tint)}
-#forms{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(4px,.8vw,9px);max-width:480px;margin:auto}
-#forms i{aspect-ratio:3/4;border-radius:3px;background:linear-gradient(#00463c,#00463c) 50% 28%/60% 2px no-repeat,linear-gradient(#00463c,#00463c) 50% 50%/60% 2px no-repeat,linear-gradient(#00463c,#00463c) 50% 72%/60% 2px no-repeat,#e6f5c8}
-#forms i.x{background:#ff6f59;display:grid;place-items:center;font:700 clamp(11px,1.4vw,17px)/1 Inter;color:#3b0d05}#forms i.x::before{content:"×"}
-.cap{text-align:center;margin:14px auto 0;font-size:15px}
-fieldset{border:0;padding:0;margin:22px 0 0}legend,label{font-weight:600;padding:0;font-size:15px}
-.seg{display:flex;gap:6px;margin-top:8px}.seg label{position:relative;flex:1;max-width:92px}
-.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
-.seg span{display:grid;place-items:center;height:44px;border:1px solid #8fb3a9;border-radius:6px}
-.seg input:checked+span{background:#e6f5c8;color:#00352d;border-color:#e6f5c8}.seg input:focus-visible+span{outline:3px solid #ff6f59;outline-offset:2px}
-input[type=range]{display:block;width:100%;max-width:386px;height:44px;margin:0;accent-color:var(--bar)}header input[type=range]{accent-color:#e6f5c8}
-input[type=number]{font:16px Inter;width:88px;height:44px;padding:0 8px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink)}
-:focus-visible{outline:3px solid #ff6f59;outline-offset:2px}
-.row{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 62px;gap:12px;align-items:center;margin:10px 0;font-size:15px}
-.row div{height:16px;background:var(--line);border-radius:0 4px 4px 0}.row div i{display:block;height:100%;background:var(--bar);border-radius:0 4px 4px 0}.row.hot div i{background:var(--bad)}
-.row b{text-align:right;font-variant-numeric:tabular-nums}
-table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:14px;color:var(--soft)}
-.note{color:var(--soft);font-size:14px}a{color:inherit;text-underline-offset:3px}li{margin:8px 0;max-width:70ch}
-.picks{display:flex;flex-wrap:wrap;gap:0 40px}.opts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.opts label{position:relative;font-weight:400}.opts input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
-.opts span{display:grid;place-items:center;min-height:44px;padding:0 14px;border:1px solid var(--soft);border-radius:6px}.opts input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:600}.opts input:focus-visible+span{outline:3px solid #ff6f59;outline-offset:2px}
-.nums{display:flex;gap:20px}.nums label{display:block;margin-bottom:8px}
-.answer{background:#00463c;color:#fff;padding:24px;margin:28px 0 32px;border-radius:6px}.answer b{display:block;font-size:clamp(22px,2.6vw,30px)}.answer p{margin:10px 0 0}
-#ptable td{white-space:nowrap}#ptable .win td{font-weight:600}
-.key{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px;margin:16px 0}.key i{display:inline-block;width:14px;height:14px;border-radius:3px;background:var(--bar);margin-right:8px;vertical-align:-2px}.key i.d{background:var(--bad)}
-.rk{display:grid;grid-template-columns:24px minmax(0,150px) minmax(0,1fr) 64px 48px;gap:12px;align-items:center;margin:9px 0;font-size:15px;font-variant-numeric:tabular-nums}.rk div{display:flex;gap:2px;height:18px}.rk div i{background:var(--bar)}.rk div i+i{background:var(--bad);border-radius:0 4px 4px 0}.rk b{text-align:right}.rk small{font-size:13px;color:var(--soft)}
-.controls{display:flex;flex-wrap:wrap;gap:12px 40px;margin:24px 0}.controls>div{flex:1 1 260px;max-width:386px}
-button{font:600 15px Inter;height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--soft);background:none;color:inherit;cursor:pointer}
-@media(max-width:800px){header .wrap,.two{grid-template-columns:minmax(0,1fr);gap:32px}.wrap{padding:40px 16px}.row{grid-template-columns:minmax(0,118px) minmax(0,1fr) 54px}.rk{grid-template-columns:18px minmax(0,96px) minmax(0,1fr) 54px 38px;gap:8px}}
-@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:4px 0;padding-inline-start:10em}.stack td::before{content:attr(data-l);float:inline-start;width:9.5em;margin-inline-start:-10em;color:var(--soft)}}
-</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+h1,h2{font-weight:700;line-height:1.1;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,4.5vw,52px)}h2{font-size:clamp(25px,2.9vw,34px);max-width:24em}h3{font-size:17px;line-height:1.35;margin:0 0 12px}
+p{max-width:64ch;margin:14px 0}a{color:inherit;text-underline-offset:3px}
+.wrap{max-width:1200px;margin:auto;padding:64px 24px}
+main>section+section>.wrap{padding-top:8px}
+header,footer{background:var(--field);color:#fff}
+header .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center;padding-block:60px}
+header p{font-size:18px}.by{font-size:15px!important;margin-top:28px}
+.forms{display:grid;grid-template-columns:1fr 1fr;gap:20px}figure{margin:0}
+.page{position:relative;background:#fff;overflow:hidden;box-shadow:0 14px 34px #0a174f66}.page img{display:block;width:100%;height:auto}
+.page i{position:absolute;margin:-.6% -.9%;padding:.6% .9%;box-sizing:content-box;background:#2146c72b;border-bottom:2px solid #2146c7}
+.page i.no{background:#d62a2026;border:0;outline:2px solid #d62a20}
+figcaption{margin-top:12px;font-size:15px;line-height:1.45}figcaption b{display:block;font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:32px}.facts div{border-top:3px solid var(--ink);padding-top:16px}
+.facts b{display:block;font-size:clamp(28px,3.2vw,40px);line-height:1.1;letter-spacing:-.02em}.facts p{margin:8px 0 0;font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:32px}
+.iv{display:grid;grid-template-columns:minmax(0,205px) minmax(0,1fr) 60px;gap:14px;align-items:center;font-size:15px;line-height:1.3;min-height:38px}
+.iv>div{position:relative;height:18px;background:var(--panel)}.iv>div>i{position:absolute;inset:0 auto 0 0;background:var(--bar)}.iv.no>div>i{background:var(--bad)}
+.iv u{position:absolute;top:8px;height:2px;background:var(--ink)}.iv u::before,.iv u::after{content:"";position:absolute;top:-4px;height:10px;width:2px;background:var(--ink)}.iv u::after{right:0}
+.iv b{text-align:right;font-variant-numeric:tabular-nums}.gap{margin-top:18px}
+.dot>div{background:none;border-bottom:1px solid var(--line);height:30px}.dot u{top:14px;background:var(--bar)}.dot u::before,.dot u::after{display:none}.dot s{position:absolute;top:9px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--bar);box-shadow:0 0 0 2px var(--bg)}
+.dot em{position:absolute;inset:0 auto -1px;border-left:2px dashed var(--bad)}.iv.dot{min-height:32px}
+#forms{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:clamp(3px,.6vw,7px);margin-top:16px}
+#forms i{aspect-ratio:3/4;background:linear-gradient(var(--soft),var(--soft)) 50% 28%/56% 1px no-repeat,linear-gradient(var(--soft),var(--soft)) 50% 50%/56% 1px no-repeat,linear-gradient(var(--soft),var(--soft)) 50% 72%/56% 1px no-repeat,var(--panel)}
+#forms i.x{background:var(--bad)}
+fieldset{border:0;padding:0;margin:0}legend,label{font-weight:600;padding:0;font-size:15px}
+input[type=range]{display:block;width:100%;max-width:386px;height:44px;margin:0;accent-color:var(--bar)}
+input[type=number]{font:16px "Libre Franklin",Arial,sans-serif;width:92px;height:44px;padding:0 10px;border:1px solid var(--soft);border-radius:4px;background:var(--bg);color:var(--ink)}
+:focus-visible{outline:3px solid var(--bad);outline-offset:2px}
+.tool{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;margin-top:28px;align-items:start}.panel{background:var(--panel);padding:22px;display:grid;gap:20px}
+.opts{display:flex;flex-wrap:wrap;gap:0 18px}.opts label{display:flex;align-items:center;gap:8px;font-weight:400;font-size:16px;min-height:40px;cursor:pointer}.opts input{width:18px;height:18px;margin:0;accent-color:var(--bar)}.opts input:checked+span{font-weight:600}
+.nums{display:flex;flex-wrap:wrap;gap:16px}.nums label{display:block;margin-bottom:6px}
+.answer{background:var(--field);color:#fff;padding:22px 26px;margin-bottom:28px}.answer b{display:block;font-size:clamp(22px,2.4vw,29px);line-height:1.2;letter-spacing:-.01em}.answer p{margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:14px;font-weight:600;color:var(--soft);vertical-align:bottom;border-color:var(--ink)}
+.scroll{overflow-x:auto}#ptable td{white-space:nowrap}#ptable .win td{font-weight:700}
+.note{color:var(--soft);font-size:15px}li{margin:8px 0;max-width:68ch}ul{padding-left:20px;margin:14px 0}
+.row{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr) 62px;gap:12px;align-items:center;margin:10px 0;font-size:15px}
+.row div{height:16px;background:var(--panel)}.row div i{display:block;height:100%;background:var(--bar)}.row.hot div i{background:var(--bad)}.row b{text-align:right;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;gap:6px 24px;font-size:15px;margin:16px 0}.key i{display:inline-block;width:14px;height:14px;background:var(--bar);margin-right:8px;vertical-align:-2px}.key i.d{background:var(--bad)}
+.rk{display:grid;grid-template-columns:24px minmax(0,130px) minmax(0,1fr) 64px 48px;gap:12px;align-items:center;margin:9px 0;font-size:15px;font-variant-numeric:tabular-nums}.rk div{display:flex;gap:2px;height:18px}.rk div i{background:var(--bar)}.rk div i+i{background:var(--bad)}.rk b{text-align:right}.rk small{font-size:13px;color:var(--soft)}
+button{font:600 15px "Libre Franklin",Arial,sans-serif;height:44px;padding:0 18px;border:1px solid var(--ink);border-radius:4px;background:none;color:inherit;cursor:pointer}
+@media(max-width:940px){header .wrap,.tool,.two{grid-template-columns:minmax(0,1fr);gap:36px}.panel{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}}
+@media(max-width:800px){.wrap{padding:44px 16px}header .wrap{padding-block:40px}.facts{grid-template-columns:minmax(0,1fr);gap:28px}.rk{grid-template-columns:18px minmax(0,96px) minmax(0,1fr) 54px 38px;gap:8px}}
+@media(max-width:600px){body{font-size:16px}header p{font-size:16px}.forms{gap:12px}.iv{grid-template-columns:minmax(0,118px) minmax(0,1fr) 54px;gap:10px;font-size:14px;min-height:44px}#forms{grid-template-columns:repeat(10,minmax(0,1fr))}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:4px 0;padding-inline-start:10em}.stack td::before{content:attr(data-l);float:inline-start;width:9.5em;margin-inline-start:-10em;color:var(--soft)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <header><div class="wrap"><div>
-<h1 id="head">A 95% accuracy bar still leaves about 40 in 100 referrals with a mistake</h1>
-<p>AI can now fill in referral fields without a person checking each one, once a field meets an accuracy bar. But a referral has many fields, and one wrong field can stop it.</p>
-<fieldset><legend>Accuracy of every field</legend><div class="seg" id="bars"></div></fieldset>
-<fieldset><label for="nf">Fields on the referral: <span id="nfv">10</span></label><input type="range" id="nf" min="1" max="20" value="10"></fieldset>
-</div><div><div id="forms" role="img" aria-label="100 referrals"></div><p class="cap" id="cap"></p></div></div></header>
+<h1>A 97% accuracy bar looked like enough. Then the forms changed.</h1>
+<p>AI can fill in a medical referral without a person checking every field. I wanted to know how accurate it should be first.</p>
+<p>My cost model said one 97% bar for all fields was nearly as cheap as setting a separate bar for each. So I built a small extraction pipeline and tested it on forms it hadn't seen.</p>
+<p class="by">Venkata Varshini Chilukamarri. <a href="https://github.com/VenkataVarshiniC/referral-accuracy-bars">Code</a> and <a href="https://github.com/VenkataVarshiniC/referral-accuracy-bars/blob/main/empirical_validation/REPORT.md">full study report</a> on GitHub.</p>
+</div><div class="forms"><figure><div class="page" id="pfamiliar"><img src="{{familiar_form}}" alt="Scan of a fictional equipment referral. All nine fields were read correctly." width="930" height="1118"></div><figcaption><b>9 of 9 fields right</b>A layout the pipeline was built on</figcaption></figure>
+<figure><div class="page" id="pnew"><img src="{{new_form}}" alt="Scan of a fictional fax referral on a new layout. Five fields were read correctly. Prescriber, health plan, beneficiary number and units were left blank." width="930" height="1118"></div><figcaption><b>5 of 9 fields right</b>A new layout. Fields boxed in red were left blank.</figcaption></figure></div></div></header>
+<main>
+<section><div class="wrap"><h2>What I found</h2>
+<div class="facts"><div><b>$2.06 or $2.04</b><p>In the model, one 97% bar costs $2.06 per referral. Separate bars cost $2.04. Two cents probably isn't worth the extra work.</p></div>
+<div><b id="f2"></b><p>Fields read correctly on familiar layouts, then on new ones. An accuracy score earned on familiar forms didn't carry over.</p></div>
+<div><b id="f3"></b><p>Modeled cost of that 97% bar on the test forms. It's the higher figure if nobody notices blank fields, and the lower one if blanks go to staff. Checking everything costs $2.23.</p></div></div>
+<p class="note" style="margin-top:24px">The forms are fictional and every price is an assumption. The model covers ten fields. The test covers nine, because signatures were checked separately. The results describe this small pipeline, not any company's product.</p></div></section>
 
-<section class="wrap"><h2>Bad scans hide inside a good average</h2>
-<p>The grid above assumes every field only just meets the bar and mistakes are unrelated. In practice a blurry fax can spoil many fields at once. I simulated 20,000 made-up referrals where 8% are poor scans.</p>
-<div class="two"><div><h3>Referrals with every field right</h3><div id="scan"></div></div>
-<div><h3>Date of birth accuracy, same field</h3><div id="dob"></div><p>Overall it clears a 97% bar. On poor scans it falls below 90%.</p></div></div>
-<p><strong>What I'd build:</strong> check accuracy by scan quality, and send poor scans to a person even when the field passes overall.</p></section>
+<section id="test"><div class="wrap"><h2>Most of the misses were on labels the pipeline hadn't seen</h2>
+<p id="missed"></p>
+<div class="two"><div><h3>Fields read correctly, with 95% intervals</h3><div id="acc"></div><p class="note">36 test referrals, each scanned three ways, for 972 readings. I chose how many new layouts and labels to include, so the overall average would change with a different mix.</p></div>
+<div><h3>Modeled cost per referral, with 95% intervals</h3><div id="hid"></div><div id="stf" class="gap"></div><p class="note">The dashed line is the $2.23 cost of checking everything. The two groups use different scales. "Quality-aware" also sends low-confidence scans to staff.</p></div></div></div></section>
 
-<section class="tint" id="calc"><div class="wrap"><h2>When are separate bars worth the trouble?</h2>
-<p>A company could set one accuracy bar for all fields, or a different bar for each. Separate bars fit the risk better but are more work to run. Pick a set of assumptions, or type your own.</p>
-<div class="picks"><fieldset><legend>Assumptions</legend><div class="opts" id="presets"></div></fieldset>
+<section><div class="wrap"><h2>What I'd do with this</h2>
+<div class="facts"><div><h3>Prove a bar on forms like the ones coming in</h3><p>In this test, no automated field reached 90% on the held-out forms, though each had met its bar on the forms used for development.</p></div>
+<div><h3>Send blanks to a person</h3><p>Blanks are easy to spot, and they were <span id="blank"></span> of the mistakes. How they were handled changed the modeled cost more than the choice of bar did.</p></div>
+<div><h3>Start with one bar</h3><p>In the scenarios I tested, separate bars saved 1.0% to 5.1%. On the test forms they picked the same fields as one 97% bar, so they saved nothing.</p></div></div></div></section>
+
+<section id="calc"><div class="wrap"><h2>Try the cost model with your own numbers</h2>
+<p>This is the model behind the $2.06 and $2.04. It assumes field accuracy is spread evenly from 90% to 99.9%, which the test forms did not match.</p>
+<div class="tool"><div class="panel"><fieldset><legend>Assumptions</legend><div class="opts" id="presets"></div></fieldset>
 <fieldset><legend>Costly share of signature mistakes</legend><div class="opts" id="shares"></div></fieldset>
-<fieldset><legend>Cost formula</legend><div class="opts" id="formulas"></div></fieldset></div>
-<div class="controls"><div><label for="pe">Fields staff get wrong: <span id="pev"></span></label><input type="range" id="pe" min="0" max="5" step="0.5" value="1"></div>
+<fieldset><legend>Cost formula</legend><div class="opts" id="formulas"></div></fieldset>
+<div><label for="pe">Fields staff get wrong: <span id="pev"></span></label><input type="range" id="pe" min="0" max="5" step="0.5" value="1"></div>
 <div><label for="rs">Seconds to check a field: <span id="rsv"></span></label><input type="range" id="rs" min="5" max="60" step="5" value="20"></div>
 <div class="nums"><div><label for="wage">Staff cost, $ an hour</label><input type="number" id="wage" min="1" max="200" value="30"></div>
 <div><label for="den">Cost of a denial, $</label><input type="number" id="den" min="0" max="1000" value="118"></div></div></div>
-<div class="answer"><b class="big" id="answer"></b><p id="why"></p></div>
+<div><div class="answer"><b id="answer"></b><p id="why"></p></div>
 <h3>Expected cost per referral</h3>
-<div class="scroll"><table id="ptable"><thead><tr><th class="name">Policy</th><th>Total</th><th>Staff checks</th><th>Staff mistakes</th><th>AI mistakes</th><th>Fields automated</th><th>Fields checked per referral</th></tr></thead><tbody id="pol"></tbody></table></div>
-<p class="note">"Fields automated" is the share of fields expected to qualify under my made-up spread of accuracy. It isn't an observed share of referrals or documents: the model automates a field completely or not at all. Raising a bar doesn't make the AI more accurate, it only lets fewer fields through. Field accuracy is assumed to spread evenly from 90% to 99.9%.</p></div></section>
+<div class="scroll"><table id="ptable"><thead><tr><th>Policy</th><th>Total</th><th>Staff checks</th><th>Staff mistakes</th><th>AI mistakes</th><th>Fields automated</th><th>Fields checked per referral</th></tr></thead><tbody id="pol"></tbody></table></div>
+<p class="note">"Fields automated" is the share of fields expected to qualify under the assumed spread of accuracy. It isn't an observed share of referrals or documents, because the model automates a field completely or not at all. A higher bar doesn't make the AI more accurate. It only lets fewer fields through. The "old rounding rule" is from my first version, and is kept for comparison.</p></div></div></div></section>
 
-<section class="wrap"><h2>What each mistake costs</h2><p id="topthree"></p>
-<div class="key"><span><i></i>Correcting it before the claim goes out</span><span><i class="d"></i>Reworking a denied claim</span></div>
+<section><div class="wrap"><h2>What each mistake costs</h2><p id="topthree"></p>
+<div class="key"><span><i></i>Fixing it before the claim goes out</span><span><i class="d"></i>Reworking a denied claim</span></div>
 <div id="ranks"></div>
-<p class="note">Fields with equal costs share a rank. "Close" means at least one other field is within $1, which is too small a gap to rely on.</p>
-<h3 style="margin-top:32px">Change the inputs</h3>
+<p class="note">Equal costs share a rank. "Close" means another field is within $1, which is too small a gap to rely on.</p>
+<p>I expected Payer, Member ID and Practitioner mistakes to cost the most. Working through each field put Signature first, at $17.80. Then I split Signature into two mistakes. Reading an unsigned order as signed is expensive, but reading a signed one as unsigned costs about $2. Most are the cheap kind in my simulated data, so Signature fell to last.</p>
+<h3 style="margin-top:36px">Change the inputs</h3>
 <table class="stack"><thead><tr><th>Field</th><th>Minutes to fix</th><th>Chance of denial, %</th><th>Caught before the claim</th><th>Cost per mistake</th><th>Lowest-cost bar</th></tr></thead><tbody id="costs"></tbody></table>
 <p id="signote" class="note"></p>
 <p><button id="reset" type="button">Reset this set of assumptions</button></p>
-<p class="note">Every input is my estimate, not measured data. The $118 denial cost comes from a 2017 study of hospitals, so it may not fit equipment suppliers.</p></section>
+<p class="note">I estimated every number in this table. The $118 for a denial comes from a 2017 study of hospitals, so it may not fit equipment suppliers.</p></div></section>
 
-<section class="tint"><div class="wrap"><h2>How far can I trust the ranking?</h2>
-<p>These are fixed tests on my baseline and don't change with the controls above. They show what would change the answer, not how likely that is.</p>
+<section><div class="wrap"><h2>The ranking is easy to upset</h2>
+<p>These tables use my baseline and don't change with the controls above. They show what it would take to change the answer, not how likely that is.</p>
 <div class="two"><div><h3>If more signature mistakes are the costly kind</h3><table><thead><tr><th>Costly share</th><th>Average cost</th><th>Rank</th><th>Bar</th></tr></thead><tbody id="mix"></tbody></table><p class="note" id="mixnote"></p></div>
-<div><h3>If one denial chance changes</h3><table><thead><tr><th>Test</th><th>Top three</th><th>Separate bars save</th></tr></thead><tbody id="adv"></tbody></table></div></div>
-<div class="two"><div><h3>How far a field is from changing places</h3><table><thead><tr><th>Field</th><th>Denial chance now</th><th>Changes at</th></tr></thead><tbody id="tips"></tbody></table><p class="note">Fields in the top three leave it below this value. The others enter above it.</p></div>
+<div><h3>If I'm wrong about one denial chance</h3><table><thead><tr><th>Test</th><th>Top three</th><th>Separate bars save</th></tr></thead><tbody id="adv"></tbody></table></div></div>
+<div class="two"><div><h3>How far a field is from changing places</h3><table><thead><tr><th>Field</th><th>Denial chance now</th><th>Changes at</th></tr></thead><tbody id="tips"></tbody></table><p class="note">Fields in the top three drop out below this value. The others move in above it.</p></div>
 <div><h3>If field accuracy follows another pattern</h3><table><thead><tr><th>Pattern</th><th>Best single bar</th><th>Separate bars save</th></tr></thead><tbody id="arr"></tbody></table><p class="note" id="oat"></p></div></div></div></section>
 
-<section class="wrap" id="proofs"><h2>Proving a high bar takes hundreds of checks</h2>
+<section id="whole"><div class="wrap"><h2 id="head">A 95% accuracy bar still leaves about 40 in 100 referrals with a mistake</h2>
+<p>95% sounds safe until you remember how many fields are on the form. One wrong field can hold up the whole order.</p>
+<div class="two" style="margin:20px 0 0"><fieldset><legend>Accuracy of every field</legend><div class="opts" id="bars"></div></fieldset>
+<div><label for="nf">Fields on the referral: <span id="nfv">10</span></label><input type="range" id="nf" min="1" max="20" value="10"></div></div>
+<div id="forms" role="img" aria-label="100 referrals"></div><p class="note" id="cap"></p>
+<p>That picture assumes mistakes are unrelated, and they often aren't. In the extraction test, none of the 60 scans on new layouts came out fully right. In a separate simulation of 20,000 made-up referrals, only 13% of those on poor scans did.</p>
+<div class="two"><div><h3>Simulated referrals with every field right</h3><div id="scan"></div></div>
+<div><h3>Simulated date of birth accuracy</h3><div id="dob"></div><p class="note">Overall it clears a 97% bar. On poor scans it falls below 90%.</p></div></div></div></section>
+
+<section id="proofs"><div class="wrap"><h2>Proving a high bar takes hundreds of checks</h2>
 <div class="two"><div><h3>Checks to prove a field, with 95% confidence</h3><table><thead><tr><th>Bar</th><th>If no mistakes appear</th><th>If it beats the bar by half*</th></tr></thead><tbody id="proof"></tbody></table>
 <p class="note">*The AI makes half the mistakes the bar allows, such as 97.5% accuracy against a 95% bar. This many checks gives an 80% chance of proving it.</p></div>
 <div><h3>Noticing a drop from 97% to 90%, with a 95% bar</h3><table><thead><tr><th>Checks a day</th><th>Typical days to notice</th><th>Healthy field paused within 90 days</th></tr></thead><tbody id="mon"></tbody></table>
-<p class="note">Assumes a field pauses when its latest 200 checks fall below the bar. More checks catch problems sooner but also cause more false pauses.</p></div></div></section>
-
-<section class="tint"><div class="wrap"><h2>What this can and can't tell you</h2>
-<ul><li>All referrals, scan types and accuracy rates are made up. Nothing here measures any company's product.</li>
-<li>The grid at the top assumes unrelated mistakes. In my bad-scan model, 95% accuracy leaves about 33 in 100 referrals with a mistake instead of 40.</li>
-<li>The costs leave out lost revenue from denials that are never recovered, wrong deliveries, patient delays and compliance problems. I had no defensible numbers for them.</li>
-<li>Mistakes that escape but don't cause a denial are counted as free, which is probably too kind.</li>
-<li>The pause rule is my guess. I haven't seen how any vendor measures accuracy or decides that a field has recovered.</li></ul>
-<h3>Three things to test on real data</h3>
-<ul><li>How often does a field pass overall but fail on the worst scans?</li><li>How often do experienced staff get each field wrong?</li><li>Which fields, when wrong, actually lead to a denial?</li></ul>
-<p class="note">Independent project, not affiliated with Tennr. Prompted by <a href="https://www.tennr.com/resources/tennr-product-updates-december-2026">Tennr's December 2026 product update</a>, which describes bars of 90%, 95%, 97% and 99%. Six of the ten fields follow <a href="https://med.noridianmedicare.com/web/jadme/topics/documentation/standard-written-order">Medicare's written order requirements</a>. The $118 figure is from <a href="https://www.healthcarefinancenews.com/news/change-healthcare-analysis-shows-262-billion-medical-claims-initially-denied-meaning-billions">coverage of a 2017 Change Healthcare study</a> of 724 hospitals. Tennr's guidance already says to start with low-risk fields. Separate bars for each field are a hypothetical extension of that, not a feature I confirmed.</p></div></section>
+<p class="note">Assumes a field pauses when its latest 200 checks fall below the bar. More checks catch problems sooner but also cause more false pauses.</p></div></div></div></section>
+</main>
+<footer><div class="wrap"><h2>What this can't tell you</h2>
+<div class="two"><div><h3>About the extraction test</h3><ul><li>It's small: 36 test referrals on eight layouts, all fictional and tidier than real faxes.</li>
+<li>I wrote both the forms and the extractor. It's basic, and looks for a fixed list of labels. Other systems could do much better.</li>
+<li>Whether some fields are harder to read than others is inconclusive.</li>
+<li>Quality-aware review had a lower modeled cost in this sample, but that isn't an established saving. Most of the difference came from one layout.</li></ul></div>
+<div><h3>About the cost model</h3><ul><li>Every price, fix time and denial chance is an assumption.</li>
+<li>It leaves out lost revenue, wrong deliveries, patient delays and compliance problems. I had no numbers I could defend.</li>
+<li>A mistake that slips through without causing a denial counts as free, which is probably too kind.</li>
+<li>The pause rule is my guess. I haven't seen how any vendor measures accuracy.</li></ul></div></div>
+<p style="font-size:15px;max-width:90ch;margin-top:32px">Independent project, not affiliated with Tennr. I started it after reading <a href="https://www.tennr.com/resources/tennr-product-updates-december-2026">Tennr's December 2026 product update</a>, which describes bars of 90%, 95%, 97% and 99% and already suggests starting with low-risk fields. Separate bars for each field are my hypothetical extension of that, not a feature I confirmed. Six of the ten fields follow <a href="https://med.noridianmedicare.com/web/jadme/topics/documentation/standard-written-order">Medicare's written order requirements</a>. The $118 figure is from <a href="https://www.healthcarefinancenews.com/news/change-healthcare-analysis-shows-262-billion-medical-claims-initially-denied-meaning-billions">coverage of a 2017 Change Healthcare study</a> of 724 hospitals.</p></div></footer>
 <script>/*MODEL*/</script>
 <script>{
 const D=/*DATA*/;
@@ -116,7 +147,7 @@ const hero=()=>{const b=+document.querySelector('[name=bar]:checked').value,n=+$
  $('forms').innerHTML=Array.from({length:100},(_,i)=>`<i class="${i>=100-bad?'x':''}"></i>`).join('');
  $('forms').setAttribute('aria-label',`${100-bad} of 100 referrals fully correct, ${bad} with a mistake`);
  $('cap').textContent=`${100-bad} fully correct, ${bad} with at least one wrong field`};
-document.querySelector('header').addEventListener('input',hero);hero();
+$('whole').addEventListener('input',hero);hero();
 bars('scan',D.scan.map(s=>[s.name+' scan',s.v,pc(s.v),s.name=='Poor']));
 bars('dob',[['All scans',D.dob[0],pc(D.dob[0],1)],['Poor scans',D.dob[1],pc(D.dob[1],1),1]]);
 const C=D.cfg,names={original:'First draft',baseline:'My baseline',optimistic:'Optimistic',pessimistic:'Pessimistic'};
@@ -140,16 +171,25 @@ const calc=()=>{
  $('why').textContent=small?'':`That is compared with one ${pc(one.bars[0])} bar, the best simple choice. If running separate bars costs more than ${cents(save)} extra per referral, the single bar is the better policy.`;
  if(all.total<one.total-1e-9)$('why').textContent+=' Checking every field would beat any single bar here.';
  const low=Math.min(...ps.map(p=>p.total));
- $('pol').innerHTML=ps.map(p=>`<tr class="${p.total<=low+1e-9?'win':''}"><td class="name">${p.policy}</td><td>${usd(p.total)}</td><td>${usd(p.review)}</td><td>${usd(p.person)}</td><td>${usd(p.ai)}</td><td>${pc(p.coverage)}</td><td>${p.checks.toFixed(1)}</td></tr>`).join('');
+ $('pol').innerHTML=ps.map(p=>`<tr class="${p.total<=low+1e-9?'win':''}"><td>${p.policy}</td><td>${usd(p.total)}</td><td>${usd(p.review)}</td><td>${usd(p.person)}</td><td>${usd(p.ai)}</td><td>${pc(p.coverage)}</td><td>${p.checks.toFixed(1)}</td></tr>`).join('');
  const top=rk.filter(r=>r.rank<=3);
  $('topthree').textContent=`Most costly with these inputs: ${list(top.map(r=>label(r.field)))}.${top.length>3?' Some are tied.':''}`;
  const max=Math.max(...rk.map(r=>r.total),.01);
  $('ranks').innerHTML=rk.map(r=>`<div class="rk" title="${label(r.field)}: ${usd(r.correction)} correcting, ${usd(r.denial)} denials"><span>${r.rank}</span><span>${label(r.field)}</span><div><i style="width:${r.correction/max*100}%"></i><i style="width:${r.denial/max*100}%"></i></div><b>${usd(r.total)}</b><small>${r.near.length?'Close':''}</small></div>`).join('');
  cs.forEach((c,i)=>{$('g'+i).textContent=c.caught===null?'Not used':pc(c.caught);$('c'+i).textContent=usd(c.total);$('b'+i).textContent=barName(sep.bars[i])});
  $('signote').textContent=formula=='legacy'?'The first version charged full correction time on every mistake and treated all signature mistakes alike.':`The Signature row describes the costly mistake: an unsigned order read as signed. The reverse takes 4 minutes and never causes a denial. Its cost here mixes ${pc(share)} costly with ${pc(1-share)} cheap mistakes.`};
-document.addEventListener('input',ev=>{if(ev.target.closest('header'))return;if(ev.target.name=='preset')fill();calc()});
+document.addEventListener('input',ev=>{if(ev.target.closest('#whole'))return;if(ev.target.name=='preset')fill();calc()});
 $('reset').onclick=()=>{fill();['pe','rs','wage','den'].forEach(i=>$(i).value=$(i).defaultValue);calc()};
 fill();calc();
+{const S=D.study,all=Object.fromEntries(S.accuracy.map(a=>[a.name,a])),v=a=>a.right/a.readings,bar=(a,no)=>`<div class="iv ${no?'no':''}" title="${a.right} of ${a.readings} readings, 95% interval ${pc(a.low)} to ${pc(a.high)}"><span>${a.name}</span><div><i style="width:${v(a)*100}%"></i><u style="left:${a.low*100}%;width:${(a.high-a.low)*100}%"></u></div><b>${pc(v(a))}</b></div>`;
+ $('f2').textContent=`${pc(v(all['Familiar layouts']))}, then ${pc(v(all['New layouts']))}`;
+ $('f3').textContent=`${usd(S.costs.hidden[2].cost)} or ${usd(S.costs.staff[2].cost)}`;
+ $('blank').textContent=pc(S.blank/S.mistakes);
+ $('missed').textContent=`The pipeline got ${S.mistakes} of 972 test readings wrong. In ${S.unfamiliar_label} of them, the form used a label that wasn't on its list, such as "Prescriber" for "Ordering physician", and it left the field blank. Poor scans went with a smaller drop.`;
+ $('acc').innerHTML=S.accuracy.slice(0,4).map(a=>bar(a,v(a)<.6)).join('')+'<div class="gap"></div>'+S.accuracy.slice(4).map(a=>bar(a)).join('');
+ const dots=(id,name,rows,max)=>$(id).innerHTML=`<p style="margin:0 0 4px;font-size:15px;font-weight:600">${name}</p>`+rows.map(r=>`<div class="iv dot" title="${r.policy}: ${usd(r.cost)}, 95% interval ${usd(r.low)} to ${usd(r.high)}"><span>${r.policy}</span><div><em style="left:${S.check_everything/max*100}%"></em><u style="left:${r.low/max*100}%;width:${(r.high-r.low)/max*100}%"></u><s style="left:${r.cost/max*100}%"></s></div><b>${usd(r.cost)}</b></div>`).join('');
+ dots('hid','If nobody notices blanks',S.costs.hidden,30);dots('stf','If blanks go to staff',S.costs.staff,3.5);
+ for(const n of['familiar','new'])$('p'+n).insertAdjacentHTML('beforeend',S.examples[n].map(m=>`<i class="${m.ok?'':'no'}" title="${m.label}: ${m.ok?'read correctly':'left blank'}" style="left:${m.box[0]}%;top:${m.box[1]}%;width:${m.box[2]}%;height:${m.box[3]}%"></i>`).join(''))}
 const T=D.stress,savesText=v=>v.saving<5e-4?'Nothing':`${cents(v.saving)} (${pc(v.saving_share,1)})`,cells=a=>'<tr>'+a.map(x=>`<td>${x}</td>`).join('')+'</tr>';
 $('mix').innerHTML=T.mix.map(m=>cells([pc(m.costly_share),usd(m.signature_cost),m.signature_rank,pc(m.signature_bar)])).join('');
 $('mixnote').textContent=`Signature reaches the top three once about ${pc(T.enter)} of its mistakes are the costly kind. In my made-up data ${pc(T.data.costly_share,1)} are, but only because I assumed 8% of orders are unsigned and that both kinds are misread equally often.`;
