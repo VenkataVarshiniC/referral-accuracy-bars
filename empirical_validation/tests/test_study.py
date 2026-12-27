@@ -19,6 +19,7 @@ import evaluate as ev  # noqa: E402
 import extract as ex  # noqa: E402
 import make_dataset as md  # noqa: E402
 import policies as po  # noqa: E402
+import sensitivity as se  # noqa: E402
 
 READY = [s for s in ("development", "held_out") if (HERE / f"data/manifest_{s}.csv").exists()]
 
@@ -171,6 +172,71 @@ def test_shuffle_test_finds_a_hard_field_and_not_a_fair_one():
     even = np.ones((40, 1, 4), bool)
     even[np.arange(20), 0, np.arange(20) % 4] = False
     assert ev.shuffle_fields(hard, 1, 300)[1] < 0.01 and ev.shuffle_fields(even, 1, 300)[1] > 0.9
+
+
+# ---------- Checks on the registered tests ----------
+def one_scan(seed=3, n=36):
+    """Referral x 1 scan x 9 fields, where some referrals are hard but no field is."""
+    r = np.random.default_rng(seed)
+    return r.random((n, 1, 9)) < r.choice([0.95, 0.5], (n, 1, 1))
+
+
+def test_copying_a_scan_adds_no_evidence_when_scans_stay_together():
+    """Three identical scans hold the same information as one. The registered test treats them as more."""
+    once = one_scan()
+    thrice = np.repeat(once, 3, axis=1)
+    assert se.shuffle_fields_by_referral(thrice, 1, 500) == pytest.approx(se.shuffle_fields_by_referral(once, 1, 500))
+    assert ev.shuffle_fields(thrice, 1, 500)[1] < ev.shuffle_fields(once, 1, 500)[1] / 3
+
+
+def test_corrected_shuffle_uses_the_registered_statistic():
+    x = np.random.default_rng(4).random((36, 3, 9)) < 0.7
+    assert se.shuffle_fields_by_referral(x, 1, 10)[0] == pytest.approx(ev.shuffle_fields(x, 1, 10)[0])
+
+
+def test_corrected_shuffle_finds_a_hard_field_and_not_a_fair_one():
+    hard = np.ones((40, 3, 4), bool)
+    hard[:20, :, 0] = False
+    even = np.ones((40, 3, 4), bool)
+    even[np.arange(20), :, np.arange(20) % 4] = False
+    assert se.shuffle_fields_by_referral(hard, 1, 300)[1] < 0.01 and se.shuffle_fields_by_referral(even, 1, 300)[1] > 0.9
+
+
+def test_false_alarm_rates():
+    """With no field difference, the corrected test should be wrong about 1 time in 20. The registered one is not."""
+    x, each = np.repeat(one_scan(), 3, axis=1), np.arange(36)
+    assert 0.02 < se.h2_false_alarms(x, each, True, sets=300, shuffles=200) < 0.09
+    assert se.h2_false_alarms(x, each, False, sets=300, shuffles=200) > 0.3
+
+
+def test_group_shuffle_moves_whole_fields_together():
+    x = np.arange(4 * 3 * 9).reshape(4, 3, 9)
+    out = se.shuffle_by_group(x, np.array([0, 0, 1, 1]), np.random.default_rng(0))
+    order = out % 9
+    assert (np.sort(out, axis=2) == x).all()
+    assert (order[:2] == order[0, 0]).all() and (order[2:] == order[2, 0]).all()
+
+
+def test_many_p_values_match_the_registered_one():
+    m = np.random.default_rng(5).normal(0.5, 1, (400, 3))
+    assert se.p_values(m) == pytest.approx([ev.p_from_draws(m[:, i]) for i in range(3)])
+
+
+@pytest.mark.parametrize("engine", ["tesseract", "rapidocr"])
+def test_registered_and_corrected_h2_are_both_kept(engine):
+    folder = HERE / "results/held_out" / engine
+    registered = json.loads((folder / "policy_summary.json").read_text())["hypotheses"]["H2"]
+    saved = json.loads((folder / "sensitivity.json").read_text())["h2"]
+    right = po.load("held_out", engine)["right"].astype(bool)
+    assert (registered["estimate"], registered["p"]) == pytest.approx(ev.shuffle_fields(right, se.SEED))
+    assert {k: saved["registered"][k] for k in ("statistic", "p")} == {"statistic": registered["estimate"], "p": registered["p"]}
+    assert (saved["scans_kept_together"]["statistic"], saved["scans_kept_together"]["p"]) == pytest.approx(
+        se.shuffle_fields_by_referral(right))
+
+
+def test_frozen_files_are_unchanged():
+    frozen = json.loads((HERE / "FROZEN.json").read_text())["sha256"]
+    assert {k: hashlib.sha256((HERE / k).read_bytes()).hexdigest() for k in frozen} == frozen
 
 
 def test_holm():

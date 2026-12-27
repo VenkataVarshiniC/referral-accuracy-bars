@@ -167,17 +167,5 @@
  "one_97_bar_per_referral": {
   "wrong_values_nobody_sees": 0.17444444444444449,
   "blanks_sent_to_staff": 2.474444444444441
- },
- "h2_correction": {
-  "registered_p": 9.999000099990002e-05,
-  "registered_adjusted_p": 0.0004999500049995,
-  "scans_kept_together_p": 0.06229377062293771,
-  "scans_kept_together_adjusted_p": 0.12458754124587541,
-  "other_adjusted_p": {
-   "H1": 0.001,
-   "H4": 0.001,
-   "H3": 0.0012000000000000001,
-   "H5": 1.0
-  }
  }
 }

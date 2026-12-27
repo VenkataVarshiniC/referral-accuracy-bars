@@ -20,6 +20,7 @@ python evaluate.py development
 python evaluate.py held_out
 python policies.py
 python explore.py                           # follow-up written after seeing the results
+python sensitivity.py                       # post hoc review of the hypothesis tests
 python funsd.py                             # optional: downloads FUNSD, which has its own license
 python charts.py
 python -m pytest -q tests                   # from the parent folder, `pytest tests` runs the original 40
@@ -30,7 +31,8 @@ I rebuilt everything from a fresh copy in a new Python environment on the same s
 ## Corrections before release
 
 - The saved tables in `results/development/` came from an earlier run than the saved development predictions. They were regenerated. For RapidOCR this changed 609 of 648 right readings to 630. For Tesseract only the rounding of confidence scores changed. Policies were always computed from the final predictions, so no held-out result, cost or hypothesis changed.
-- The registered H2 test treated a form's three scans as independent. The report now shows the registered result and a corrected one, and concludes that H2 is not supported.
+- The registered H2 test treated a form's three scans as independent. The report keeps that result, adds a post hoc sensitivity analysis, and classifies H2 as inconclusive.
+- The same review found that H4's saving came mostly from one layout. The report says so and does not generalise it.
 - One policy cost in the report was rounded wrongly, $16.95 instead of $16.94.
 
 ## Files
@@ -42,7 +44,8 @@ I rebuilt everything from a fresh copy in a new Python environment on the same s
 | `extract.py` | Straightening, OCR, label and value search, ink check |
 | `evaluate.py` | Matching rules, accuracy, intervals, H1 to H3 |
 | `policies.py` | Costs using Version 2's `economics.py`, H4 and H5 |
-| `explore.py` | Patterns in the mistakes, the H2 correction and other unregistered checks |
+| `explore.py` | Patterns in the mistakes and other unregistered checks |
+| `sensitivity.py` | Post hoc review of the hypothesis tests, including the H2 sensitivity analysis |
 | `funsd.py` | Outside check on public forms |
 | `FROZEN.json` | Hashes recorded before the held-out forms existed |
 | `data/` | Images, answers and manifests |

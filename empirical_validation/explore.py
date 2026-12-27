@@ -10,7 +10,7 @@ import pandas as pd
 from rapidfuzz import fuzz
 
 from evaluate import CONDITIONS, CONFIG, FIELDS, HERE, clustering, cube, draws, normalise
-from policies import all_policies, holm, load, prices, referral_costs
+from policies import all_policies, load, prices, referral_costs
 
 squash = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 
@@ -34,19 +34,6 @@ def causes(t, engine):
         rows.append({"cause": cause, "condition": r.condition, "blank": r.predicted == "",
                      "value_was_read_by_ocr": bool(r.printed) and squash(r.printed) in pages[r.image]})
     return pd.DataFrame(rows)
-
-
-def shuffle_fields_by_referral(right, seed, times=CONFIG["resamples"]):
-    """H2 with a referral's three scans kept together: one shuffle of field labels per referral.
-
-    The registered test shuffles each scan separately, which counts a mistake repeated on all three
-    scans as three separate pieces of evidence.
-    """
-    mistakes = (~right).sum(1)  # referral x field, 0 to 3
-    rng = np.random.default_rng(seed)
-    real = mistakes.mean(0).var()
-    hits = sum(rng.permuted(mistakes, axis=1).mean(0).var() >= real - 1e-12 for _ in range(times))
-    return (hits + 1) / (times + 1)
 
 
 def run(engine):
@@ -86,12 +73,6 @@ def run(engine):
     blank = auto["One 97% bar"] & test["blank"]
     out["one_97_bar_per_referral"] = {"wrong_values_nobody_sees": float(np.einsum("q,rqf->", mix, silent) / len(right)),
                                       "blanks_sent_to_staff": float(np.einsum("q,rqf->", mix, blank) / len(right))}
-    tests = json.loads((HERE / f"results/held_out/{engine}/policy_summary.json").read_text())["hypotheses"]
-    p = shuffle_fields_by_referral(right, seed)
-    adjusted = holm({k: p if k == "H2" else v["p"] for k, v in tests.items()})
-    out["h2_correction"] = {"registered_p": tests["H2"]["p"], "registered_adjusted_p": tests["H2"]["adjusted_p"],
-                            "scans_kept_together_p": p, "scans_kept_together_adjusted_p": adjusted["H2"],
-                            "other_adjusted_p": {k: v for k, v in adjusted.items() if k != "H2"}}
     (HERE / f"results/held_out/{engine}/exploratory.json").write_text(json.dumps(out, indent=1, default=int))
     return out
 

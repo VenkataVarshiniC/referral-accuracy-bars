@@ -1,0 +1,108 @@
+{
+ "note": "Post hoc. Not preregistered.",
+ "h2": {
+  "registered": {
+   "statistic": 0.0056669037578959865,
+   "p": 9.999000099990002e-05,
+   "adjusted_p": 0.0004999500049995
+  },
+  "scans_kept_together": {
+   "statistic": 0.005666903757895986,
+   "p": 0.06229377062293771,
+   "adjusted_p_if_it_replaced_the_registered_test": 0.12458754124587541
+  },
+  "field_readings_wrong_on": {
+   "0 of 3 scans": 205,
+   "1 of 3 scans": 27,
+   "2 of 3 scans": 5,
+   "3 of 3 scans": 87
+  },
+  "mistakes_and_unfamiliar_labels_by_field": {
+   "patient_name": {
+    "mistakes": 37,
+    "referrals_with_unfamiliar_label": 9
+   },
+   "date_of_birth": {
+    "mistakes": 21,
+    "referrals_with_unfamiliar_label": 11
+   },
+   "member_id": {
+    "mistakes": 31,
+    "referrals_with_unfamiliar_label": 10
+   },
+   "payer": {
+    "mistakes": 28,
+    "referrals_with_unfamiliar_label": 10
+   },
+   "practitioner": {
+    "mistakes": 49,
+    "referrals_with_unfamiliar_label": 14
+   },
+   "order_date": {
+    "mistakes": 32,
+    "referrals_with_unfamiliar_label": 10
+   },
+   "item": {
+    "mistakes": 35,
+    "referrals_with_unfamiliar_label": 8
+   },
+   "quantity": {
+    "mistakes": 41,
+    "referrals_with_unfamiliar_label": 12
+   },
+   "diagnosis_code": {
+    "mistakes": 24,
+    "referrals_with_unfamiliar_label": 11
+   }
+  },
+  "false_alarm_rate_at_5_percent": {
+   "registered test, no field difference": 0.656,
+   "scans kept together, no field difference": 0.049,
+   "scans kept together, no field difference, layouts have their own hard fields": 0.0935
+  }
+ },
+ "bootstrap_false_alarm_rate_at_5_percent": {
+  "H1, referrals independent": 0.066,
+  "H1, referrals share layouts": 0.103,
+  "H4, referrals independent": 0.0885,
+  "H4, referrals share layouts": 0.365
+ },
+ "h3_when_fields_are_unrelated": {
+  "observed_gap": 0.3394090558717213,
+  "false_alarm_rate": 0.556,
+  "false_alarm_rate_for_clustering": 0.0005,
+  "largest_gap": 0.11718683364949906
+ },
+ "difference_by_layout": {
+  "H1": {
+   "A": 0.0,
+   "B": 0.08333333333333334,
+   "C": 0.05555555555555555,
+   "D": 0.08333333333333337,
+   "E": 0.17777777777777776,
+   "F": 0.022222222222222233,
+   "G": 0.02222222222222222,
+   "H": 0.06666666666666665
+  },
+  "H4": {
+   "A": 0.0,
+   "B": 0.12364133333333333,
+   "C": 0.2683289999999996,
+   "D": 0.0,
+   "E": 3.927776266666668,
+   "F": 1.094466133333333,
+   "G": 0.0,
+   "H": 23.725973333333332
+  }
+ },
+ "share_of_h4_total_from_each_layout": {
+  "A": 0.0,
+  "B": 0.0034035432731287407,
+  "C": 0.007386440588384903,
+  "D": 0.0,
+  "E": 0.13515258338737912,
+  "F": 0.03765996719449829,
+  "G": 0.0,
+  "H": 0.8163974655566089
+ }
+}

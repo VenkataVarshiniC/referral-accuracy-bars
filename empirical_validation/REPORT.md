@@ -130,15 +130,56 @@ Accuracies here are weighted to the 70/22/8 scan mix.
 
 ## Hypotheses
 
-| Hypothesis | Result | Estimate | What it really means |
-|---|---|---|---|
-| H1 Poor scans are less accurate | Supported | 6.5 points lower than clean (3.4 to 9.9) | Expected by design. The drop was smaller than the gap between familiar and unfamiliar wording |
-| H2 Errors differ by field | Supported as registered, but **not supported once a form's three scans are kept together** | adjusted p = 0.0005 as registered, 0.125 corrected | The registered test had a design flaw, explained below. The study does not show that some fields are harder |
-| H3 Errors cluster in documents | Supported by the registered test | 34 points above independence on moderate scans (21 to 44) | The follow-up check found the clustering between familiar and new layouts, not within familiar ones. This does not show that poor scans were the source |
-| H4 Quality-aware review is cheaper | Supported with Tesseract, the main engine. Not with RapidOCR | $4.04 saved ($1.34 to $7.54) | Still cost over six times as much as checking everything, and the gain disappears if blanks go to staff |
-| H5 Version 2's advice changes | Inconclusive | $0.00 | Development data also picked the 97% bar, so the test compared that policy with itself |
+The registered results come from the tests fixed before the held-out forms existed. The last column comes from a **post hoc** review of those tests, done after the results were known.
 
-**H2 correction.** The registered test shuffled field labels separately for each scan. A form that fails on one scan often fails the same way on the other two, so one mistake could count three times. This was found in review, after the results were known. Shuffling a form's three scans together gives p = 0.062, or 0.125 after adjusting for five hypotheses. RapidOCR gives p = 0.020, or 0.060 adjusted. The conclusion is therefore "not supported". The registered result stays in `policy_summary.json`, and the corrected one is in `exploratory.json`. No other hypothesis changes.
+| Hypothesis | Registered result | Estimate | After review |
+|---|---|---|---|
+| H1 Poor scans are less accurate | Supported | 6.5 points lower than clean (3.4 to 9.9) | Unchanged. Expected by design, and smaller than the gap between familiar and unfamiliar wording |
+| H2 Errors differ by field | Supported, adjusted p = 0.0005 | 55% to 81% accuracy across fields | **Inconclusive.** The registered test is not valid for repeated scans |
+| H3 Errors cluster in documents | Supported | 34 points above independence on moderate scans (21 to 44) | Unchanged. The clustering is between familiar and new layouts, not within familiar ones, so this does not show that poor scans were the source |
+| H4 Quality-aware review is cheaper | Supported with Tesseract, the main engine. Not with RapidOCR | $4.04 saved ($1.34 to $7.54) | **Not established beyond these layouts.** One new layout supplied 82% of the gain. The policy still cost over six times as much as checking everything, and the gain disappears if blanks go to staff |
+| H5 Version 2's advice changes | Inconclusive | $0.00 | Unchanged. Development data also picked the 97% bar, so the test compared that policy with itself |
+
+### H2: why the registered result does not stand
+
+**The flaw.** The test measures how much error rates vary across the nine fields, then shuffles the field labels to see how much variation chance would give. It shuffled each scan separately, which treats a form's three scans as unrelated. They are not. Of the 119 field values misread on any scan, 87 were misread on all three. In simulated data with no field difference, the registered test found one 66% of the time, instead of 5%.
+
+**Post hoc sensitivity analysis.** The statistic is the same, but each referral gets one shuffle, applied to all three of its scans.
+
+| | Registered test | Scans kept together (post hoc) |
+|---|---|---|
+| Statistic, variance of field error rates | 0.00567 | 0.00567 |
+| Tesseract p-value | 0.0001 | 0.062 |
+| Adjusted for five hypotheses | 0.0005 | 0.125, if it replaced the registered test |
+| RapidOCR p-value, unadjusted | 0.0001 | 0.020 |
+| False alarms at 5%, Tesseract data | 66% | 5% |
+
+**What it assumes, and where that is weak.** The shuffle is fair only if, with no field difference, the nine labels in a referral could be swapped freely.
+
+- **Unfamiliar wording.** Each label on a new layout had the same 50% chance of new wording, so no field was favoured by design. The draw was still uneven, from 8 referrals for Item ordered to 14 for Practitioner. The test cannot separate a hard field from an unlucky draw.
+- **Shared layouts.** Referrals on one layout put a field in the same place, so they are not fully independent. In a simulation where each layout has its own hard fields, false alarms rose to 9%. The 0.062 may therefore be too low.
+- **Field characteristics.** Fields differ in format and length. Only five could be blank, and all 36 blank readings were scored right. A small p-value would show that fields are not interchangeable, not that one is harder to read.
+
+**Classification: inconclusive.** The registered result is invalid, the corrected one does not reach 0.05, and its assumptions are only partly met. The field table above is descriptive. This study does not show that some fields are harder than others, or that they are equal.
+
+### Review of the other tests
+
+The other p-values come from resampling the observed data, not from data in which the hypothesis is false. I simulated such data to see how often each test gives a false alarm at 5%.
+
+| Test, Tesseract | Referrals independent | Referrals share layouts |
+|---|---|---|
+| H1 | 7% | 10% |
+| H3 | 56%, but 0.05% in the direction of clustering | not simulated |
+| H4 | 9% | 36% |
+
+- **H1.** Slightly too many false alarms, and 29% for RapidOCR when layouts are shared. The interval resampled by layout, 3.2 to 10.3 points, also excludes zero.
+- **H3.** The p-value is unreliable. When few forms are complete, it often reports the opposite of clustering. The conclusion does not depend on it: the largest gap in 2,000 datasets with unrelated fields was 12 points, and the observed gap was 34.
+- **H4.** The p-value is too optimistic, because the gain is so uneven across layouts. The registered result is kept, but it should not be generalised.
+- **H5.** Every difference is exactly zero, so there is nothing to test.
+
+These checks are in `sensitivity.py` and `sensitivity.json`. They change no registered result.
+
+### Reading H5 and H4
 
 H5 stays as registered, and its result is inconclusive. The test could only find a change if development data picked a different policy, and it did not. The policy table shows how the 97% bar compares with checking everything, but that comparison was not registered and does not change the H5 result.
 
@@ -152,9 +193,10 @@ H4 also needs care. The confidence cut-off sent 16 of 36 poor scans to staff, bu
 | What is resampled | Whole referrals. A referral's three scans and nine fields always stay together, so its 27 readings are never treated as independent |
 | Random seed | 77 (`seeds.statistics` in `config.json`), NumPy's default generator |
 | Comparisons (H1, H4, H5) | Paired within each referral |
-| p-values for H1, H3, H4 and H5 | Twice the smaller share of resamples on either side of zero. The smallest possible value is 0.0002 |
+| p-values for H1, H3, H4 and H5 | Twice the smaller share of resamples on either side of zero. The smallest possible value is 0.0002. See the review of these tests above |
 | H2 as registered | 10,000 shuffles of the field labels, done separately within each scan. This wrongly treats a form's three scans as independent |
-| H2 corrected | 10,000 shuffles of the field labels, one per referral, with its three scans kept together. Seed 77 |
+| H2 sensitivity analysis (post hoc) | 10,000 shuffles of the field labels, one per referral, applied to all three of its scans. Seed 77 |
+| False alarm rates (post hoc) | 2,000 simulated datasets with no true difference, built from the held-out results. 500 shuffles or 2,000 resamples in each. Seed 77 |
 | Five hypotheses | Holm's adjustment |
 | One field in one scan condition (`accuracy_by_field.csv`) | Exact Clopper-Pearson interval. Each referral appears once |
 | Development qualification rates | 2,000 resamples of the 24 development referrals, seed 78 |
