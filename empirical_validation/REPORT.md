@@ -133,10 +133,12 @@ Accuracies here are weighted to the 70/22/8 scan mix.
 | Hypothesis | Result | Estimate | What it really means |
 |---|---|---|---|
 | H1 Poor scans are less accurate | Supported | 6.5 points lower than clean (3.4 to 9.9) | Expected by design. The drop was smaller than the gap between familiar and unfamiliar wording |
-| H2 Errors differ by field | Supported | adjusted p = 0.0005 | Unfamiliar wording was not spread evenly across fields, so this does not show that some fields are harder in general |
+| H2 Errors differ by field | Supported as registered, but **not supported once a form's three scans are kept together** | adjusted p = 0.0005 as registered, 0.125 corrected | The registered test had a design flaw, explained below. The study does not show that some fields are harder |
 | H3 Errors cluster in documents | Supported by the registered test | 34 points above independence on moderate scans (21 to 44) | The follow-up check found the clustering between familiar and new layouts, not within familiar ones. This does not show that poor scans were the source |
 | H4 Quality-aware review is cheaper | Supported with Tesseract, the main engine. Not with RapidOCR | $4.04 saved ($1.34 to $7.54) | Still cost over six times as much as checking everything, and the gain disappears if blanks go to staff |
 | H5 Version 2's advice changes | Inconclusive | $0.00 | Development data also picked the 97% bar, so the test compared that policy with itself |
+
+**H2 correction.** The registered test shuffled field labels separately for each scan. A form that fails on one scan often fails the same way on the other two, so one mistake could count three times. This was found in review, after the results were known. Shuffling a form's three scans together gives p = 0.062, or 0.125 after adjusting for five hypotheses. RapidOCR gives p = 0.020, or 0.060 adjusted. The conclusion is therefore "not supported". The registered result stays in `policy_summary.json`, and the corrected one is in `exploratory.json`. No other hypothesis changes.
 
 H5 stays as registered, and its result is inconclusive. The test could only find a change if development data picked a different policy, and it did not. The policy table shows how the 97% bar compares with checking everything, but that comparison was not registered and does not change the H5 result.
 
@@ -151,7 +153,8 @@ H4 also needs care. The confidence cut-off sent 16 of 36 poor scans to staff, bu
 | Random seed | 77 (`seeds.statistics` in `config.json`), NumPy's default generator |
 | Comparisons (H1, H4, H5) | Paired within each referral |
 | p-values for H1, H3, H4 and H5 | Twice the smaller share of resamples on either side of zero. The smallest possible value is 0.0002 |
-| H2 | 10,000 shuffles of the field labels, done separately within each scan |
+| H2 as registered | 10,000 shuffles of the field labels, done separately within each scan. This wrongly treats a form's three scans as independent |
+| H2 corrected | 10,000 shuffles of the field labels, one per referral, with its three scans kept together. Seed 77 |
 | Five hypotheses | Holm's adjustment |
 | One field in one scan condition (`accuracy_by_field.csv`) | Exact Clopper-Pearson interval. Each referral appears once |
 | Development qualification rates | 2,000 resamples of the 24 development referrals, seed 78 |
