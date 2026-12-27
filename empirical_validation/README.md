@@ -32,7 +32,7 @@ I rebuilt everything from a fresh copy in a new Python environment on the same s
 
 - The saved tables in `results/development/` came from an earlier run than the saved development predictions. They were regenerated. For RapidOCR this changed 609 of 648 right readings to 630. For Tesseract only the rounding of confidence scores changed. Policies were always computed from the final predictions, so no held-out result, cost or hypothesis changed.
 - The registered H2 test treated a form's three scans as independent. The report keeps that result, adds a post hoc sensitivity analysis, and classifies H2 as inconclusive.
-- The same review found that H4's saving came mostly from one layout. The report says so and does not generalise it.
+- The same review found that H3's p-value is unreliable, so H3 is reported as descriptive evidence of clustering in this sample. It also found that H4's lower modeled cost came mostly from one layout, so H4 is not reported as an established saving.
 - One policy cost in the report was rounded wrongly, $16.95 instead of $16.94.
 
 ## Files

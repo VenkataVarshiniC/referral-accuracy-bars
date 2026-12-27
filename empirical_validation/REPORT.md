@@ -136,8 +136,8 @@ The registered results come from the tests fixed before the held-out forms exist
 |---|---|---|---|
 | H1 Poor scans are less accurate | Supported | 6.5 points lower than clean (3.4 to 9.9) | Unchanged. Expected by design, and smaller than the gap between familiar and unfamiliar wording |
 | H2 Errors differ by field | Supported, adjusted p = 0.0005 | 55% to 81% accuracy across fields | **Inconclusive.** The registered test is not valid for repeated scans |
-| H3 Errors cluster in documents | Supported | 34 points above independence on moderate scans (21 to 44) | Unchanged. The clustering is between familiar and new layouts, not within familiar ones, so this does not show that poor scans were the source |
-| H4 Quality-aware review is cheaper | Supported with Tesseract, the main engine. Not with RapidOCR | $4.04 saved ($1.34 to $7.54) | **Not established beyond these layouts.** One new layout supplied 82% of the gain. The policy still cost over six times as much as checking everything, and the gain disappears if blanks go to staff |
+| H3 Errors cluster in documents | Supported | 34 points above independence on moderate scans (21 to 44) | **Descriptive evidence of clustering in the tested sample.** The registered p-value is unreliable. Complete forms were concentrated on familiar layouts, with no clear clustering within them, so this does not show that poor scans were the source |
+| H4 Quality-aware review is cheaper | Supported with Tesseract, the main engine. Not with RapidOCR | $4.04 lower modeled cost in this sample ($1.34 to $7.54) | **Not a statistically established saving.** The registered p-value is too optimistic, and one new layout supplied 82% of the difference. The policy still cost over six times as much as checking everything, and the difference disappears if blanks go to staff |
 | H5 Version 2's advice changes | Inconclusive | $0.00 | Unchanged. Development data also picked the 97% bar, so the test compared that policy with itself |
 
 ### H2: why the registered result does not stand
@@ -173,8 +173,8 @@ The other p-values come from resampling the observed data, not from data in whic
 | H4 | 9% | 36% |
 
 - **H1.** Slightly too many false alarms, and 29% for RapidOCR when layouts are shared. The interval resampled by layout, 3.2 to 10.3 points, also excludes zero.
-- **H3.** The p-value is unreliable. When few forms are complete, it often reports the opposite of clustering. The conclusion does not depend on it: the largest gap in 2,000 datasets with unrelated fields was 12 points, and the observed gap was 34.
-- **H4.** The p-value is too optimistic, because the gain is so uneven across layouts. The registered result is kept, but it should not be generalised.
+- **H3.** The p-value is unreliable. When few forms are complete, it often reports the opposite of clustering. What remains is descriptive: the observed gap was 34 points, and the largest in 2,000 simulated datasets with unrelated fields was 12. The simulation was run after the results were known and reuses this sample, so it does not show that clustering would appear on other forms or layouts.
+- **H4.** The p-value and interval are too optimistic, because the difference is so uneven across layouts. The registered result is kept as a record. It does not establish a saving, here or on other forms.
 - **H5.** Every difference is exactly zero, so there is nothing to test.
 
 These checks are in `sensitivity.py` and `sensitivity.json`. They change no registered result.
@@ -183,7 +183,7 @@ These checks are in `sensitivity.py` and `sensitivity.json`. They change no regi
 
 H5 stays as registered, and its result is inconclusive. The test could only find a change if development data picked a different policy, and it did not. The policy table shows how the 97% bar compares with checking everything, but that comparison was not registered and does not change the H5 result.
 
-H4 also needs care. The confidence cut-off sent 16 of 36 poor scans to staff, but also 12 of the 15 scans on one new layout. So its gain cannot be credited to scan quality alone.
+H4 also needs care. The confidence cut-off sent 16 of 36 poor scans to staff, but also 12 of the 15 scans on one new layout. So the lower modeled cost cannot be credited to scan quality alone.
 
 ## How uncertainty was measured
 
