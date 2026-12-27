@@ -1,0 +1,155 @@
+{
+ "hypotheses": {
+  "H1": {
+   "estimate": 0.06481481481481483,
+   "low": 0.03387345679012352,
+   "high": 0.09876543209876545,
+   "p": 0.0002,
+   "low_by_layout": 0.03194444444444445,
+   "high_by_layout": 0.10277777777777777,
+   "adjusted_p": 0.0008,
+   "supported": true
+  },
+  "H2": {
+   "estimate": 0.0056669037578959865,
+   "p": 9.999000099990002e-05,
+   "adjusted_p": 0.0004999500049995,
+   "supported": true
+  },
+  "H3": {
+   "condition": "moderate",
+   "estimate": 0.3394090558717213,
+   "low": 0.2107464796342476,
+   "high": 0.4428431010330231,
+   "p": 0.0004,
+   "adjusted_p": 0.0008,
+   "supported": true
+  },
+  "H4": {
+   "compared": "One 97% bar minus Quality-aware",
+   "estimate": 4.03636,
+   "low": 1.342537237037037,
+   "high": 7.535985580555554,
+   "p": 0.0002,
+   "adjusted_p": 0.0008,
+   "supported": true
+  },
+  "H5": {
+   "compared": "One 97% bar minus One 97% bar",
+   "estimate": 0.0,
+   "low": 0.0,
+   "high": 0.0,
+   "p": 1.0,
+   "adjusted_p": 1.0,
+   "supported": false
+  }
+ },
+ "picked_on_development": "One 97% bar",
+ "quality_rule": {
+  "cut_off": 0.9002,
+  "fields": [
+   "patient_name",
+   "date_of_birth",
+   "member_id",
+   "payer",
+   "practitioner",
+   "order_date",
+   "quantity",
+   "diagnosis_code"
+  ]
+ },
+ "fields_automated": {
+  "Check everything": [],
+  "One 90% bar": [
+   "patient_name",
+   "date_of_birth",
+   "member_id",
+   "payer",
+   "practitioner",
+   "order_date",
+   "item",
+   "quantity",
+   "diagnosis_code"
+  ],
+  "One 95% bar": [
+   "patient_name",
+   "date_of_birth",
+   "member_id",
+   "payer",
+   "practitioner",
+   "order_date",
+   "item",
+   "quantity",
+   "diagnosis_code"
+  ],
+  "One 97% bar": [
+   "patient_name",
+   "date_of_birth",
+   "member_id",
+   "payer",
+   "practitioner",
+   "order_date",
+   "quantity",
+   "diagnosis_code"
+  ],
+  "One 99% bar": [
+   "patient_name",
+   "date_of_birth",
+   "member_id",
+   "payer",
+   "practitioner",
+   "order_date",
+   "quantity"
+  ],
+  "Version 2 separate bars": [
+   "patient_name",
+   "date_of_birth",
+   "member_id",
+   "payer",
+   "practitioner",
+   "order_date",
+   "quantity",
+   "diagnosis_code"
+  ],
+  "One bar, chosen fields": [
+   "patient_name",
+   "date_of_birth",
+   "member_id",
+   "payer",
+   "practitioner",
+   "order_date",
+   "quantity",
+   "diagnosis_code"
+  ]
+ },
+ "held_out_accuracy_weighted": {
+  "patient_name": 0.672222,
+  "date_of_birth": 0.84,
+  "member_id": 0.72,
+  "payer": 0.747778,
+  "practitioner": 0.574444,
+  "order_date": 0.717778,
+  "item": 0.697778,
+  "quantity": 0.634444,
+  "diagnosis_code": 0.777778
+ },
+ "break_even_accuracy": {
+  "patient_name": 0.952462,
+  "date_of_birth": 0.968355,
+  "member_id": 0.971584,
+  "payer": 0.967538,
+  "practitioner": 0.96955,
+  "order_date": 0.96955,
+  "item": 0.972456,
+  "quantity": 0.96955,
+  "diagnosis_code": 0.973974
+ },
+ "version_2_same_nine_fields": {
+  "Check everything": 2.2296,
+  "One 90% bar": 3.6844799999999998,
+  "One 95% bar": 2.0469042424242434,
+  "One 97% bar": 1.9077527272727275,
+  "One 99% bar": 2.063389090909091,
+  "Separate bars": 1.9009917845117847
+ }
+}

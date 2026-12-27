@@ -1,0 +1,24 @@
+{
+  "seeds": {"development": 4101, "held_out": 9203, "statistics": 77},
+  "page": {"width": 1700, "height": 2200, "dpi": 200},
+  "fields": ["patient_name", "date_of_birth", "member_id", "payer", "practitioner", "order_date", "item", "quantity", "diagnosis_code"],
+  "optional_fields": ["member_id", "payer", "order_date", "quantity", "diagnosis_code"],
+  "split": {
+    "development": {"A": 6, "B": 6, "C": 6, "D": 6},
+    "held_out": {"A": 4, "B": 4, "C": 4, "D": 4, "E": 5, "F": 5, "G": 5, "H": 5}
+  },
+  "referrals_missing_one_field": {
+    "development": {"A": 2, "B": 2, "C": 2, "D": 2},
+    "held_out": {"A": 1, "B": 1, "C": 1, "D": 1, "E": 2, "F": 2, "G": 2, "H": 2}
+  },
+  "new_wording_share_on_unseen_layouts": 0.5,
+  "conditions": {
+    "clean": {},
+    "moderate": {"max_tilt_deg": 0.7, "dpi": 150, "blur": 0.6, "contrast": 0.75, "noise": 6, "jpeg_quality": 50},
+    "poor": {"max_tilt_deg": 1.2, "blur": 0.8, "fax_size": [1734, 2156], "noise": 25, "threshold": 175, "speckle": 0.008}
+  },
+  "scan_mix": {"clean": 0.70, "moderate": 0.22, "poor": 0.08},
+  "bars": [0.90, 0.95, 0.97, 0.99],
+  "version_2_separate_bars": {"patient_name": 0.95, "default": 0.97},
+  "resamples": 10000
+}

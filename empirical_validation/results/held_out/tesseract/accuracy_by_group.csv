@@ -1,0 +1,21 @@
+group,condition,referrals,right,readings,accuracy,low,high
+all,clean,36,231,324,0.712963,0.617284,0.802469
+all,moderate,36,233,324,0.719136,0.623457,0.811728
+all,poor,36,210,324,0.648148,0.549383,0.740741
+all,all scans,36,674,972,0.693416,0.598765,0.782922
+seen layouts,clean,16,138,144,0.958333,0.909722,0.993056
+seen layouts,moderate,16,142,144,0.986111,0.965278,1
+seen layouts,poor,16,130,144,0.902778,0.854167,0.944444
+seen layouts,all scans,16,410,432,0.949074,0.921296,0.974537
+unseen layouts,clean,20,93,180,0.516667,0.416667,0.616667
+unseen layouts,moderate,20,91,180,0.505556,0.411111,0.6
+unseen layouts,poor,20,80,180,0.444444,0.344444,0.544583
+unseen layouts,all scans,20,264,540,0.488889,0.394444,0.587037
+"unseen layouts, known wording",clean,20,82,85,0.964706,0.903614,1
+"unseen layouts, known wording",moderate,20,82,85,0.964706,0.907895,1
+"unseen layouts, known wording",poor,20,70,85,0.823529,0.714286,0.915104
+"unseen layouts, known wording",all scans,20,234,255,0.917647,0.855967,0.963858
+"unseen layouts, new wording",clean,20,11,95,0.115789,0.0606061,0.183908
+"unseen layouts, new wording",moderate,20,9,95,0.0947368,0.0416667,0.16
+"unseen layouts, new wording",poor,20,10,95,0.105263,0.0515464,0.170461
+"unseen layouts, new wording",all scans,20,30,285,0.105263,0.0540541,0.168726

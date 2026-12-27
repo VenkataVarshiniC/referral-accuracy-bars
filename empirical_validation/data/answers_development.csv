@@ -1,0 +1,241 @@
+referral,field,answer,printed,label,new_wording
+D01,patient_name,Maya Lindqvist,Maya Lindqvist,Name of patient,0
+D01,date_of_birth,1979-06-08,06/08/1979,Birth date,0
+D01,member_id,GHG-7763358,GHG-7763358,Member ID,0
+D01,payer,,,Insurance,0
+D01,practitioner,Ben Owens,Dr. Ben Owens,Ordering physician,0
+D01,order_date,2026-11-15,11/15/2026,Date of order,0
+D01,item,Heated humidifier,Heated humidifier,Equipment,0
+D01,quantity,12,12,Qty,0
+D01,diagnosis_code,R66.9,R66.9,Dx code,0
+D01,signature,signed,,Signature,0
+D02,patient_name,Marcus Kowalski,"Kowalski, Marcus",Patient,0
+D02,date_of_birth,1937-08-27,08-27-1937,Date of birth,0
+D02,member_id,0143-43426,0143-43426,Policy number,0
+D02,payer,Summit Valley Insurance,Summit Valley Insurance,Payer,0
+D02,practitioner,Omar Brown,"Omar Brown, MD",Referring provider,0
+D02,order_date,,,Order date,0
+D02,item,Oxygen concentrator,Oxygen concentrator,Equipment,0
+D02,quantity,10,10,Quantity,0
+D02,diagnosis_code,R26.70,R26.70,ICD-10 code,0
+D02,signature,unsigned,,Signature,0
+D03,patient_name,Leo Turner,Leo Turner,Name of patient,0
+D03,date_of_birth,1956-10-03,10/03/1956,Birth date,0
+D03,member_id,RKE-4738382,RKE-4738382,Member ID,0
+D03,payer,Northfield Health,Northfield Health,Insurance,0
+D03,practitioner,Dev Hughes,Dr. Dev Hughes,Referring provider,0
+D03,order_date,2026-09-02,09/02/2026,Date ordered,0
+D03,item,Pressure relief mattress,Pressure relief mattress,Item,0
+D03,quantity,9,9,Quantity,0
+D03,diagnosis_code,C82.4,C82.4,Diagnosis code,0
+D03,signature,signed,,Signature,0
+D04,patient_name,Harriet Young,Harriet Young,Patient name,0
+D04,date_of_birth,1974-09-21,"Sep 21, 1974",DOB,0
+D04,member_id,0547-96901,0547-96901,Policy number,0
+D04,payer,Atlas Family Coverage,Atlas Family Coverage,Payer,0
+D04,practitioner,Priya Brown,Dr. Priya Brown,Ordering practitioner,0
+D04,order_date,2026-08-09,"Aug 09, 2026",Date of order,0
+D04,item,Lightweight manual wheelchair,Lightweight manual wheelchair,Item ordered,0
+D04,quantity,1,1,Qty,0
+D04,diagnosis_code,M76.01,M76.01,Diagnosis code,0
+D04,signature,unsigned,,Practitioner signature,0
+D05,patient_name,Harriet Diaz,Harriet Diaz,Patient name,0
+D05,date_of_birth,1973-05-28,05/28/1973,Birth date,0
+D05,member_id,M607611299,M607611299,Member ID,0
+D05,payer,Atlas Family Coverage,Atlas Family Coverage,Insurance,0
+D05,practitioner,Priya Nguyen,"Priya Nguyen, MD",Referring provider,0
+D05,order_date,2026-10-11,10/11/2026,Date ordered,0
+D05,item,Hospital bed,Hospital bed,Equipment,0
+D05,quantity,3,3,Quantity,0
+D05,diagnosis_code,N81.68,N81.68,Diagnosis code,0
+D05,signature,signed,,Practitioner signature,0
+D06,patient_name,Omar Hughes,Omar Hughes,Patient,0
+D06,date_of_birth,1973-02-28,02/28/1973,Date of birth,0
+D06,member_id,M972644803,M972644803,Policy number,0
+D06,payer,Lakeshore Community Plan,Lakeshore Community Plan,Insurance,0
+D06,practitioner,Zoe Kowalski,"Zoe Kowalski, NP",Referring provider,0
+D06,order_date,2026-07-20,07/20/2026,Order date,0
+D06,item,Patient lift with sling,Patient lift with sling,Item,0
+D06,quantity,10,10,Quantity,0
+D06,diagnosis_code,S51.36,S51.36,Dx code,0
+D06,signature,unsigned,,Practitioner signature,0
+D07,patient_name,Ana Khan,Ana Khan,Name of patient,0
+D07,date_of_birth,1994-06-17,06/17/1994,Date of birth,0
+D07,member_id,8846-16496,8846-16496,Subscriber ID,0
+D07,payer,Evergreen Assurance,Evergreen Assurance,Payer,0
+D07,practitioner,Lillian Adams,"Lillian Adams, MD",Ordering physician,0
+D07,order_date,,,Date of order,0
+D07,item,Patient lift with sling,Patient lift with sling,Item ordered,0
+D07,quantity,8,8,Qty,0
+D07,diagnosis_code,S02.5,S02.5,ICD-10 code,0
+D07,signature,unsigned,,Practitioner signature,0
+D08,patient_name,Maya Whitfield,Maya Whitfield,Patient,0
+D08,date_of_birth,1955-09-01,"Sep 01, 1955",DOB,0
+D08,member_id,M239112441,M239112441,Member ID,0
+D08,payer,Lakeshore Community Plan,Lakeshore Community Plan,Payer,0
+D08,practitioner,Farid Whitfield,"Farid Whitfield, NP",Ordering physician,0
+D08,order_date,,,Date ordered,0
+D08,item,CPAP device,CPAP device,Item,0
+D08,quantity,7,7,Quantity,0
+D08,diagnosis_code,G12.9,G12.9,ICD-10 code,0
+D08,signature,signed,,Signature,0
+D09,patient_name,Yusuf Delacroix,"Delacroix, Yusuf",Name of patient,0
+D09,date_of_birth,1954-07-08,"Jul 08, 1954",Birth date,0
+D09,member_id,3452-69290,3452-69290,Subscriber ID,0
+D09,payer,Copper River Mutual,Copper River Mutual,Insurance,0
+D09,practitioner,Yusuf Diaz,Dr. Yusuf Diaz,Referring provider,0
+D09,order_date,2026-05-03,"May 03, 2026",Date of order,0
+D09,item,Heated humidifier,Heated humidifier,Item ordered,0
+D09,quantity,2,2,Qty,0
+D09,diagnosis_code,S94.93,S94.93,Diagnosis code,0
+D09,signature,signed,,Practitioner signature,0
+D10,patient_name,Ana Silva,Ana Silva,Patient,0
+D10,date_of_birth,1973-09-30,"Sep 30, 1973",Date of birth,0
+D10,member_id,7611-28356,7611-28356,Subscriber ID,0
+D10,payer,Bluestone Mutual,Bluestone Mutual,Insurance,0
+D10,practitioner,Omar Adams,"Omar Adams, NP",Ordering physician,0
+D10,order_date,2026-01-26,"Jan 26, 2026",Date of order,0
+D10,item,Standard wheelchair,Standard wheelchair,Item,0
+D10,quantity,3,3,Quantity,0
+D10,diagnosis_code,Z63.22,Z63.22,Dx code,0
+D10,signature,signed,,Signature,0
+D11,patient_name,Tess Ito,Tess Ito,Patient name,0
+D11,date_of_birth,1952-02-27,"Feb 27, 1952",DOB,0
+D11,member_id,XVA-8261246,XVA-8261246,Member ID,0
+D11,payer,Lakeshore Community Plan,Lakeshore Community Plan,Payer,0
+D11,practitioner,Grace Marchetti,"Grace Marchetti, MD",Ordering physician,0
+D11,order_date,2026-04-19,"Apr 19, 2026",Date of order,0
+D11,item,Heated humidifier,Heated humidifier,Equipment,0
+D11,quantity,2,2,Quantity,0
+D11,diagnosis_code,J29.7,J29.7,Diagnosis code,0
+D11,signature,signed,,Signature,0
+D12,patient_name,Elena Turner,Elena Turner,Patient,0
+D12,date_of_birth,1951-03-25,03/25/1951,Birth date,0
+D12,member_id,M752337932,M752337932,Member ID,0
+D12,payer,Northfield Health,Northfield Health,Insurance plan,0
+D12,practitioner,Dev Miller,Dr. Dev Miller,Ordering practitioner,0
+D12,order_date,2026-05-01,05/01/2026,Order date,0
+D12,item,Oxygen concentrator,Oxygen concentrator,Item,0
+D12,quantity,10,10,Quantity,0
+D12,diagnosis_code,N45.3,N45.3,ICD-10 code,0
+D12,signature,unsigned,,Practitioner signature,0
+D13,patient_name,Dev Flores,Dev Flores,Patient name,0
+D13,date_of_birth,1951-05-25,"May 25, 1951",Date of birth,0
+D13,member_id,0126-97066,0126-97066,Policy number,0
+D13,payer,,,Payer,0
+D13,practitioner,Dev Okafor,"Dev Okafor, NP",Referring provider,0
+D13,order_date,2026-05-28,"May 28, 2026",Order date,0
+D13,item,Lightweight manual wheelchair,Lightweight manual wheelchair,Item,0
+D13,quantity,7,7,Qty,0
+D13,diagnosis_code,M81.9,M81.9,Diagnosis code,0
+D13,signature,signed,,Signature,0
+D14,patient_name,Victor Lopez,Victor Lopez,Patient name,0
+D14,date_of_birth,1983-04-20,"Apr 20, 1983",Birth date,0
+D14,member_id,,,Member ID,0
+D14,payer,Evergreen Assurance,Evergreen Assurance,Insurance plan,0
+D14,practitioner,Wendy Adams,Dr. Wendy Adams,Ordering physician,0
+D14,order_date,2026-04-17,"Apr 17, 2026",Date ordered,0
+D14,item,Walker,Walker,Equipment,0
+D14,quantity,5,5,Qty,0
+D14,diagnosis_code,M07.15,M07.15,Dx code,0
+D14,signature,signed,,Practitioner signature,0
+D15,patient_name,Uma Evans,"Evans, Uma",Patient name,0
+D15,date_of_birth,1987-03-16,03-16-1987,DOB,0
+D15,member_id,0194-00732,0194-00732,Subscriber ID,0
+D15,payer,Pinewood Benefit Trust,Pinewood Benefit Trust,Insurance,0
+D15,practitioner,Victor Reed,"Victor Reed, MD",Referring provider,0
+D15,order_date,2026-09-21,09-21-2026,Date ordered,0
+D15,item,Folding commode chair,Folding commode chair,Item ordered,0
+D15,quantity,4,4,Quantity,0
+D15,diagnosis_code,I65.4,I65.4,Dx code,0
+D15,signature,unsigned,,Practitioner signature,0
+D16,patient_name,Maya Okafor,Maya Okafor,Patient,0
+D16,date_of_birth,1994-11-07,"Nov 07, 1994",DOB,0
+D16,member_id,5130-17910,5130-17910,Subscriber ID,0
+D16,payer,Red Mesa Health Partners,Red Mesa Health Partners,Payer,0
+D16,practitioner,Dev Gupta,"Dev Gupta, MD",Referring provider,0
+D16,order_date,2026-10-10,"Oct 10, 2026",Date ordered,0
+D16,item,Hospital bed,Hospital bed,Equipment,0
+D16,quantity,7,7,Qty,0
+D16,diagnosis_code,Z09.32,Z09.32,ICD-10 code,0
+D16,signature,signed,,Signature,0
+D17,patient_name,Jamal Hughes,Jamal Hughes,Name of patient,0
+D17,date_of_birth,1935-11-23,11/23/1935,Date of birth,0
+D17,member_id,M173739542,M173739542,Member ID,0
+D17,payer,Bluestone Mutual,Bluestone Mutual,Payer,0
+D17,practitioner,Leo Owens,"Leo Owens, NP",Referring provider,0
+D17,order_date,2026-09-12,09/12/2026,Order date,0
+D17,item,Nebulizer,Nebulizer,Item ordered,0
+D17,quantity,7,7,Qty,0
+D17,diagnosis_code,G45.87,G45.87,Dx code,0
+D17,signature,unsigned,,Signature,0
+D18,patient_name,Leo Evans,"Evans, Leo",Patient,0
+D18,date_of_birth,1940-04-28,"Apr 28, 1940",DOB,0
+D18,member_id,M591257853,M591257853,Policy number,0
+D18,payer,Silver Birch Senior Plan,Silver Birch Senior Plan,Payer,0
+D18,practitioner,Uma Lopez,"Uma Lopez, MD",Ordering practitioner,0
+D18,order_date,2026-03-05,"Mar 05, 2026",Date ordered,0
+D18,item,Folding commode chair,Folding commode chair,Item ordered,0
+D18,quantity,10,10,Qty,0
+D18,diagnosis_code,J42.86,J42.86,ICD-10 code,0
+D18,signature,unsigned,,Practitioner signature,0
+D19,patient_name,Jamal Reed,Jamal Reed,Patient name,0
+D19,date_of_birth,1992-03-05,03/05/1992,Birth date,0
+D19,member_id,,,Member ID,0
+D19,payer,Pinewood Benefit Trust,Pinewood Benefit Trust,Insurance plan,0
+D19,practitioner,Lillian Gupta,Dr. Lillian Gupta,Ordering physician,0
+D19,order_date,2026-02-27,02/27/2026,Date ordered,0
+D19,item,CPAP device,CPAP device,Item ordered,0
+D19,quantity,2,2,Qty,0
+D19,diagnosis_code,E02.7,E02.7,Dx code,0
+D19,signature,signed,,Practitioner signature,0
+D20,patient_name,Omar Khan,Omar Khan,Name of patient,0
+D20,date_of_birth,1968-02-27,"Feb 27, 1968",DOB,0
+D20,member_id,TFA-3265382,TFA-3265382,Subscriber ID,0
+D20,payer,Lakeshore Community Plan,Lakeshore Community Plan,Insurance plan,0
+D20,practitioner,Grace Diaz,"Grace Diaz, MD",Ordering practitioner,0
+D20,order_date,2026-10-05,"Oct 05, 2026",Order date,0
+D20,item,Walker,Walker,Item ordered,0
+D20,quantity,,,Quantity,0
+D20,diagnosis_code,G00.80,G00.80,ICD-10 code,0
+D20,signature,unsigned,,Practitioner signature,0
+D21,patient_name,Hugo Marchetti,Hugo Marchetti,Patient name,0
+D21,date_of_birth,2001-02-24,02/24/2001,Birth date,0
+D21,member_id,8901-16539,8901-16539,Member ID,0
+D21,payer,Silver Birch Senior Plan,Silver Birch Senior Plan,Payer,0
+D21,practitioner,Dev Okafor,"Dev Okafor, MD",Referring provider,0
+D21,order_date,2026-11-30,11/30/2026,Date of order,0
+D21,item,Oxygen concentrator,Oxygen concentrator,Item ordered,0
+D21,quantity,6,6,Quantity,0
+D21,diagnosis_code,G95.6,G95.6,ICD-10 code,0
+D21,signature,signed,,Practitioner signature,0
+D22,patient_name,Leo Turner,"Turner, Leo",Patient name,0
+D22,date_of_birth,1955-07-03,07-03-1955,Birth date,0
+D22,member_id,M718772671,M718772671,Member ID,0
+D22,payer,Harbor Life Plan,Harbor Life Plan,Insurance plan,0
+D22,practitioner,Farid Kowalski,Dr. Farid Kowalski,Referring provider,0
+D22,order_date,2026-06-06,06-06-2026,Date ordered,0
+D22,item,Walker,Walker,Item ordered,0
+D22,quantity,9,9,Qty,0
+D22,diagnosis_code,G95.1,G95.1,ICD-10 code,0
+D22,signature,unsigned,,Signature,0
+D23,patient_name,Victor Diaz,"Diaz, Victor",Patient,0
+D23,date_of_birth,1956-03-28,03-28-1956,Date of birth,0
+D23,member_id,M781643942,M781643942,Policy number,0
+D23,payer,Red Mesa Health Partners,Red Mesa Health Partners,Insurance,0
+D23,practitioner,Dev Young,Dr. Dev Young,Ordering physician,0
+D23,order_date,2026-04-30,04-30-2026,Order date,0
+D23,item,Hospital bed,Hospital bed,Item ordered,0
+D23,quantity,7,7,Qty,0
+D23,diagnosis_code,J82.5,J82.5,Dx code,0
+D23,signature,unsigned,,Practitioner signature,0
+D24,patient_name,Grace Ito,Grace Ito,Patient,0
+D24,date_of_birth,1945-06-16,06/16/1945,DOB,0
+D24,member_id,2099-16237,2099-16237,Subscriber ID,0
+D24,payer,Summit Valley Insurance,Summit Valley Insurance,Payer,0
+D24,practitioner,Quinn Reed,"Quinn Reed, NP",Ordering practitioner,0
+D24,order_date,2026-08-31,08/31/2026,Order date,0
+D24,item,Heated humidifier,Heated humidifier,Item ordered,0
+D24,quantity,5,5,Qty,0
+D24,diagnosis_code,E95.69,E95.69,Dx code,0
+D24,signature,unsigned,,Practitioner signature,0

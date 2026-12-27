@@ -1,0 +1,973 @@
+image,field,predicted,confidence
+0033d198e895.jpg,patient_name,"Abernathy, Cara",0.9946
+0033d198e895.jpg,date_of_birth,01-16-1935,1.0
+0033d198e895.jpg,member_id,2041-16881,1.0
+0033d198e895.jpg,payer,Silver Birch Senior Plan,0.9846
+0033d198e895.jpg,practitioner,"Quinn Adams, NP",0.9998
+0033d198e895.jpg,order_date,04-15-2026,1.0
+0033d198e895.jpg,item,Nebulizer,0.9999
+0033d198e895.jpg,quantity,4,1.0
+0033d198e895.jpg,diagnosis_code,J05.2,0.9993
+0434e114c897.png,patient_name,Iris Diaz,0.9992
+0434e114c897.png,date_of_birth,04/03/1988,1.0
+0434e114c897.png,member_id,M603460479,1.0
+0434e114c897.png,payer,Atlas Family Coverage,0.9999
+0434e114c897.png,practitioner,"Quinn Adams, NP",0.9998
+0434e114c897.png,order_date,02/05/2026,1.0
+0434e114c897.png,item,Standard wheelchair,0.9999
+0434e114c897.png,quantity,2,1.0
+0434e114c897.png,diagnosis_code,G00.61,0.9994
+0cc6b5b0ee6c.jpg,patient_name,,
+0cc6b5b0ee6c.jpg,date_of_birth,"Feb 02, 1971",0.988
+0cc6b5b0ee6c.jpg,member_id,,
+0cc6b5b0ee6c.jpg,payer,Crestline Care,0.9956
+0cc6b5b0ee6c.jpg,practitioner,,
+0cc6b5b0ee6c.jpg,order_date,"Nov 17, 2026",0.9632
+0cc6b5b0ee6c.jpg,item,,
+0cc6b5b0ee6c.jpg,quantity,,
+0cc6b5b0ee6c.jpg,diagnosis_code,M55.2,0.9989
+0f3bdbb3ad46.png,patient_name,,
+0f3bdbb3ad46.png,date_of_birth,11/18/1989,0.9888
+0f3bdbb3ad46.png,member_id,,
+0f3bdbb3ad46.png,payer,Copper River Mutual,0.9969
+0f3bdbb3ad46.png,practitioner,,
+0f3bdbb3ad46.png,order_date,,
+0f3bdbb3ad46.png,item,Standard wheelchair,0.9997
+0f3bdbb3ad46.png,quantity,,
+0f3bdbb3ad46.png,diagnosis_code,L58.1,0.9967
+12913f285a03.jpg,patient_name,Full name,0.9496
+12913f285a03.jpg,date_of_birth,,
+12913f285a03.jpg,member_id,,
+12913f285a03.jpg,payer,Silver Birch Senior Plan,0.9927
+12913f285a03.jpg,practitioner,,
+12913f285a03.jpg,order_date,,
+12913f285a03.jpg,item,,
+12913f285a03.jpg,quantity,,
+12913f285a03.jpg,diagnosis_code,R64.8,1.0
+144a1ae35f3c.png,patient_name,"Abernathy, Cara",0.9941
+144a1ae35f3c.png,date_of_birth,01-16-1935,1.0
+144a1ae35f3c.png,member_id,2041-16881,1.0
+144a1ae35f3c.png,payer,Silver Birch Senior Plan,0.9841
+144a1ae35f3c.png,practitioner,"Quinn Adams, NP",0.999
+144a1ae35f3c.png,order_date,04-15-2026,1.0
+144a1ae35f3c.png,item,Nebulizer,0.9999
+144a1ae35f3c.png,quantity,4,1.0
+144a1ae35f3c.png,diagnosis_code,J05.2,0.9998
+1534535de305.jpg,patient_name,Ana Patel,0.9677
+1534535de305.jpg,date_of_birth,"Nov 05, 1995",0.9769
+1534535de305.jpg,member_id,NFB-9388957,0.9883
+1534535de305.jpg,payer,,
+1534535de305.jpg,practitioner,Dr. Noor Silva,0.9914
+1534535de305.jpg,order_date,"Jul 23, 2026",0.9784
+1534535de305.jpg,item,,
+1534535de305.jpg,quantity,,
+1534535de305.jpg,diagnosis_code,,
+15a77c7119dc.jpg,patient_name,"Turner, Zoe",0.9954
+15a77c7119dc.jpg,date_of_birth,01/03/1992,1.0
+15a77c7119dc.jpg,member_id,3049-34879,1.0
+15a77c7119dc.jpg,payer,Copper River Mutual,1.0
+15a77c7119dc.jpg,practitioner,Dr. Sam Chen,0.9747
+15a77c7119dc.jpg,order_date,,
+15a77c7119dc.jpg,item,Folding commode chair,0.995
+15a77c7119dc.jpg,quantity,1,0.9999
+15a77c7119dc.jpg,diagnosis_code,J08.2,0.9998
+16e63415e90b.png,patient_name,Hugo Whitfield,0.9925
+16e63415e90b.png,date_of_birth,11-17-1943,0.9878
+16e63415e90b.png,member_id,,
+16e63415e90b.png,payer,,
+16e63415e90b.png,practitioner,,
+16e63415e90b.png,order_date,07-01-2026,0.9922
+16e63415e90b.png,item,Insulin pump supplies,0.9968
+16e63415e90b.png,quantity,,
+16e63415e90b.png,diagnosis_code,C35.92,0.9987
+1ce877abd6b1.png,patient_name,,
+1ce877abd6b1.png,date_of_birth,,
+1ce877abd6b1.png,member_id,,
+1ce877abd6b1.png,payer,,
+1ce877abd6b1.png,practitioner,,
+1ce877abd6b1.png,order_date,,
+1ce877abd6b1.png,item,,
+1ce877abd6b1.png,quantity,,
+1ce877abd6b1.png,diagnosis_code,,
+218582050e65.png,patient_name,ORDER,0.9994
+218582050e65.png,date_of_birth,,
+218582050e65.png,member_id,,
+218582050e65.png,payer,,
+218582050e65.png,practitioner,,
+218582050e65.png,order_date,,
+218582050e65.png,item,,
+218582050e65.png,quantity,3,1.0
+218582050e65.png,diagnosis_code,,
+2e6939bef1ea.png,patient_name,Client name,0.9691
+2e6939bef1ea.png,date_of_birth,,
+2e6939bef1ea.png,member_id,,
+2e6939bef1ea.png,payer,Summit Valley Insurance Description of Lightweight manual,0.9958
+2e6939bef1ea.png,practitioner,,
+2e6939bef1ea.png,order_date,,
+2e6939bef1ea.png,item,Units,0.9998
+2e6939bef1ea.png,quantity,,
+2e6939bef1ea.png,diagnosis_code,,
+2ed5fab016d2.png,patient_name,Hugo Nguyen,0.9802
+2ed5fab016d2.png,date_of_birth,12/16/1977,0.9802
+2ed5fab016d2.png,member_id,M549646308,0.9802
+2ed5fab016d2.png,payer,Evergreen Assurance,0.996
+2ed5fab016d2.png,practitioner,"Leo Kowalski, MD",0.9936
+2ed5fab016d2.png,order_date,01/25/2026,0.9936
+2ed5fab016d2.png,item,Walker,0.9936
+2ed5fab016d2.png,quantity,4,0.9936
+2ed5fab016d2.png,diagnosis_code,Z74.50,0.9985
+2fbd42b75da2.png,patient_name,"Turner, Cara",0.9844
+2fbd42b75da2.png,date_of_birth,05/07/1972,0.9844
+2fbd42b75da2.png,member_id,M995508015,0.9844
+2fbd42b75da2.png,payer,Bluestone Mutual,0.9844
+2fbd42b75da2.png,practitioner,Dr. Sam Abernathy,0.9846
+2fbd42b75da2.png,order_date,08/04/2026,0.9847
+2fbd42b75da2.png,item,CPAP device,0.9847
+2fbd42b75da2.png,quantity,12,0.9847
+2fbd42b75da2.png,diagnosis_code,Z21.44,0.9771
+374606d6de10.png,patient_name,,
+374606d6de10.png,date_of_birth,,
+374606d6de10.png,member_id,TFA-0419684,0.9993
+374606d6de10.png,payer,,
+374606d6de10.png,practitioner,,
+374606d6de10.png,order_date,05/28/2026,1.0
+374606d6de10.png,item,Patent ift wih sling,0.962
+374606d6de10.png,quantity,,
+374606d6de10.png,diagnosis_code,,
+38a054f4a2e2.png,patient_name,ORDER,0.9971
+38a054f4a2e2.png,date_of_birth,,
+38a054f4a2e2.png,member_id,,
+38a054f4a2e2.png,payer,,
+38a054f4a2e2.png,practitioner,,
+38a054f4a2e2.png,order_date,,
+38a054f4a2e2.png,item,,
+38a054f4a2e2.png,quantity,3,1.0
+38a054f4a2e2.png,diagnosis_code,,
+3a7df15709cb.jpg,patient_name,Iris Diaz,0.9978
+3a7df15709cb.jpg,date_of_birth,04/03/1988,1.0
+3a7df15709cb.jpg,member_id,M603460479,1.0
+3a7df15709cb.jpg,payer,Atlas Family Coverage,0.9968
+3a7df15709cb.jpg,practitioner,"Quinn Adams, NP",0.9992
+3a7df15709cb.jpg,order_date,02/05/2026,1.0
+3a7df15709cb.jpg,item,Standard wheelchair,0.98
+3a7df15709cb.jpg,quantity,2,1.0
+3a7df15709cb.jpg,diagnosis_code,G00.61,0.9966
+3c42891d7199.png,patient_name,"Ramirez, Victor",0.9997
+3c42891d7199.png,date_of_birth,"Jul 23, 1977",0.9984
+3c42891d7199.png,member_id,,
+3c42891d7199.png,payer,,
+3c42891d7199.png,practitioner,,
+3c42891d7199.png,order_date,,
+3c42891d7199.png,item,Oxygen concentrator,0.9998
+3c42891d7199.png,quantity,,
+3c42891d7199.png,diagnosis_code,,
+40e31f0b4f83.png,patient_name,Priya Fitzgerald,0.9984
+40e31f0b4f83.png,date_of_birth,,
+40e31f0b4f83.png,member_id,3638-10804,1.0
+40e31f0b4f83.png,payer,,
+40e31f0b4f83.png,practitioner,,
+40e31f0b4f83.png,order_date,06/17/2026,0.9997
+40e31f0b4f83.png,item,Oxygen concentrator,0.9988
+40e31f0b4f83.png,quantity,,
+40e31f0b4f83.png,diagnosis_code,J86.9,0.999
+424632edc211.png,patient_name,Ana Patel,0.9994
+424632edc211.png,date_of_birth,"Nov 05, 1995",0.9855
+424632edc211.png,member_id,NFB-9388957,0.9955
+424632edc211.png,payer,,
+424632edc211.png,practitioner,Dr. Noor Silva,0.9995
+424632edc211.png,order_date,"Jul 23, 2026",0.9919
+424632edc211.png,item,,
+424632edc211.png,quantity,,
+424632edc211.png,diagnosis_code,,
+44752b2b790b.png,patient_name,"Turner, Cara",0.9951
+44752b2b790b.png,date_of_birth,05/07/1972,0.9951
+44752b2b790b.png,member_id,M995508015,0.9951
+44752b2b790b.png,payer,Bluestone Mutual,0.9951
+44752b2b790b.png,practitioner,Dr. Sam Abernathy,0.9975
+44752b2b790b.png,order_date,08/04/2026,0.9975
+44752b2b790b.png,item,CPAP device,0.9975
+44752b2b790b.png,quantity,12,0.9975
+44752b2b790b.png,diagnosis_code,Z21.44,0.9909
+452534ce6b57.jpg,patient_name,Hugo Whitfield,0.998
+452534ce6b57.jpg,date_of_birth,11-17-1943,0.9757
+452534ce6b57.jpg,member_id,,
+452534ce6b57.jpg,payer,,
+452534ce6b57.jpg,practitioner,,
+452534ce6b57.jpg,order_date,07-01-2026,0.9702
+452534ce6b57.jpg,item,Insulin pump supplies,0.9999
+452534ce6b57.jpg,quantity,,
+452534ce6b57.jpg,diagnosis_code,C35.92,0.9801
+463ca20fd257.png,patient_name,Ana Owens,0.9999
+463ca20fd257.png,date_of_birth,01-29-1959,1.0
+463ca20fd257.png,member_id,6206-43635,1.0
+463ca20fd257.png,payer,Northfield Health,0.9999
+463ca20fd257.png,practitioner,"Desmond Khan, MD",0.9882
+463ca20fd257.png,order_date,05-24-2026,1.0
+463ca20fd257.png,item,Lightweight manual wheelchair,0.9998
+463ca20fd257.png,quantity,6,1.0
+463ca20fd257.png,diagnosis_code,I42.9,0.992
+4720fe541da4.jpg,patient_name,"Whitfield, Yusuf",0.9974
+4720fe541da4.jpg,date_of_birth,"Feb 20, 1973",0.9837
+4720fe541da4.jpg,member_id,,
+4720fe541da4.jpg,payer,Beneficiary number 4768-58587,0.9831
+4720fe541da4.jpg,practitioner,,
+4720fe541da4.jpg,order_date,,
+4720fe541da4.jpg,item,Walker,0.9991
+4720fe541da4.jpg,quantity,3,1.0
+4720fe541da4.jpg,diagnosis_code,,
+4aa6377a909c.jpg,patient_name,Iris Ramirez,0.9862
+4aa6377a909c.jpg,date_of_birth,07/17/1996,0.9695
+4aa6377a909c.jpg,member_id,,
+4aa6377a909c.jpg,payer,,
+4aa6377a909c.jpg,practitioner,,
+4aa6377a909c.jpg,order_date,,
+4aa6377a909c.jpg,item,,
+4aa6377a909c.jpg,quantity,,
+4aa6377a909c.jpg,diagnosis_code,,
+51a4ff8ccd0a.jpg,patient_name,"Miller, Harriet",0.9831
+51a4ff8ccd0a.jpg,date_of_birth,,
+51a4ff8ccd0a.jpg,member_id,CBZ-0872386,0.9824
+51a4ff8ccd0a.jpg,payer,Bluestone Mutual,0.9991
+51a4ff8ccd0a.jpg,practitioner,,
+51a4ff8ccd0a.jpg,order_date,,
+51a4ff8ccd0a.jpg,item,,
+51a4ff8ccd0a.jpg,quantity,,
+51a4ff8ccd0a.jpg,diagnosis_code,S58.52,0.9509
+525106c93ded.jpg,patient_name,"Abernathy, Hugo",0.9965
+525106c93ded.jpg,date_of_birth,12/01/1941,1.0
+525106c93ded.jpg,member_id,M913085766,1.0
+525106c93ded.jpg,payer,,
+525106c93ded.jpg,practitioner,Dr. Kira Khan,0.963
+525106c93ded.jpg,order_date,01/30/2026,1.0
+525106c93ded.jpg,item,Pressure relief mattress,0.9938
+525106c93ded.jpg,quantity,10,1.0
+525106c93ded.jpg,diagnosis_code,C49.36,0.9999
+5254909f8048.png,patient_name,Iris Ramirez,0.9985
+5254909f8048.png,date_of_birth,07/17/1996,0.9807
+5254909f8048.png,member_id,,
+5254909f8048.png,payer,,
+5254909f8048.png,practitioner,,
+5254909f8048.png,order_date,05/22/2026,0.9813
+5254909f8048.png,item,Standard wheelchair,0.9814
+5254909f8048.png,quantity,,
+5254909f8048.png,diagnosis_code,,
+53adcc20257c.png,patient_name,"Marchetti, Priya",0.9915
+53adcc20257c.png,date_of_birth,10-12-1979,1.0
+53adcc20257c.png,member_id,2455-36486,0.9999
+53adcc20257c.png,payer,Lakeshore Community Plan,0.998
+53adcc20257c.png,practitioner,"Yusuf Patel, NP",0.9998
+53adcc20257c.png,order_date,09-08-2026,1.0
+53adcc20257c.png,item,Knee brace,0.9999
+53adcc20257c.png,quantity,2,1.0
+53adcc20257c.png,diagnosis_code,M78.3,0.9999
+551d85025c01.png,patient_name,,
+551d85025c01.png,date_of_birth,,
+551d85025c01.png,member_id,7020 63946,0.9998
+551d85025c01.png,payer,,
+551d85025c01.png,practitioner,Elena Hughes. MD,0.9983
+551d85025c01.png,order_date,,
+551d85025c01.png,item,Quad cane,0.9991
+551d85025c01.png,quantity,,
+551d85025c01.png,diagnosis_code,,
+58bbb4660fd5.png,patient_name,Client name Harriet Owens,0.9989
+58bbb4660fd5.png,date_of_birth,03-14-1941,1.0
+58bbb4660fd5.png,member_id,3309-94580,1.0
+58bbb4660fd5.png,payer,Northfield Health,0.9992
+58bbb4660fd5.png,practitioner,,
+58bbb4660fd5.png,order_date,07-29-2026,1.0
+58bbb4660fd5.png,item,Knee brace,0.9998
+58bbb4660fd5.png,quantity,,
+58bbb4660fd5.png,diagnosis_code,C71.48,0.9999
+640ac970a1c9.png,patient_name,Uma Flores,0.9997
+640ac970a1c9.png,date_of_birth,03/15/1997,1.0
+640ac970a1c9.png,member_id,M454699148,1.0
+640ac970a1c9.png,payer,Silver Birch Senior Plan,0.9996
+640ac970a1c9.png,practitioner,"Hugo Kowalski, MD",0.9987
+640ac970a1c9.png,order_date,06/09/2026,1.0
+640ac970a1c9.png,item,Lightweight manual wheelchair,0.9977
+640ac970a1c9.png,quantity,1,1.0
+640ac970a1c9.png,diagnosis_code,Z05.8,0.9985
+653ab73f2741.png,patient_name,Ana Owens,0.9998
+653ab73f2741.png,date_of_birth,01-29-1959,0.9999
+653ab73f2741.png,member_id,6206-43635,1.0
+653ab73f2741.png,payer,Northfield Health,0.9998
+653ab73f2741.png,practitioner,"Desmond Khan, MD",0.9972
+653ab73f2741.png,order_date,05-24-2026,1.0
+653ab73f2741.png,item,Lightweight manual wheelchair,0.9998
+653ab73f2741.png,quantity,6,1.0
+653ab73f2741.png,diagnosis_code,I42.9,0.9999
+65e33c95d630.jpg,patient_name,"Ramirez, Victor",0.9965
+65e33c95d630.jpg,date_of_birth,"Jul 23, 1977",0.9682
+65e33c95d630.jpg,member_id,,
+65e33c95d630.jpg,payer,,
+65e33c95d630.jpg,practitioner,,
+65e33c95d630.jpg,order_date,,
+65e33c95d630.jpg,item,Oxygen concentrator,0.9991
+65e33c95d630.jpg,quantity,,
+65e33c95d630.jpg,diagnosis_code,,
+6786ecab59fa.png,patient_name,,
+6786ecab59fa.png,date_of_birth,,
+6786ecab59fa.png,member_id,,
+6786ecab59fa.png,payer,,
+6786ecab59fa.png,practitioner,"Iris Evans, NP",0.9883
+6786ecab59fa.png,order_date,,
+6786ecab59fa.png,item,,
+6786ecab59fa.png,quantity,,
+6786ecab59fa.png,diagnosis_code,,
+67de6c77ee82.png,patient_name,"Miller, Harriet",0.9989
+67de6c77ee82.png,date_of_birth,,
+67de6c77ee82.png,member_id,CBZ-0872386,0.9741
+67de6c77ee82.png,payer,Bluestone Mutual,0.9965
+67de6c77ee82.png,practitioner,,
+67de6c77ee82.png,order_date,05/13/2026,0.9942
+67de6c77ee82.png,item,,
+67de6c77ee82.png,quantity,,
+67de6c77ee82.png,diagnosis_code,S58.52,0.9853
+6c4d2e9b1706.jpg,patient_name,Ben Owens,0.9988
+6c4d2e9b1706.jpg,date_of_birth,"Jul 16, 1968",0.9499
+6c4d2e9b1706.jpg,member_id,M833975725,1.0
+6c4d2e9b1706.jpg,payer,Copper RiverMutual,0.9939
+6c4d2e9b1706.jpg,practitioner,"Maya Okafor, MD",0.9948
+6c4d2e9b1706.jpg,order_date,"Jan 25, 2026",0.99
+6c4d2e9b1706.jpg,item,CPAP device,0.9639
+6c4d2e9b1706.jpg,quantity,7,0.9999
+6c4d2e9b1706.jpg,diagnosis_code,J14.36,0.9998
+6cd0c328b00f.png,patient_name,Hugo Nguyen,0.9969
+6cd0c328b00f.png,date_of_birth,12/16/1977,0.9969
+6cd0c328b00f.png,member_id,M549646308,0.9969
+6cd0c328b00f.png,payer,Evergreen Assurance,0.9994
+6cd0c328b00f.png,practitioner,"Leo Kowalski, MD",0.9914
+6cd0c328b00f.png,order_date,01/25/2026,0.9914
+6cd0c328b00f.png,item,Walker,0.9914
+6cd0c328b00f.png,quantity,4,0.9914
+6cd0c328b00f.png,diagnosis_code,Z74.50,0.9885
+6fc0986b9432.jpg,patient_name,Lillian Miller,0.9986
+6fc0986b9432.jpg,date_of_birth,,
+6fc0986b9432.jpg,member_id,TFA-0419684,1.0
+6fc0986b9432.jpg,payer,,
+6fc0986b9432.jpg,practitioner,,
+6fc0986b9432.jpg,order_date,05/28/2026,1.0
+6fc0986b9432.jpg,item,Patient lift with sling,0.9975
+6fc0986b9432.jpg,quantity,,
+6fc0986b9432.jpg,diagnosis_code,,
+717368480792.png,patient_name,,
+717368480792.png,date_of_birth,"Apr 02, 1986",0.9779
+717368480792.png,member_id,YAZ-5082875,1.0
+717368480792.png,payer,,
+717368480792.png,practitioner,,
+717368480792.png,order_date,,
+717368480792.png,item,,
+717368480792.png,quantity,,
+717368480792.png,diagnosis_code,,
+729e2712ed5d.png,patient_name,,
+729e2712ed5d.png,date_of_birth,"Jul 23, 1977",0.9918
+729e2712ed5d.png,member_id,,
+729e2712ed5d.png,payer,,
+729e2712ed5d.png,practitioner,,
+729e2712ed5d.png,order_date,,
+729e2712ed5d.png,item,Oxygen concentrator,0.9975
+729e2712ed5d.png,quantity,,
+729e2712ed5d.png,diagnosis_code,,
+742a638f18ff.png,patient_name,"Okafor, Zoe",0.9978
+742a638f18ff.png,date_of_birth,"Oct 26, 1981",0.999
+742a638f18ff.png,member_id,M048543136,0.9995
+742a638f18ff.png,payer,Crestline Care,0.9999
+742a638f18ff.png,practitioner,"Yusuf Silva, MD",0.9865
+742a638f18ff.png,order_date,"Jan 13, 2026",0.9977
+742a638f18ff.png,item,Knee brace,0.9999
+742a638f18ff.png,quantity,9,1.0
+742a638f18ff.png,diagnosis_code,S01.84,0.9839
+7e70597a8010.jpg,patient_name,Ana Owens,0.9997
+7e70597a8010.jpg,date_of_birth,01-29-1959,1.0
+7e70597a8010.jpg,member_id,6206-43635,1.0
+7e70597a8010.jpg,payer,Northfield Health,0.9983
+7e70597a8010.jpg,practitioner,"Desmond Khan, MD",0.9661
+7e70597a8010.jpg,order_date,05-24-2026,1.0
+7e70597a8010.jpg,item,Lightweight manualwheelchair,0.9969
+7e70597a8010.jpg,quantity,6,1.0
+7e70597a8010.jpg,diagnosis_code,I42.9,0.9991
+7f867fce095d.jpg,patient_name,Quinn Diaz,0.9983
+7f867fce095d.jpg,date_of_birth,"Jun 30, 1964",0.9381
+7f867fce095d.jpg,member_id,7974-96112,0.9988
+7f867fce095d.jpg,payer,Northfield Health,0.9988
+7f867fce095d.jpg,practitioner,Dr. Maya Marchetti,0.9968
+7f867fce095d.jpg,order_date,"Jun 05, 2026",0.9578
+7f867fce095d.jpg,item,Standard wheelchair,0.9979
+7f867fce095d.jpg,quantity,10,0.9999
+7f867fce095d.jpg,diagnosis_code,J47.7,0.997
+825dffc2d77b.jpg,patient_name,"Okafor, Zoe",0.9843
+825dffc2d77b.jpg,date_of_birth,"Oct 26, 1981",0.9788
+825dffc2d77b.jpg,member_id,M048543136,0.9999
+825dffc2d77b.jpg,payer,Crestline Care,0.9998
+825dffc2d77b.jpg,practitioner,"Yusuf Silva, MD",0.9925
+825dffc2d77b.jpg,order_date,"Jan 13, 2026",0.9766
+825dffc2d77b.jpg,item,Knee brace,0.976
+825dffc2d77b.jpg,quantity,9,0.9996
+825dffc2d77b.jpg,diagnosis_code,S01.84,0.9983
+8314f4ff0901.jpg,patient_name,ORDER,0.9986
+8314f4ff0901.jpg,date_of_birth,,
+8314f4ff0901.jpg,member_id,,
+8314f4ff0901.jpg,payer,,
+8314f4ff0901.jpg,practitioner,,
+8314f4ff0901.jpg,order_date,,
+8314f4ff0901.jpg,item,,
+8314f4ff0901.jpg,quantity,3,1.0
+8314f4ff0901.jpg,diagnosis_code,,
+8a9e0130b70b.png,patient_name,Iris Diaz,0.9541
+8a9e0130b70b.png,date_of_birth,04/03/1988,0.9996
+8a9e0130b70b.png,member_id,M603460479,0.9996
+8a9e0130b70b.png,payer,,
+8a9e0130b70b.png,practitioner,"Quinn Adaus, NP",0.9525
+8a9e0130b70b.png,order_date,02/05/2026,0.9998
+8a9e0130b70b.png,item,Standard wheelchair,0.9982
+8a9e0130b70b.png,quantity,2,1.0
+8a9e0130b70b.png,diagnosis_code,G00.61,0.9976
+8b2303bca52d.jpg,patient_name,Priya Fitzgerald,0.9905
+8b2303bca52d.jpg,date_of_birth,08/05/1949,0.9993
+8b2303bca52d.jpg,member_id,3638-10804,1.0
+8b2303bca52d.jpg,payer,,
+8b2303bca52d.jpg,practitioner,,
+8b2303bca52d.jpg,order_date,06/17/2026,1.0
+8b2303bca52d.jpg,item,Oxygen concentrator,0.9725
+8b2303bca52d.jpg,quantity,3,1.0
+8b2303bca52d.jpg,diagnosis_code,J86.9,1.0
+8d6a18dc1ea6.png,patient_name,"Okafor, Zoe",0.9693
+8d6a18dc1ea6.png,date_of_birth,"Oct 26, 1981",0.9991
+8d6a18dc1ea6.png,member_id,M048543136,0.9997
+8d6a18dc1ea6.png,payer,Crestline Care,0.9999
+8d6a18dc1ea6.png,practitioner,"Yusuf Silva, MD",0.9999
+8d6a18dc1ea6.png,order_date,"Jan 13, 2026",0.9991
+8d6a18dc1ea6.png,item,Knee brace,0.9983
+8d6a18dc1ea6.png,quantity,9,1.0
+8d6a18dc1ea6.png,diagnosis_code,S01.84,0.9975
+8fcb1ce15206.jpg,patient_name,"Marchetti, Priya",0.9986
+8fcb1ce15206.jpg,date_of_birth,10-12-1979,1.0
+8fcb1ce15206.jpg,member_id,2455-36486,1.0
+8fcb1ce15206.jpg,payer,Lakeshore Community Plan,0.9934
+8fcb1ce15206.jpg,practitioner,"Yusuf Patel, NP",0.992
+8fcb1ce15206.jpg,order_date,09-08-2026,1.0
+8fcb1ce15206.jpg,item,Knee brace,0.9984
+8fcb1ce15206.jpg,quantity,2,1.0
+8fcb1ce15206.jpg,diagnosis_code,M78.3,1.0
+904c4ec6256c.png,patient_name,Priya Fitzgerald,0.9942
+904c4ec6256c.png,date_of_birth,08/05/1949,1.0
+904c4ec6256c.png,member_id,3638-10804,1.0
+904c4ec6256c.png,payer,,
+904c4ec6256c.png,practitioner,,
+904c4ec6256c.png,order_date,06/17/2026,1.0
+904c4ec6256c.png,item,Oxygen concentrator,0.9993
+904c4ec6256c.png,quantity,3,1.0
+904c4ec6256c.png,diagnosis_code,J86.9,1.0
+92830d922b7d.jpg,patient_name,Noor Young,0.993
+92830d922b7d.jpg,date_of_birth,05-23-1976,0.9996
+92830d922b7d.jpg,member_id,4290-67941,0.9997
+92830d922b7d.jpg,payer,NorthfieldHealth,1.0
+92830d922b7d.jpg,practitioner,Dr. Farid Brown,0.9964
+92830d922b7d.jpg,order_date,03-13-2026,0.9998
+92830d922b7d.jpg,item,Knee brace,0.9573
+92830d922b7d.jpg,quantity,6,0.9999
+92830d922b7d.jpg,diagnosis_code,S71.18,0.9998
+96602e014c31.jpg,patient_name,"Brown, Leo",0.9919
+96602e014c31.jpg,date_of_birth,10-19-1942,1.0
+96602e014c31.jpg,member_id,4077-38440,1.0
+96602e014c31.jpg,payer,Copper River Mutual,0.9678
+96602e014c31.jpg,practitioner,Dr. Hugo Kowalski,0.9631
+96602e014c31.jpg,order_date,05-07-2026,1.0
+96602e014c31.jpg,item,Standard wheelchair,0.9999
+96602e014c31.jpg,quantity,5,1.0
+96602e014c31.jpg,diagnosis_code,,
+99829f93f489.png,patient_name,"Abernathy, Hugo",0.9975
+99829f93f489.png,date_of_birth,12/01/1941,1.0
+99829f93f489.png,member_id,M913085766,0.9999
+99829f93f489.png,payer,,
+99829f93f489.png,practitioner,Dr. Kira Khan,0.9997
+99829f93f489.png,order_date,01/30/2026,1.0
+99829f93f489.png,item,Pressure relief mattress,0.9998
+99829f93f489.png,quantity,10,1.0
+99829f93f489.png,diagnosis_code,C49.36,1.0
+9cea643a6086.png,patient_name,Ben Owens,1.0
+9cea643a6086.png,date_of_birth,"Jul 16, 1968",0.9918
+9cea643a6086.png,member_id,M833975725,1.0
+9cea643a6086.png,payer,Copper River Mutual,1.0
+9cea643a6086.png,practitioner,"Maya Okafor, MD",0.9997
+9cea643a6086.png,order_date,"Jan 25, 2026",0.9978
+9cea643a6086.png,item,CPAP device,0.9999
+9cea643a6086.png,quantity,7,1.0
+9cea643a6086.png,diagnosis_code,J14.36,0.9998
+a27b673411b3.png,patient_name,Noor Young,0.9998
+a27b673411b3.png,date_of_birth,05-23-1976,1.0
+a27b673411b3.png,member_id,4290-67941,1.0
+a27b673411b3.png,payer,Northfield Health,0.9997
+a27b673411b3.png,practitioner,Dr. Farid Brown,0.9784
+a27b673411b3.png,order_date,03-13-2026,1.0
+a27b673411b3.png,item,Knee brace,0.9999
+a27b673411b3.png,quantity,6,1.0
+a27b673411b3.png,diagnosis_code,S71.18,0.9999
+a35432ddee57.png,patient_name,"Hughes, Priya",0.988
+a35432ddee57.png,date_of_birth,08/21/1958,0.9963
+a35432ddee57.png,member_id,JTN-1778965,0.9958
+a35432ddee57.png,payer,,
+a35432ddee57.png,practitioner,"Uma Silva, MD",0.999
+a35432ddee57.png,order_date,09/14/2026,0.9987
+a35432ddee57.png,item,,
+a35432ddee57.png,quantity,4,0.9975
+a35432ddee57.png,diagnosis_code,M85.02,0.9986
+a38b19aa3041.png,patient_name,,
+a38b19aa3041.png,date_of_birth,"Feb 02, 1971",0.9861
+a38b19aa3041.png,member_id,,
+a38b19aa3041.png,payer,Crestline Care,0.9989
+a38b19aa3041.png,practitioner,,
+a38b19aa3041.png,order_date,"Nov 17, 2026",0.9963
+a38b19aa3041.png,item,,
+a38b19aa3041.png,quantity,,
+a38b19aa3041.png,diagnosis_code,M55.2,0.9982
+a5651e198abd.jpg,patient_name,"Turner, Cara",0.9926
+a5651e198abd.jpg,date_of_birth,05/07/1972,0.9926
+a5651e198abd.jpg,member_id,M995508015,0.9926
+a5651e198abd.jpg,payer,Bluestone Mutual,0.9926
+a5651e198abd.jpg,practitioner,Dr. Sam Abernathy,0.9861
+a5651e198abd.jpg,order_date,08/04/2026,0.9861
+a5651e198abd.jpg,item,CPAP device,0.9861
+a5651e198abd.jpg,quantity,12,0.9861
+a5651e198abd.jpg,diagnosis_code,Z21.44,0.9923
+a66ae9f08b21.png,patient_name,"Whitfield, Yusuf",0.9994
+a66ae9f08b21.png,date_of_birth,"Feb 20, 1973",0.9976
+a66ae9f08b21.png,member_id,,
+a66ae9f08b21.png,payer,Beneficiary number 4768-58587,0.9989
+a66ae9f08b21.png,practitioner,,
+a66ae9f08b21.png,order_date,,
+a66ae9f08b21.png,item,Walker,0.9999
+a66ae9f08b21.png,quantity,3,1.0
+a66ae9f08b21.png,diagnosis_code,,
+a87c62f4657a.jpg,patient_name,Client name,0.9999
+a87c62f4657a.jpg,date_of_birth,,
+a87c62f4657a.jpg,member_id,,
+a87c62f4657a.jpg,payer,Summit Valley Insurance Description of Lightweight manual,0.998
+a87c62f4657a.jpg,practitioner,,
+a87c62f4657a.jpg,order_date,,
+a87c62f4657a.jpg,item,Units,0.9998
+a87c62f4657a.jpg,quantity,,
+a87c62f4657a.jpg,diagnosis_code,,
+aa7b083f2e73.png,patient_name,,
+aa7b083f2e73.png,date_of_birth,11/18/1989,0.9826
+aa7b083f2e73.png,member_id,,
+aa7b083f2e73.png,payer,Copper River Mutual,0.9918
+aa7b083f2e73.png,practitioner,,
+aa7b083f2e73.png,order_date,,
+aa7b083f2e73.png,item,Standard wheelchair,0.9851
+aa7b083f2e73.png,quantity,,
+aa7b083f2e73.png,diagnosis_code,L58.1,0.9985
+ab368c3d25a7.png,patient_name,"Brown, Leo",0.9918
+ab368c3d25a7.png,date_of_birth,10-19-1942,1.0
+ab368c3d25a7.png,member_id,4077-38440,1.0
+ab368c3d25a7.png,payer,Copper River Mutual,0.9999
+ab368c3d25a7.png,practitioner,Dr. Hugo Kowalski,0.9998
+ab368c3d25a7.png,order_date,05-07-2026,1.0
+ab368c3d25a7.png,item,Standard wheelchair,0.9999
+ab368c3d25a7.png,quantity,5,1.0
+ab368c3d25a7.png,diagnosis_code,,
+ab82bbef698d.png,patient_name,,
+ab82bbef698d.png,date_of_birth,,
+ab82bbef698d.png,member_id,,
+ab82bbef698d.png,payer,,
+ab82bbef698d.png,practitioner,"Iris Evans, NP",0.9866
+ab82bbef698d.png,order_date,,
+ab82bbef698d.png,item,,
+ab82bbef698d.png,quantity,,
+ab82bbef698d.png,diagnosis_code,,
+ae2db690be04.png,patient_name,Harriet Adams,0.9919
+ae2db690be04.png,date_of_birth,"Jun 17, 1963",0.9919
+ae2db690be04.png,member_id,6548-39721,0.9884
+ae2db690be04.png,payer,Summit Valley Insurance,0.9884
+ae2db690be04.png,practitioner,"Elena Oyelaran, MD",0.9903
+ae2db690be04.png,order_date,"Sep 29, 2026",0.9903
+ae2db690be04.png,item,Knee brace,0.9845
+ae2db690be04.png,quantity,,
+ae2db690be04.png,diagnosis_code,J39.48,0.9845
+b17e413cd948.png,patient_name,,
+b17e413cd948.png,date_of_birth,"Apr 02, 1986",0.9801
+b17e413cd948.png,member_id,YAZ-5082875,0.9851
+b17e413cd948.png,payer,,
+b17e413cd948.png,practitioner,,
+b17e413cd948.png,order_date,,
+b17e413cd948.png,item,,
+b17e413cd948.png,quantity,,
+b17e413cd948.png,diagnosis_code,,
+b4b7c07438b2.png,patient_name,Ana Patel,0.9901
+b4b7c07438b2.png,date_of_birth,"Nov 05, 1995",0.993
+b4b7c07438b2.png,member_id,NFB-9388957,0.9881
+b4b7c07438b2.png,payer,,
+b4b7c07438b2.png,practitioner,Dr. Noor Silva,0.9907
+b4b7c07438b2.png,order_date,"Jul 23, 2026",0.9892
+b4b7c07438b2.png,item,,
+b4b7c07438b2.png,quantity,,
+b4b7c07438b2.png,diagnosis_code,,
+b4e2ef706c2d.png,patient_name,"Hughes, Priya",0.9989
+b4e2ef706c2d.png,date_of_birth,08/21/1958,0.9972
+b4e2ef706c2d.png,member_id,JTN-1778965,0.9988
+b4e2ef706c2d.png,payer,,
+b4e2ef706c2d.png,practitioner,"Uma Silva, MD",0.9983
+b4e2ef706c2d.png,order_date,09/14/2026,0.983
+b4e2ef706c2d.png,item,,
+b4e2ef706c2d.png,quantity,4,0.9971
+b4e2ef706c2d.png,diagnosis_code,M85.02,0.9989
+b77efbf8bca9.jpg,patient_name,HugoNguyen,0.9868
+b77efbf8bca9.jpg,date_of_birth,12/16/1977,0.9868
+b77efbf8bca9.jpg,member_id,M549646308,0.9868
+b77efbf8bca9.jpg,payer,Evergreen Assurance,0.999
+b77efbf8bca9.jpg,practitioner,"Leo Kowalski, MD",0.9849
+b77efbf8bca9.jpg,order_date,01/25/2026,0.9849
+b77efbf8bca9.jpg,item,Walker,0.9849
+b77efbf8bca9.jpg,quantity,4,0.9849
+b77efbf8bca9.jpg,diagnosis_code,Z74.50,0.9974
+b8d965b1b69c.png,patient_name,"Abernathy, Cara",0.974
+b8d965b1b69c.png,date_of_birth,01-16-1935,1.0
+b8d965b1b69c.png,member_id,2041-16881,1.0
+b8d965b1b69c.png,payer,Silver Birch Senior Plan,0.999
+b8d965b1b69c.png,practitioner,"Quinn Adams, NP",0.9994
+b8d965b1b69c.png,order_date,04-15-2026,1.0
+b8d965b1b69c.png,item,Nebulizer,0.9982
+b8d965b1b69c.png,quantity,,
+b8d965b1b69c.png,diagnosis_code,J05.2,0.9995
+b8e7e63e60eb.png,patient_name,Iris Ramirez,0.9758
+b8e7e63e60eb.png,date_of_birth,07/17/1996,0.9839
+b8e7e63e60eb.png,member_id,,
+b8e7e63e60eb.png,payer,,
+b8e7e63e60eb.png,practitioner,,
+b8e7e63e60eb.png,order_date,05/22/2026,0.9816
+b8e7e63e60eb.png,item,Standard wheelchair,0.9744
+b8e7e63e60eb.png,quantity,,
+b8e7e63e60eb.png,diagnosis_code,,
+ba3d45161de6.png,patient_name,"Abernathy, Hugo",0.9965
+ba3d45161de6.png,date_of_birth,12/01/1941,1.0
+ba3d45161de6.png,member_id,M913085766,1.0
+ba3d45161de6.png,payer,,
+ba3d45161de6.png,practitioner,Dr. Kira Khan,0.9994
+ba3d45161de6.png,order_date,01/30/2026,1.0
+ba3d45161de6.png,item,Pressure relief mattress,0.9827
+ba3d45161de6.png,quantity,10,1.0
+ba3d45161de6.png,diagnosis_code,C49.36,1.0
+baa5d00cf817.png,patient_name,Noor Young,0.9999
+baa5d00cf817.png,date_of_birth,05-23-1976,1.0
+baa5d00cf817.png,member_id,4290-67941,1.0
+baa5d00cf817.png,payer,Northfield Health,0.9985
+baa5d00cf817.png,practitioner,Dr. Farid Brown,0.9993
+baa5d00cf817.png,order_date,03-13-2026,1.0
+baa5d00cf817.png,item,Knee brace,0.9601
+baa5d00cf817.png,quantity,6,1.0
+baa5d00cf817.png,diagnosis_code,S71.18,0.9998
+bdce5fbdd963.jpg,patient_name,,
+bdce5fbdd963.jpg,date_of_birth,"Apr 02, 1986",0.987
+bdce5fbdd963.jpg,member_id,,
+bdce5fbdd963.jpg,payer,Units 2,0.97
+bdce5fbdd963.jpg,practitioner,,
+bdce5fbdd963.jpg,order_date,,
+bdce5fbdd963.jpg,item,,
+bdce5fbdd963.jpg,quantity,,
+bdce5fbdd963.jpg,diagnosis_code,,
+bf11c7422070.png,patient_name,Full name,0.9998
+bf11c7422070.png,date_of_birth,,
+bf11c7422070.png,member_id,,
+bf11c7422070.png,payer,Silver Birch Senior Plan,0.9985
+bf11c7422070.png,practitioner,,
+bf11c7422070.png,order_date,,
+bf11c7422070.png,item,,
+bf11c7422070.png,quantity,,
+bf11c7422070.png,diagnosis_code,R64.8,0.9978
+c057430a217e.png,patient_name,Client name Harriet Owens,0.9918
+c057430a217e.png,date_of_birth,03-14-1941,1.0
+c057430a217e.png,member_id,3309-94580,1.0
+c057430a217e.png,payer,Northfield Health,0.9914
+c057430a217e.png,practitioner,,
+c057430a217e.png,order_date,07-29-2026,0.9999
+c057430a217e.png,item,Knee brace,0.9718
+c057430a217e.png,quantity,,
+c057430a217e.png,diagnosis_code,C71.48,0.9998
+c083f42fed33.png,patient_name,,
+c083f42fed33.png,date_of_birth,01/11/1968,1.0
+c083f42fed33.png,member_id,7020-63946,1.0
+c083f42fed33.png,payer,,
+c083f42fed33.png,practitioner,"Elena Hughes, MD",0.9999
+c083f42fed33.png,order_date,,
+c083f42fed33.png,item,Quad cane,1.0
+c083f42fed33.png,quantity,,
+c083f42fed33.png,diagnosis_code,,
+c4c6bc3c27db.png,patient_name,Cara Lindqvist,0.9923
+c4c6bc3c27db.png,date_of_birth,02/23/1938,0.9923
+c4c6bc3c27db.png,member_id,M871192830,0.9923
+c4c6bc3c27db.png,payer,Crestline Care,0.9991
+c4c6bc3c27db.png,practitioner,"Anselm Hughes, MD",0.9844
+c4c6bc3c27db.png,order_date,06/08/2026,0.9844
+c4c6bc3c27db.png,item,Oxygen concentrator,0.9772
+c4c6bc3c27db.png,quantity,3,0.9772
+c4c6bc3c27db.png,diagnosis_code,C55.19,0.9772
+c552d8bb9069.jpg,patient_name,client name Harriet Owens,0.9836
+c552d8bb9069.jpg,date_of_birth,03-14-1941,0.9998
+c552d8bb9069.jpg,member_id,3309-94580,0.9999
+c552d8bb9069.jpg,payer,NorthfieldHealth,1.0
+c552d8bb9069.jpg,practitioner,,
+c552d8bb9069.jpg,order_date,07-29-2026,0.9998
+c552d8bb9069.jpg,item,Knee brace,0.9908
+c552d8bb9069.jpg,quantity,,
+c552d8bb9069.jpg,diagnosis_code,C71.48,0.9998
+c6c7272faf05.jpg,patient_name,"Miller, Jamal",0.9977
+c6c7272faf05.jpg,date_of_birth,06-09-1990,0.997
+c6c7272faf05.jpg,member_id,2026-39925,0.9839
+c6c7272faf05.jpg,payer,Pinewood Benefit Trust,0.9984
+c6c7272faf05.jpg,practitioner,"Lillian Khan, NP",0.9945
+c6c7272faf05.jpg,order_date,,
+c6c7272faf05.jpg,item,CPAP device,0.999
+c6c7272faf05.jpg,quantity,12,0.9626
+c6c7272faf05.jpg,diagnosis_code,,
+c6fe45eafddf.png,patient_name,Payer,0.919
+c6fe45eafddf.png,date_of_birth,"Jun 30, 1964",0.9977
+c6fe45eafddf.png,member_id,7974-96112,0.9999
+c6fe45eafddf.png,payer,,
+c6fe45eafddf.png,practitioner,Dr. Maya Marchetti,0.9973
+c6fe45eafddf.png,order_date,"Jun 05, 2026",0.9688
+c6fe45eafddf.png,item,Standard wheelchair,0.9987
+c6fe45eafddf.png,quantity,10,0.9986
+c6fe45eafddf.png,diagnosis_code,J47.7,0.9825
+c90d133fcd6a.png,patient_name,Lillian Miller,0.9945
+c90d133fcd6a.png,date_of_birth,,
+c90d133fcd6a.png,member_id,TFA-0419684,1.0
+c90d133fcd6a.png,payer,,
+c90d133fcd6a.png,practitioner,,
+c90d133fcd6a.png,order_date,05/28/2026,1.0
+c90d133fcd6a.png,item,Patient lift with sling,0.9927
+c90d133fcd6a.png,quantity,,
+c90d133fcd6a.png,diagnosis_code,,
+caca011183de.png,patient_name,"Turner, Zoe",0.9998
+caca011183de.png,date_of_birth,01/03/1992,1.0
+caca011183de.png,member_id,3049-34879,1.0
+caca011183de.png,payer,Copper River Mutual,0.994
+caca011183de.png,practitioner,Dr. Sam Chen,0.999
+caca011183de.png,order_date,,
+caca011183de.png,item,Folding commode chair,1.0
+caca011183de.png,quantity,1,1.0
+caca011183de.png,diagnosis_code,J08.2,0.9994
+cb6025b521de.png,patient_name,Client name,0.9994
+cb6025b521de.png,date_of_birth,,
+cb6025b521de.png,member_id,,
+cb6025b521de.png,payer,Summit Valley Insurance Description of Lightweight manual,0.9995
+cb6025b521de.png,practitioner,,
+cb6025b521de.png,order_date,,
+cb6025b521de.png,item,Units,0.9998
+cb6025b521de.png,quantity,,
+cb6025b521de.png,diagnosis_code,,
+cfd87cdcc298.png,patient_name,Ben Owens,0.9999
+cfd87cdcc298.png,date_of_birth,"Jul 16, 1968",0.898
+cfd87cdcc298.png,member_id,M833975725,1.0
+cfd87cdcc298.png,payer,Copper River Mutual,0.9998
+cfd87cdcc298.png,practitioner,"Maya Okafor, MD",0.9952
+cfd87cdcc298.png,order_date,"Jan 25, 2026",0.9902
+cfd87cdcc298.png,item,CPAP device,0.9999
+cfd87cdcc298.png,quantity,7,1.0
+cfd87cdcc298.png,diagnosis_code,J14.36,0.998
+d0c0128c8f4f.png,patient_name,,
+d0c0128c8f4f.png,date_of_birth,"Nov 07, 1987",0.991
+d0c0128c8f4f.png,member_id,,
+d0c0128c8f4f.png,payer,,
+d0c0128c8f4f.png,practitioner,,
+d0c0128c8f4f.png,order_date,,
+d0c0128c8f4f.png,item,,
+d0c0128c8f4f.png,quantity,2,1.0
+d0c0128c8f4f.png,diagnosis_code,,
+d3998aafb291.jpg,patient_name,,
+d3998aafb291.jpg,date_of_birth,"Nov 07, 1987",0.9798
+d3998aafb291.jpg,member_id,,
+d3998aafb291.jpg,payer,,
+d3998aafb291.jpg,practitioner,,
+d3998aafb291.jpg,order_date,,
+d3998aafb291.jpg,item,,
+d3998aafb291.jpg,quantity,2,1.0
+d3998aafb291.jpg,diagnosis_code,,
+d5d02765395e.png,patient_name,"Miller, Jamal",0.9999
+d5d02765395e.png,date_of_birth,06-09-1990,0.9982
+d5d02765395e.png,member_id,2026-39925,0.9991
+d5d02765395e.png,payer,Pinewood Benefit Trust,0.9983
+d5d02765395e.png,practitioner,"Lillian Khan, NP",0.9999
+d5d02765395e.png,order_date,,
+d5d02765395e.png,item,CPAP device,0.9989
+d5d02765395e.png,quantity,12,0.9969
+d5d02765395e.png,diagnosis_code,,
+d75d44f1d89b.png,patient_name,Uma Flores,0.9703
+d75d44f1d89b.png,date_of_birth,03/15/1997,0.9551
+d75d44f1d89b.png,member_id,M454699148,0.9999
+d75d44f1d89b.png,payer,Silver Birch Senior Plan,0.9902
+d75d44f1d89b.png,practitioner,"Hugo Kowalski, MD",0.9996
+d75d44f1d89b.png,order_date,06/09/2026,0.99
+d75d44f1d89b.png,item,Lightweight manual wheelchair,0.9907
+d75d44f1d89b.png,quantity,1,0.7241
+d75d44f1d89b.png,diagnosis_code,Z05.8,0.907
+d88bad540f1a.jpg,patient_name,"Hughes, Priya",0.9889
+d88bad540f1a.jpg,date_of_birth,08/21/1958,0.9913
+d88bad540f1a.jpg,member_id,JTN-1778965,0.9663
+d88bad540f1a.jpg,payer,,
+d88bad540f1a.jpg,practitioner,"Uma Silva, MD",0.9826
+d88bad540f1a.jpg,order_date,09/14/2026,0.9785
+d88bad540f1a.jpg,item,,
+d88bad540f1a.jpg,quantity,4,0.9837
+d88bad540f1a.jpg,diagnosis_code,M85.02,0.9936
+da31480c9df4.png,patient_name,"Brown, Leo",0.9882
+da31480c9df4.png,date_of_birth,10-19-1942,1.0
+da31480c9df4.png,member_id,4077-38440,1.0
+da31480c9df4.png,payer,Copper River Mutual,0.9981
+da31480c9df4.png,practitioner,Dr. Hugo Kowalski,0.9977
+da31480c9df4.png,order_date,05-07-2026,1.0
+da31480c9df4.png,item,Standard wheelchair,0.9997
+da31480c9df4.png,quantity,5,1.0
+da31480c9df4.png,diagnosis_code,,
+dc8871f5c02a.png,patient_name,"Miller, Jamal",0.9957
+dc8871f5c02a.png,date_of_birth,06-09-1990,0.989
+dc8871f5c02a.png,member_id,2026-39925,0.9891
+dc8871f5c02a.png,payer,Pinewood Benetit Trust,0.973
+dc8871f5c02a.png,practitioner,"Lillian Khan, NP",0.9899
+dc8871f5c02a.png,order_date,,
+dc8871f5c02a.png,item,CPAP device,0.9996
+dc8871f5c02a.png,quantity,12,0.994
+dc8871f5c02a.png,diagnosis_code,,
+de46b1d42040.png,patient_name,Quinn Diaz,0.977
+de46b1d42040.png,date_of_birth,"Jun 30, 1964",0.9907
+de46b1d42040.png,member_id,7974-96112,1.0
+de46b1d42040.png,payer,Northfield Health,0.9982
+de46b1d42040.png,practitioner,Dr. Maya Marchetti,0.9992
+de46b1d42040.png,order_date,"Jun 05, 2026",0.9939
+de46b1d42040.png,item,Standard wheelchair,0.9979
+de46b1d42040.png,quantity,10,1.0
+de46b1d42040.png,diagnosis_code,J47.7,0.9998
+e29d4dde2bb9.png,patient_name,Hugo Whitfield,0.9962
+e29d4dde2bb9.png,date_of_birth,11-17-1943,0.9915
+e29d4dde2bb9.png,member_id,,
+e29d4dde2bb9.png,payer,,
+e29d4dde2bb9.png,practitioner,,
+e29d4dde2bb9.png,order_date,07-01-2026,0.9988
+e29d4dde2bb9.png,item,Insulin pump supplies,0.9998
+e29d4dde2bb9.png,quantity,,
+e29d4dde2bb9.png,diagnosis_code,C35.92,0.9994
+e3c8367eb3b6.png,patient_name,"Miller, Harriet",0.9893
+e3c8367eb3b6.png,date_of_birth,,
+e3c8367eb3b6.png,member_id,CBZ-0872386,0.9679
+e3c8367eb3b6.png,payer,Bluestone Mutual,0.9964
+e3c8367eb3b6.png,practitioner,,
+e3c8367eb3b6.png,order_date,05/13/2026,0.9775
+e3c8367eb3b6.png,item,,
+e3c8367eb3b6.png,quantity,,
+e3c8367eb3b6.png,diagnosis_code,S58.52,0.984
+e5d15c9856b7.png,patient_name,,
+e5d15c9856b7.png,date_of_birth,"Feb 02, 1971",0.987
+e5d15c9856b7.png,member_id,,
+e5d15c9856b7.png,payer,Crestline Care,0.9867
+e5d15c9856b7.png,practitioner,,
+e5d15c9856b7.png,order_date,"Nov 17, 2026",0.9976
+e5d15c9856b7.png,item,,
+e5d15c9856b7.png,quantity,,
+e5d15c9856b7.png,diagnosis_code,,
+e7023c28f1d0.jpg,patient_name,Uma Flores,0.9999
+e7023c28f1d0.jpg,date_of_birth,03/15/1997,1.0
+e7023c28f1d0.jpg,member_id,M454699148,1.0
+e7023c28f1d0.jpg,payer,Silver Birch Senior Plan,0.9943
+e7023c28f1d0.jpg,practitioner,"Hugo Kowalski, MD",0.9886
+e7023c28f1d0.jpg,order_date,06/09/2026,1.0
+e7023c28f1d0.jpg,item,Lightweight manual wheelchair,0.9862
+e7023c28f1d0.jpg,quantity,1,0.9999
+e7023c28f1d0.jpg,diagnosis_code,Z05.8,0.9978
+e9914c88dcff.jpg,patient_name,,
+e9914c88dcff.jpg,date_of_birth,01/11/1968,1.0
+e9914c88dcff.jpg,member_id,7020-63946,1.0
+e9914c88dcff.jpg,payer,,
+e9914c88dcff.jpg,practitioner,"Elena Hughes, MD",0.994
+e9914c88dcff.jpg,order_date,,
+e9914c88dcff.jpg,item,Quad cane,0.9996
+e9914c88dcff.jpg,quantity,,
+e9914c88dcff.jpg,diagnosis_code,,
+eb9d0a252c75.png,patient_name,"Marchetti, Priya",0.9857
+eb9d0a252c75.png,date_of_birth,10-12-1979,1.0
+eb9d0a252c75.png,member_id,2455-36486,1.0
+eb9d0a252c75.png,payer,Lakeshore Community Plan,0.9966
+eb9d0a252c75.png,practitioner,"Yusuf Patel, NP",0.9992
+eb9d0a252c75.png,order_date,09-08-2026,1.0
+eb9d0a252c75.png,item,Knee brace,0.9999
+eb9d0a252c75.png,quantity,2,1.0
+eb9d0a252c75.png,diagnosis_code,M78.3,1.0
+efc1dd7e134b.png,patient_name,"Turner, Zoe",0.9993
+efc1dd7e134b.png,date_of_birth,01/03/1992,0.9969
+efc1dd7e134b.png,member_id,3049-34879,1.0
+efc1dd7e134b.png,payer,Copper River Mutuai,0.9913
+efc1dd7e134b.png,practitioner,Dr. Sam Chen,0.9914
+efc1dd7e134b.png,order_date,,
+efc1dd7e134b.png,item,,
+efc1dd7e134b.png,quantity,1,0.9809
+efc1dd7e134b.png,diagnosis_code,J08.2,0.9997
+f0017cc9f48f.jpg,patient_name,Harriet Adams,0.9738
+f0017cc9f48f.jpg,date_of_birth,"Jun 17, 1963",0.9738
+f0017cc9f48f.jpg,member_id,6548-39721,0.999
+f0017cc9f48f.jpg,payer,Summit ValleyInsurance,0.999
+f0017cc9f48f.jpg,practitioner,"ElenaOyelaran, MD",0.9752
+f0017cc9f48f.jpg,order_date,"Sep 29, 2026",0.9752
+f0017cc9f48f.jpg,item,Knee brace,0.9721
+f0017cc9f48f.jpg,quantity,,
+f0017cc9f48f.jpg,diagnosis_code,J39.48,0.9721
+f37e6b259202.jpg,patient_name,,
+f37e6b259202.jpg,date_of_birth,11/18/1989,0.9974
+f37e6b259202.jpg,member_id,,
+f37e6b259202.jpg,payer,Copper River Mutual,0.9906
+f37e6b259202.jpg,practitioner,,
+f37e6b259202.jpg,order_date,,
+f37e6b259202.jpg,item,Standard wheelchair,0.9873
+f37e6b259202.jpg,quantity,,
+f37e6b259202.jpg,diagnosis_code,L58.1,0.9939
+f5c3513276c5.png,patient_name,Whitfield. Yusuf,0.9992
+f5c3513276c5.png,date_of_birth,Feb 20. 1973,0.9699
+f5c3513276c5.png,member_id,,
+f5c3513276c5.png,payer,Beneficiary number 4768 58587,0.9973
+f5c3513276c5.png,practitioner,,
+f5c3513276c5.png,order_date,,
+f5c3513276c5.png,item,Walker,0.9992
+f5c3513276c5.png,quantity,3,0.9999
+f5c3513276c5.png,diagnosis_code,,
+f80734825712.jpg,patient_name,Cara Lindqvist,0.9873
+f80734825712.jpg,date_of_birth,02/23/1938,0.9873
+f80734825712.jpg,member_id,M871192830,0.9873
+f80734825712.jpg,payer,CrestlineCare,0.9911
+f80734825712.jpg,practitioner,"AnselmHughes, MD",0.9805
+f80734825712.jpg,order_date,06/08/2026,0.9805
+f80734825712.jpg,item,0xygen concentrator,0.9721
+f80734825712.jpg,quantity,3,0.9721
+f80734825712.jpg,diagnosis_code,C55.19,0.9721
+f977a4fba1e6.jpg,patient_name,,
+f977a4fba1e6.jpg,date_of_birth,,
+f977a4fba1e6.jpg,member_id,,
+f977a4fba1e6.jpg,payer,,
+f977a4fba1e6.jpg,practitioner,"Iris Evans, NP",0.9824
+f977a4fba1e6.jpg,order_date,04/07/2026,0.979
+f977a4fba1e6.jpg,item,,
+f977a4fba1e6.jpg,quantity,,
+f977a4fba1e6.jpg,diagnosis_code,,
+fa983239dce5.png,patient_name,Cara Lindqvist,0.9911
+fa983239dce5.png,date_of_birth,02/23/1938,0.9911
+fa983239dce5.png,member_id,M871192830,0.9911
+fa983239dce5.png,payer,Crestline Care,0.9985
+fa983239dce5.png,practitioner,"Anselm Hughes, MD",0.9869
+fa983239dce5.png,order_date,06/08/2026,0.9869
+fa983239dce5.png,item,Oxygen concentrator,0.9918
+fa983239dce5.png,quantity,3,0.9918
+fa983239dce5.png,diagnosis_code,C55.19,0.9918
+ff785c2f9230.png,patient_name,Full name,0.9999
+ff785c2f9230.png,date_of_birth,,
+ff785c2f9230.png,member_id,,
+ff785c2f9230.png,payer,Silver Birch Senior Plan,0.9984
+ff785c2f9230.png,practitioner,,
+ff785c2f9230.png,order_date,,
+ff785c2f9230.png,item,,
+ff785c2f9230.png,quantity,,
+ff785c2f9230.png,diagnosis_code,R64.8,1.0
+ff85cbd740ea.png,patient_name,Harriet Adams,0.9944
+ff85cbd740ea.png,date_of_birth,"Jun 17, 1963",0.9944
+ff85cbd740ea.png,member_id,6548-39721,0.9855
+ff85cbd740ea.png,payer,Summit Valley Insurance,0.9855
+ff85cbd740ea.png,practitioner,"Elena Oyelaran, MD",0.9859
+ff85cbd740ea.png,order_date,"Sep 29, 2026",0.9859
+ff85cbd740ea.png,item,Knee brace,0.9926
+ff85cbd740ea.png,quantity,,
+ff85cbd740ea.png,diagnosis_code,J39.48,0.9926

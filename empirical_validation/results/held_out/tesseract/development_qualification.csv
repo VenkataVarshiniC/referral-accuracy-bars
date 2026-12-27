@@ -1,0 +1,10 @@
+field,development_accuracy,qualifies_at_90%,qualifies_at_95%,qualifies_at_97%,qualifies_at_99%
+patient_name,0.996667,1,1,1,0.982
+date_of_birth,0.99,1,1,1,0.655
+member_id,1,1,1,1,1
+payer,0.993333,1,1,1,0.8775
+practitioner,0.996667,1,1,1,0.982
+order_date,1,1,1,1,1
+item,0.951667,0.909,0.619,0.377,0.3185
+quantity,0.993333,1,1,1,0.8755
+diagnosis_code,0.9875,1,0.998,0.943,0.4905

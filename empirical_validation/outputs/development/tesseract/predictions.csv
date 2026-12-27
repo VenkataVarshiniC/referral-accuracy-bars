@@ -1,0 +1,649 @@
+image,field,predicted,confidence
+045fcbd131cd.jpg,patient_name,Maya Whitfield,0.96
+045fcbd131cd.jpg,date_of_birth,"Sep 01, 1955",0.94
+045fcbd131cd.jpg,member_id,M239112441,0.91
+045fcbd131cd.jpg,payer,Lakeshore Community Plan,0.96
+045fcbd131cd.jpg,practitioner,"Farid Whitfield, NP",0.96
+045fcbd131cd.jpg,order_date,,
+045fcbd131cd.jpg,item,CPAP device,0.955
+045fcbd131cd.jpg,quantity,7,0.96
+045fcbd131cd.jpg,diagnosis_code,G12.9,0.91
+0815d0747705.png,patient_name,Maya Lindqvist,0.93
+0815d0747705.png,date_of_birth,06/08/1979,0.96
+0815d0747705.png,member_id,GHG-7763358,0.88
+0815d0747705.png,payer,,
+0815d0747705.png,practitioner,Dr. Ben Owens,0.96
+0815d0747705.png,order_date,11/15/2026,0.96
+0815d0747705.png,item,Heated humidifier,0.96
+0815d0747705.png,quantity,12,0.96
+0815d0747705.png,diagnosis_code,R66.9,0.93
+0841a2852e32.png,patient_name,Diaz. Victor,0.835
+0841a2852e32.png,date_of_birth,03-28 1956,0.935
+0841a2852e32.png,member_id,M78 1643942,0.31
+0841a2852e32.png,payer,Red Mesa Health Partners,0.9325
+0841a2852e32.png,practitioner,Dr. Dev Young,0.8733
+0841a2852e32.png,order_date,04-30 2026,0.92
+0841a2852e32.png,item,Hospital bed,0.955
+0841a2852e32.png,quantity,7,0.96
+0841a2852e32.png,diagnosis_code,J82.5,0.71
+0919dc0a6ac7.png,patient_name,"Kowalski, Marcus",0.96
+0919dc0a6ac7.png,date_of_birth,08-27-1937,0.94
+0919dc0a6ac7.png,member_id,0143-43426,0.95
+0919dc0a6ac7.png,payer,Summit Valley Insurance,0.9567
+0919dc0a6ac7.png,practitioner,"Omar Brown, MD",0.96
+0919dc0a6ac7.png,order_date,,
+0919dc0a6ac7.png,item,Oxygen concentrator,0.96
+0919dc0a6ac7.png,quantity,10,0.95
+0919dc0a6ac7.png,diagnosis_code,R26.70,0.91
+101a048d0036.png,patient_name,Omar Khan,0.96
+101a048d0036.png,date_of_birth,"Feb 27, 1968",0.96
+101a048d0036.png,member_id,TFA-3265382,0.91
+101a048d0036.png,payer,Lakeshore Community Plan,0.96
+101a048d0036.png,practitioner,"Grace Diaz, MD",0.9633
+101a048d0036.png,order_date,"Oct 05, 2026",0.9533
+101a048d0036.png,item,Walker,0.95
+101a048d0036.png,quantity,,
+101a048d0036.png,diagnosis_code,G00.80,0.75
+16214876f579.png,patient_name,Leo Turner,0.96
+16214876f579.png,date_of_birth,10/03. 1956,0.385
+16214876f579.png,member_id,RKE-4738382,0.92
+16214876f579.png,payer,Northfield Health,0.955
+16214876f579.png,practitioner,Dr. Dev Hughes,0.9567
+16214876f579.png,order_date,09/02/2026,0.96
+16214876f579.png,item,,
+16214876f579.png,quantity,9,0.93
+16214876f579.png,diagnosis_code,C82.4,0.82
+18044439506d.png,patient_name,Hugo Marchetti,0.955
+18044439506d.png,date_of_birth,02/24/2001,0.9
+18044439506d.png,member_id,8901-16539,0.87
+18044439506d.png,payer,Silver Birch Senior Plan,0.9575
+18044439506d.png,practitioner,Dev Okafor. MD,0.9067
+18044439506d.png,order_date,11/30/2026,0.86
+18044439506d.png,item,Oxygen concentrator,0.92
+18044439506d.png,quantity,6,0.9
+18044439506d.png,diagnosis_code,G95.6,0.46
+1851cbb2abb1.png,patient_name,"Kowalski, Marcus",0.96
+1851cbb2abb1.png,date_of_birth,08-27-1937,0.96
+1851cbb2abb1.png,member_id,0143-43426,0.95
+1851cbb2abb1.png,payer,Summit Valley Insurance,0.9567
+1851cbb2abb1.png,practitioner,"Omar Brown, MD",0.9567
+1851cbb2abb1.png,order_date,,
+1851cbb2abb1.png,item,Oxygen concentrator,0.96
+1851cbb2abb1.png,quantity,10,0.96
+1851cbb2abb1.png,diagnosis_code,R26.70,0.92
+1fb7088d30d9.jpg,patient_name,Ana Silva,0.96
+1fb7088d30d9.jpg,date_of_birth,"Sep 30, 1973",0.96
+1fb7088d30d9.jpg,member_id,7611-28356,0.96
+1fb7088d30d9.jpg,payer,Bluestone Mutual,0.96
+1fb7088d30d9.jpg,practitioner,"Omar Adams, NP",0.9633
+1fb7088d30d9.jpg,order_date,"Jan 26, 2026",0.9467
+1fb7088d30d9.jpg,item,Standard wheelchair,0.96
+1fb7088d30d9.jpg,quantity,3,0.96
+1fb7088d30d9.jpg,diagnosis_code,Z63.22,0.58
+262aca6f6d91.jpg,patient_name,"Evans, Leo",0.96
+262aca6f6d91.jpg,date_of_birth,"Apr 28, 1940",0.9533
+262aca6f6d91.jpg,member_id,M591257853,0.91
+262aca6f6d91.jpg,payer,Silver Birch Senior Plan,0.96
+262aca6f6d91.jpg,practitioner,"Uma Lopez, MD",0.9567
+262aca6f6d91.jpg,order_date,"Mar 05, 2026",0.96
+262aca6f6d91.jpg,item,Folding commode chair,0.9567
+262aca6f6d91.jpg,quantity,10,0.96
+262aca6f6d91.jpg,diagnosis_code,J42.86,0.84
+2dc27d399056.jpg,patient_name,Leo Turner,0.925
+2dc27d399056.jpg,date_of_birth,10/03/1956,0.96
+2dc27d399056.jpg,member_id,RKE-4738382,0.92
+2dc27d399056.jpg,payer,Northfield Health,0.96
+2dc27d399056.jpg,practitioner,Dr. Dev Hughes,0.9567
+2dc27d399056.jpg,order_date,09/02/2026,0.96
+2dc27d399056.jpg,item,Pressure relief mattress,0.96
+2dc27d399056.jpg,quantity,9,0.95
+2dc27d399056.jpg,diagnosis_code,C82.4,0.9
+39512edfc747.png,patient_name,Jamal Reed,0.96
+39512edfc747.png,date_of_birth,03/05/1992,0.96
+39512edfc747.png,member_id,,
+39512edfc747.png,payer,Pinewood Benefit Trust,0.95
+39512edfc747.png,practitioner,Dr. Lillian Gupta,0.9533
+39512edfc747.png,order_date,02/27/2026,0.92
+39512edfc747.png,item,CPAP device,0.955
+39512edfc747.png,quantity,2,0.96
+39512edfc747.png,diagnosis_code,E02.7,0.75
+4242f786c1f2.jpg,patient_name,"Turner, Leo",0.955
+4242f786c1f2.jpg,date_of_birth,07-03-1955,0.96
+4242f786c1f2.jpg,member_id,M718772671,0.69
+4242f786c1f2.jpg,payer,Harbor Life Plan,0.9633
+4242f786c1f2.jpg,practitioner,Dr. Farid Kowalski,0.96
+4242f786c1f2.jpg,order_date,06-06-2026,0.96
+4242f786c1f2.jpg,item,Walker,0.96
+4242f786c1f2.jpg,quantity,9,0.93
+4242f786c1f2.jpg,diagnosis_code,G95.1,0.86
+4cb734812de3.png,patient_name,Jamal Reed,0.96
+4cb734812de3.png,date_of_birth,03/05/1992,0.95
+4cb734812de3.png,member_id,,
+4cb734812de3.png,payer,Pinewood Benefit Trust,0.9567
+4cb734812de3.png,practitioner,Dr. Lillian Gupta,0.96
+4cb734812de3.png,order_date,02/27/2026,0.96
+4cb734812de3.png,item,CPAP device,0.955
+4cb734812de3.png,quantity,2,0.95
+4cb734812de3.png,diagnosis_code,E02.7,0.72
+5253a6865f44.jpg,patient_name,Maya Okafor,0.96
+5253a6865f44.jpg,date_of_birth,"Nov 07, 1994",0.96
+5253a6865f44.jpg,member_id,5130-17910,0.94
+5253a6865f44.jpg,payer,Red Mesa Health Partners,0.96
+5253a6865f44.jpg,practitioner,"Dev Gupta, MD",0.96
+5253a6865f44.jpg,order_date,"Oct 10, 2026",0.9633
+5253a6865f44.jpg,item,Hospital bed,0.96
+5253a6865f44.jpg,quantity,7,0.96
+5253a6865f44.jpg,diagnosis_code,Z09.32,0.9
+54aa5aa3153d.jpg,patient_name,Omar Khan,0.96
+54aa5aa3153d.jpg,date_of_birth,"Feb 27, 1968",0.96
+54aa5aa3153d.jpg,member_id,TFA-3265382,0.91
+54aa5aa3153d.jpg,payer,Lakeshore Community Plan,0.96
+54aa5aa3153d.jpg,practitioner,"Grace Diaz, MD",0.96
+54aa5aa3153d.jpg,order_date,"Oct 05, 2026",0.96
+54aa5aa3153d.jpg,item,Walker,0.96
+54aa5aa3153d.jpg,quantity,,
+54aa5aa3153d.jpg,diagnosis_code,G00.80,0.78
+553bab0ef332.png,patient_name,Jamal Hughes,0.91
+553bab0ef332.png,date_of_birth,11/23/1935,0.96
+553bab0ef332.png,member_id,M173739542,0.91
+553bab0ef332.png,payer,Bluestone Mutual,0.96
+553bab0ef332.png,practitioner,"Leo Owens, NP",0.9567
+553bab0ef332.png,order_date,09/12/2026,0.96
+553bab0ef332.png,item,Nebulizer,0.96
+553bab0ef332.png,quantity,7,0.96
+553bab0ef332.png,diagnosis_code,G45.87,0.88
+5bf5b9188180.png,patient_name,Harriet Young,0.95
+5bf5b9188180.png,date_of_birth,"Sep 21, 1974",0.9533
+5bf5b9188180.png,member_id,0547-96901,0.96
+5bf5b9188180.png,payer,Atlas Family Coverage,0.96
+5bf5b9188180.png,practitioner,Dr. Priya Brown,0.96
+5bf5b9188180.png,order_date,"Aug 09, 2026",0.96
+5bf5b9188180.png,item,Lightweight manual wheelchair,0.9567
+5bf5b9188180.png,quantity,1,0.95
+5bf5b9188180.png,diagnosis_code,M76.01,0.87
+5c332512908e.jpg,patient_name,Harriet Diaz,0.955
+5c332512908e.jpg,date_of_birth,05/28/1973,0.95
+5c332512908e.jpg,member_id,M607611299,0.91
+5c332512908e.jpg,payer,Atlas Family Coverage,0.96
+5c332512908e.jpg,practitioner,"Priya Nguyen, MD",0.9567
+5c332512908e.jpg,order_date,10/11/2026,0.96
+5c332512908e.jpg,item,Referral,0.95
+5c332512908e.jpg,quantity,3,0.96
+5c332512908e.jpg,diagnosis_code,N81.68,0.9
+600b51c614fd.png,patient_name,Tess Ito,0.955
+600b51c614fd.png,date_of_birth,"Feb 27, 1952",0.9467
+600b51c614fd.png,member_id,XVA-8261246,0.92
+600b51c614fd.png,payer,Lakeshore Community Plan,0.9533
+600b51c614fd.png,practitioner,"Grace Marchetti, MD",0.96
+600b51c614fd.png,order_date,"Apr 19, 2026",0.9467
+600b51c614fd.png,item,Heated humidifier,0.95
+600b51c614fd.png,quantity,2,0.96
+600b51c614fd.png,diagnosis_code,J29.7,0.89
+6831c9a2b474.png,patient_name,Dev Flores,0.96
+6831c9a2b474.png,date_of_birth,"May 25, 1951",0.9567
+6831c9a2b474.png,member_id,0126-97066,0.95
+6831c9a2b474.png,payer,,
+6831c9a2b474.png,practitioner,"Dev Okafor, NP",0.96
+6831c9a2b474.png,order_date,"May 28, 2026",0.9567
+6831c9a2b474.png,item,Lightweight manual wheelchair,0.9567
+6831c9a2b474.png,quantity,7,0.96
+6831c9a2b474.png,diagnosis_code,M81.9,0.81
+68a1d64291ec.jpg,patient_name,Elena Turner,0.96
+68a1d64291ec.jpg,date_of_birth,03/25/1951,0.96
+68a1d64291ec.jpg,member_id,M752337932,0.9
+68a1d64291ec.jpg,payer,Northfield Health,0.955
+68a1d64291ec.jpg,practitioner,Dr. Dev Miller,0.96
+68a1d64291ec.jpg,order_date,05/01/2026,0.96
+68a1d64291ec.jpg,item,Oxygen concentrator,0.96
+68a1d64291ec.jpg,quantity,10,0.96
+68a1d64291ec.jpg,diagnosis_code,N45.3,0.91
+73367a77da20.png,patient_name,Maya Okafor,0.95
+73367a77da20.png,date_of_birth,,
+73367a77da20.png,member_id,5130-17910,0.62
+73367a77da20.png,payer,Red Mesa Health Partners,0.925
+73367a77da20.png,practitioner,"Dev Gupta, MD",0.9533
+73367a77da20.png,order_date,"Oct 10, 2026",0.95
+73367a77da20.png,item,Hospital bed,0.96
+73367a77da20.png,quantity,7,0.94
+73367a77da20.png,diagnosis_code,Z09.32,0.22
+73a5aeee48e0.jpg,patient_name,Omar Hughes,0.96
+73a5aeee48e0.jpg,date_of_birth,02/28/1973,0.96
+73a5aeee48e0.jpg,member_id,M972644803,0.89
+73a5aeee48e0.jpg,payer,Lakeshore Community Plan,0.96
+73a5aeee48e0.jpg,practitioner,"Zoe Kowalski, NP",0.96
+73a5aeee48e0.jpg,order_date,07/20/2026,0.96
+73a5aeee48e0.jpg,item,Patient lift with sling,0.96
+73a5aeee48e0.jpg,quantity,10,0.96
+73a5aeee48e0.jpg,diagnosis_code,S51.36,0.91
+740ed6d540e4.png,patient_name,Maya Okafor,0.96
+740ed6d540e4.png,date_of_birth,"Nov 07, 1994",0.96
+740ed6d540e4.png,member_id,5130-17910,0.96
+740ed6d540e4.png,payer,Red Mesa Health Partners,0.96
+740ed6d540e4.png,practitioner,"Dev Gupta, MD",0.9567
+740ed6d540e4.png,order_date,"Oct 10, 2026",0.9533
+740ed6d540e4.png,item,Hospital bed,0.96
+740ed6d540e4.png,quantity,7,0.96
+740ed6d540e4.png,diagnosis_code,Z09.32,0.9
+74622ceb2dd8.png,patient_name,Jamal Hughes,0.96
+74622ceb2dd8.png,date_of_birth,11/23/1935,0.95
+74622ceb2dd8.png,member_id,M173739542,0.92
+74622ceb2dd8.png,payer,Bluestone Mutual,0.96
+74622ceb2dd8.png,practitioner,"Leo Owens, NP",0.96
+74622ceb2dd8.png,order_date,09/12/2026,0.96
+74622ceb2dd8.png,item,Nebulizer,0.95
+74622ceb2dd8.png,quantity,7,0.94
+74622ceb2dd8.png,diagnosis_code,G45.87,0.91
+765c5f4f9c19.png,patient_name,Hugo Marchetti,0.96
+765c5f4f9c19.png,date_of_birth,02/24/2001,0.96
+765c5f4f9c19.png,member_id,8901-16539,0.96
+765c5f4f9c19.png,payer,Silver Birch Senior Plan,0.91
+765c5f4f9c19.png,practitioner,"Dev Okafor, MD",0.96
+765c5f4f9c19.png,order_date,11/30/2026,0.96
+765c5f4f9c19.png,item,Oxygen concentrator,0.96
+765c5f4f9c19.png,quantity,6,0.93
+765c5f4f9c19.png,diagnosis_code,G95.6,0.77
+77e53a4b2239.png,patient_name,Ana Silva,0.945
+77e53a4b2239.png,date_of_birth,"Sep 30, 1973",0.9533
+77e53a4b2239.png,member_id,7611-28356,0.94
+77e53a4b2239.png,payer,Bluestone Mutual,0.955
+77e53a4b2239.png,practitioner,"Omar Adams, NP",0.96
+77e53a4b2239.png,order_date,"Jan 26, 2026",0.96
+77e53a4b2239.png,item,Standard wheelchair,0.95
+77e53a4b2239.png,quantity,3,0.97
+77e53a4b2239.png,diagnosis_code,Z63.22,0.9
+783c1f22ce83.jpg,patient_name,"Kowalski, Marcus",0.955
+783c1f22ce83.jpg,date_of_birth,08-27-1937,0.95
+783c1f22ce83.jpg,member_id,0143-43426,0.95
+783c1f22ce83.jpg,payer,Summit Valley Insurance,0.96
+783c1f22ce83.jpg,practitioner,"Omar Brown, MD",0.96
+783c1f22ce83.jpg,order_date,,
+783c1f22ce83.jpg,item,Oxygen concentrator,0.96
+783c1f22ce83.jpg,quantity,10,0.96
+783c1f22ce83.jpg,diagnosis_code,R26.70,0.91
+7ca0eecb7c1a.png,patient_name,Harriet Young,0.71
+7ca0eecb7c1a.png,date_of_birth,"Sep 21, 1974",0.96
+7ca0eecb7c1a.png,member_id,0547-96901,0.96
+7ca0eecb7c1a.png,payer,Auas Family Coverage,0.9433
+7ca0eecb7c1a.png,practitioner,Dr. Priya Brown,0.9567
+7ca0eecb7c1a.png,order_date,"Aug 09, 2026",0.9567
+7ca0eecb7c1a.png,item,Lightweight manual wheelchair,0.9467
+7ca0eecb7c1a.png,quantity,1,0.82
+7ca0eecb7c1a.png,diagnosis_code,M76.01,0.74
+7d1a9c1e4ebf.jpg,patient_name,"Diaz, Victor",0.955
+7d1a9c1e4ebf.jpg,date_of_birth,03-28-1956,0.96
+7d1a9c1e4ebf.jpg,member_id,M78 1643942,0.3
+7d1a9c1e4ebf.jpg,payer,Red Mesa Health Partners,0.96
+7d1a9c1e4ebf.jpg,practitioner,Dr. Dev Young,0.95
+7d1a9c1e4ebf.jpg,order_date,04-30-2026,0.96
+7d1a9c1e4ebf.jpg,item,Hospital bed,0.945
+7d1a9c1e4ebf.jpg,quantity,7,0.94
+7d1a9c1e4ebf.jpg,diagnosis_code,J82.5,0.91
+7d449126eb58.png,patient_name,"Turner, Leo",0.96
+7d449126eb58.png,date_of_birth,07-03-1955,0.96
+7d449126eb58.png,member_id,M718772671,0.92
+7d449126eb58.png,payer,Harbor Life Plan,0.96
+7d449126eb58.png,practitioner,Dr. Farid Kowalski,0.96
+7d449126eb58.png,order_date,06-06-2026,0.96
+7d449126eb58.png,item,Walker,0.96
+7d449126eb58.png,quantity,9,0.93
+7d449126eb58.png,diagnosis_code,G95.1,0.9
+81bb57a33eda.png,patient_name,Leo Turner,0.96
+81bb57a33eda.png,date_of_birth,10/03/1956,0.96
+81bb57a33eda.png,member_id,RKE-4738382,0.92
+81bb57a33eda.png,payer,Northfield Health,0.96
+81bb57a33eda.png,practitioner,Dr. Dev Hughes,0.96
+81bb57a33eda.png,order_date,09/02/2026,0.96
+81bb57a33eda.png,item,Pressure relief mattress,0.96
+81bb57a33eda.png,quantity,9,0.96
+81bb57a33eda.png,diagnosis_code,C82.4,0.89
+8386dcb3dcba.png,patient_name,Maya Whitfield,0.945
+8386dcb3dcba.png,date_of_birth,"Sep 01, 1955",0.9533
+8386dcb3dcba.png,member_id,M239112441,0.9
+8386dcb3dcba.png,payer,Lakeshore Community Plan,0.96
+8386dcb3dcba.png,practitioner,"Farid Whitfield, NP",0.9533
+8386dcb3dcba.png,order_date,,
+8386dcb3dcba.png,item,CPAP device,0.955
+8386dcb3dcba.png,quantity,7,0.96
+8386dcb3dcba.png,diagnosis_code,G12.9,0.91
+843b714105c0.png,patient_name,Grace Ito,0.935
+843b714105c0.png,date_of_birth,06/16/1945,0.95
+843b714105c0.png,member_id,2099-16237,0.96
+843b714105c0.png,payer,Summit Valley Insurance,0.8667
+843b714105c0.png,practitioner,"Quinn Reed, NP",0.9567
+843b714105c0.png,order_date,08/31/2026,0.72
+843b714105c0.png,item,Heated humidifier,0.955
+843b714105c0.png,quantity,5,0.96
+843b714105c0.png,diagnosis_code,E95.69,0.8
+84502de8efa7.jpg,patient_name,Maya Lindqvist,0.95
+84502de8efa7.jpg,date_of_birth,06/08/1979,0.96
+84502de8efa7.jpg,member_id,GHG-7763358,0.92
+84502de8efa7.jpg,payer,,
+84502de8efa7.jpg,practitioner,Dr. Ben Owens,0.96
+84502de8efa7.jpg,order_date,11/15/2026,0.96
+84502de8efa7.jpg,item,Heated humidifier,0.96
+84502de8efa7.jpg,quantity,12,0.96
+84502de8efa7.jpg,diagnosis_code,R66.9,0.92
+8847fefd5d17.jpg,patient_name,"Delacroix, Yusuf",0.96
+8847fefd5d17.jpg,date_of_birth,"Jul 08, 1954",0.95
+8847fefd5d17.jpg,member_id,3452-69290,0.96
+8847fefd5d17.jpg,payer,Copper River Mutual,0.96
+8847fefd5d17.jpg,practitioner,Dr. Yusuf Diaz,0.9533
+8847fefd5d17.jpg,order_date,"May 03, 2026",0.96
+8847fefd5d17.jpg,item,Heated humidifier,0.96
+8847fefd5d17.jpg,quantity,2,0.96
+8847fefd5d17.jpg,diagnosis_code,S94.93,0.96
+88c3952af750.jpg,patient_name,Jamal Reed,0.96
+88c3952af750.jpg,date_of_birth,03/05/1992,0.88
+88c3952af750.jpg,member_id,,
+88c3952af750.jpg,payer,Pinewood Benefit Trust,0.96
+88c3952af750.jpg,practitioner,Dr. Lillian Gupta,0.96
+88c3952af750.jpg,order_date,02/27/2026,0.55
+88c3952af750.jpg,item,CPAP device,0.955
+88c3952af750.jpg,quantity,2,0.96
+88c3952af750.jpg,diagnosis_code,E02.7,0.88
+89bc845707c7.png,patient_name,"Evans, Leo",0.96
+89bc845707c7.png,date_of_birth,"Apr 28, 1940",0.96
+89bc845707c7.png,member_id,M591257853,0.9
+89bc845707c7.png,payer,Silver Birch Senior Plan,0.96
+89bc845707c7.png,practitioner,"Uma Lopez, MD",0.9567
+89bc845707c7.png,order_date,"Mar 05, 2026",0.95
+89bc845707c7.png,item,Folding commode chair,0.96
+89bc845707c7.png,quantity,10,0.96
+89bc845707c7.png,diagnosis_code,J42.86,0.91
+8c3d4e6ed403.png,patient_name,"Delacroix, Yusuf",0.96
+8c3d4e6ed403.png,date_of_birth,"Jul 08, 1954",0.9533
+8c3d4e6ed403.png,member_id,3452-69290,0.96
+8c3d4e6ed403.png,payer,Copper River Mutual,0.96
+8c3d4e6ed403.png,practitioner,Dr. Yusuf Diaz,0.96
+8c3d4e6ed403.png,order_date,"May 03, 2026",0.96
+8c3d4e6ed403.png,item,Heated humidifier,0.96
+8c3d4e6ed403.png,quantity,2,0.97
+8c3d4e6ed403.png,diagnosis_code,S94.93,0.93
+8f3f55672e00.png,patient_name,Harriet Diaz,0.955
+8f3f55672e00.png,date_of_birth,05/28/1973,0.94
+8f3f55672e00.png,member_id,M607611299,0.68
+8f3f55672e00.png,payer,Atlas Family Coverage,0.9533
+8f3f55672e00.png,practitioner,"Priya Nguyen, MD",0.9567
+8f3f55672e00.png,order_date,10/11/2026,0.86
+8f3f55672e00.png,item,Referral,0.95
+8f3f55672e00.png,quantity,3,0.96
+8f3f55672e00.png,diagnosis_code,N81.68,0.9
+990f4f294955.jpg,patient_name,Hugo Marchetti,0.96
+990f4f294955.jpg,date_of_birth,02/24/2001,0.96
+990f4f294955.jpg,member_id,8901-16539,0.96
+990f4f294955.jpg,payer,Silver Birch Senior Plan,0.96
+990f4f294955.jpg,practitioner,"Dev Okafor, MD",0.96
+990f4f294955.jpg,order_date,11/30/2026,0.93
+990f4f294955.jpg,item,Oxygen concentrator,0.86
+990f4f294955.jpg,quantity,6,0.93
+990f4f294955.jpg,diagnosis_code,G95.6,0.9
+998a43321b85.jpg,patient_name,Harriet Young,0.96
+998a43321b85.jpg,date_of_birth,"Sep 21, 1974",0.9567
+998a43321b85.jpg,member_id,0547-96901,0.96
+998a43321b85.jpg,payer,Atlas Family Coverage,0.96
+998a43321b85.jpg,practitioner,Dr. Priya Brown,0.96
+998a43321b85.jpg,order_date,"Aug 09, 2026",0.96
+998a43321b85.jpg,item,Lightweight manual wheelchair,0.96
+998a43321b85.jpg,quantity,1,0.96
+998a43321b85.jpg,diagnosis_code,M76.01,0.89
+9ee5d524e145.jpg,patient_name,"Evans, Uma",0.96
+9ee5d524e145.jpg,date_of_birth,03-16-1987,0.96
+9ee5d524e145.jpg,member_id,0194-00732,0.95
+9ee5d524e145.jpg,payer,Pinewood Benefit Trust,0.9567
+9ee5d524e145.jpg,practitioner,"Victor Reed, MD",0.96
+9ee5d524e145.jpg,order_date,09-21-2026,0.96
+9ee5d524e145.jpg,item,Folding commode chair,0.95
+9ee5d524e145.jpg,quantity,4,0.96
+9ee5d524e145.jpg,diagnosis_code,I65.4,0.96
+a1cacb115511.png,patient_name,Ana Khan,0.96
+a1cacb115511.png,date_of_birth,06/17/1994,0.96
+a1cacb115511.png,member_id,8846-16496,0.96
+a1cacb115511.png,payer,Evergreen Assurance,0.955
+a1cacb115511.png,practitioner,"Lillian Adams, MD",0.96
+a1cacb115511.png,order_date,,
+a1cacb115511.png,item,Patient lift with sling,0.96
+a1cacb115511.png,quantity,8,0.96
+a1cacb115511.png,diagnosis_code,S02.5,0.92
+a7ee17003598.jpg,patient_name,Ana Khan,0.96
+a7ee17003598.jpg,date_of_birth,06/17/1994,0.96
+a7ee17003598.jpg,member_id,8846-16496,0.96
+a7ee17003598.jpg,payer,Evergreen Assurance,0.96
+a7ee17003598.jpg,practitioner,"Lillian Adams, MD",0.96
+a7ee17003598.jpg,order_date,,
+a7ee17003598.jpg,item,Patient lift with sling,0.96
+a7ee17003598.jpg,quantity,8,0.96
+a7ee17003598.jpg,diagnosis_code,S02.5,0.87
+ab8c789ab9a0.png,patient_name,Maya Whitfield,0.615
+ab8c789ab9a0.png,date_of_birth,,
+ab8c789ab9a0.png,member_id,M239112441,0.9
+ab8c789ab9a0.png,payer,Lakeshore Community Plan,0.9533
+ab8c789ab9a0.png,practitioner,"Farid Whitfield, NP",0.96
+ab8c789ab9a0.png,order_date,,
+ab8c789ab9a0.png,item,CPAP device,0.96
+ab8c789ab9a0.png,quantity,7,0.95
+ab8c789ab9a0.png,diagnosis_code,G12.9,0.88
+b07825484db7.png,patient_name,"Tumer, Leo,",0.82
+b07825484db7.png,date_of_birth,07-03-1955,0.84
+b07825484db7.png,member_id,M7 18772671,0.0
+b07825484db7.png,payer,Harbor Life Plan,0.93
+b07825484db7.png,practitioner,Dr. Farid Kowalski,0.9267
+b07825484db7.png,order_date,06 06 2026,0.9133
+b07825484db7.png,item,Walker,0.79
+b07825484db7.png,quantity,9,0.93
+b07825484db7.png,diagnosis_code,G95.1,0.07
+b3549c6f4fa4.jpg,patient_name,Dev Flores,0.96
+b3549c6f4fa4.jpg,date_of_birth,"May 25, 1951",0.9533
+b3549c6f4fa4.jpg,member_id,0126-97066,0.96
+b3549c6f4fa4.jpg,payer,,
+b3549c6f4fa4.jpg,practitioner,"Dev Okafor, NP",0.96
+b3549c6f4fa4.jpg,order_date,"May 28, 2026",0.96
+b3549c6f4fa4.jpg,item,Lightweight manual wheelchair,0.96
+b3549c6f4fa4.jpg,quantity,7,0.96
+b3549c6f4fa4.jpg,diagnosis_code,M81.9,0.87
+bcafc187f07f.png,patient_name,Harriet Diaz,0.96
+bcafc187f07f.png,date_of_birth,05/28/1973,0.96
+bcafc187f07f.png,member_id,M607611299,0.91
+bcafc187f07f.png,payer,Atlas Family Coverage,0.9567
+bcafc187f07f.png,practitioner,"Priya Nguyen, MD",0.9567
+bcafc187f07f.png,order_date,10/11/2026,0.95
+bcafc187f07f.png,item,Referral,0.96
+bcafc187f07f.png,quantity,3,0.96
+bcafc187f07f.png,diagnosis_code,N81.68,0.9
+bf5cd1d73e3a.png,patient_name,Omar Hughes,0.96
+bf5cd1d73e3a.png,date_of_birth,02/28/1973,0.96
+bf5cd1d73e3a.png,member_id,M972644803,0.9
+bf5cd1d73e3a.png,payer,Lakeshore Community Plan,0.9533
+bf5cd1d73e3a.png,practitioner,"Zoe Kowalski, NP",0.96
+bf5cd1d73e3a.png,order_date,07/20/2026,0.96
+bf5cd1d73e3a.png,item,Patient lift with sling,0.96
+bf5cd1d73e3a.png,quantity,10,0.96
+bf5cd1d73e3a.png,diagnosis_code,S51.36,0.89
+bfb54cf2aa28.png,patient_name,"Evans, Leo",0.96
+bfb54cf2aa28.png,date_of_birth,"Apr 28, 1940",0.9533
+bfb54cf2aa28.png,member_id,M591257853,0.92
+bfb54cf2aa28.png,payer,Silver Birch Senior Plan,0.96
+bfb54cf2aa28.png,practitioner,"Uma Lopez, MD",0.95
+bfb54cf2aa28.png,order_date,"Mar 05, 2026",0.96
+bfb54cf2aa28.png,item,Folding commode chair,0.9567
+bfb54cf2aa28.png,quantity,10,0.96
+bfb54cf2aa28.png,diagnosis_code,J42.86,0.27
+c26404ae013d.png,patient_name,Ana Khan,0.955
+c26404ae013d.png,date_of_birth,06/17/1994,0.95
+c26404ae013d.png,member_id,8846-16496,0.95
+c26404ae013d.png,payer,Evergreen Assurance,0.96
+c26404ae013d.png,practitioner,"Lillian Adams, MD",0.9533
+c26404ae013d.png,order_date,,
+c26404ae013d.png,item,Patient lift with sling,0.96
+c26404ae013d.png,quantity,8,0.96
+c26404ae013d.png,diagnosis_code,S02.5,0.84
+c8c538b82885.png,patient_name,"Evans, Uma",0.96
+c8c538b82885.png,date_of_birth,03-16-1987,0.96
+c8c538b82885.png,member_id,0194-00732,0.96
+c8c538b82885.png,payer,Pinewood Benefit Trust,0.96
+c8c538b82885.png,practitioner,"Victor Reed, MD",0.96
+c8c538b82885.png,order_date,09-21-2026,0.95
+c8c538b82885.png,item,Folding commode chair,0.9433
+c8c538b82885.png,quantity,4,0.96
+c8c538b82885.png,diagnosis_code,I65.4,0.95
+c9780515f2e5.png,patient_name,Elena Turner,0.96
+c9780515f2e5.png,date_of_birth,03/25/1951,0.95
+c9780515f2e5.png,member_id,M752337932,0.92
+c9780515f2e5.png,payer,Northfield Health,0.945
+c9780515f2e5.png,practitioner,Dr. Dev Miller,0.77
+c9780515f2e5.png,order_date,05/01/2026,0.96
+c9780515f2e5.png,item,,
+c9780515f2e5.png,quantity,10,0.95
+c9780515f2e5.png,diagnosis_code,N45,0.44
+cbd874d58abd.png,patient_name,Omar Khan,0.955
+cbd874d58abd.png,date_of_birth,"Feb 27, 1968",0.96
+cbd874d58abd.png,member_id,TFA-3265382,0.88
+cbd874d58abd.png,payer,takeshore Community Plan,0.9267
+cbd874d58abd.png,practitioner,"Grace Diaz, MD",0.9633
+cbd874d58abd.png,order_date,"Oct 05, 2026",0.9467
+cbd874d58abd.png,item,Walker,0.96
+cbd874d58abd.png,quantity,,
+cbd874d58abd.png,diagnosis_code,G00.80,0.36
+cc00057e3e11.png,patient_name,Grace Ito,0.93
+cc00057e3e11.png,date_of_birth,06/16/1945,0.96
+cc00057e3e11.png,member_id,2099-16237,0.96
+cc00057e3e11.png,payer,Summit Valley Insurance,0.9567
+cc00057e3e11.png,practitioner,"Quinn Reed, NP",0.96
+cc00057e3e11.png,order_date,08/31/2026,0.96
+cc00057e3e11.png,item,Heated humidifier,0.96
+cc00057e3e11.png,quantity,5,0.95
+cc00057e3e11.png,diagnosis_code,E95.69,0.91
+cc09a6bc79d6.png,patient_name,Maya Lindqvist,0.92
+cc09a6bc79d6.png,date_of_birth,06/08/1979,0.96
+cc09a6bc79d6.png,member_id,GHG-7763358,0.91
+cc09a6bc79d6.png,payer,,
+cc09a6bc79d6.png,practitioner,Or. Ben Owens,0.9533
+cc09a6bc79d6.png,order_date,11/15/2026,0.96
+cc09a6bc79d6.png,item,Heated humidifier,0.955
+cc09a6bc79d6.png,quantity,12,0.96
+cc09a6bc79d6.png,diagnosis_code,R66.9,0.92
+d2f9fd91694c.png,patient_name,"Diaz, Victor",0.96
+d2f9fd91694c.png,date_of_birth,03-28-1956,0.96
+d2f9fd91694c.png,member_id,M78 1643942,0.44
+d2f9fd91694c.png,payer,Red Mesa Health Partners,0.9575
+d2f9fd91694c.png,practitioner,Dr. Dev Young,0.96
+d2f9fd91694c.png,order_date,04-30-2026,0.96
+d2f9fd91694c.png,item,Hospital bed,0.96
+d2f9fd91694c.png,quantity,7,0.95
+d2f9fd91694c.png,diagnosis_code,J82.5,0.92
+da63643ba52d.png,patient_name,"Delacroix, Yusuf",0.96
+da63643ba52d.png,date_of_birth,"Jul 08, 1954",0.9133
+da63643ba52d.png,member_id,3452-69290,0.71
+da63643ba52d.png,payer,Copper River Mutual,0.9567
+da63643ba52d.png,practitioner,Dr. Yusuf Diaz,0.9433
+da63643ba52d.png,order_date,"May 03, 2026",0.8733
+da63643ba52d.png,item,Heated humidifier,0.955
+da63643ba52d.png,quantity,,
+da63643ba52d.png,diagnosis_code,S94.93,0.93
+da77fea290de.png,patient_name,Victor Lopez,0.96
+da77fea290de.png,date_of_birth,"Apr 20, 1983",0.95
+da77fea290de.png,member_id,,
+da77fea290de.png,payer,Evergreen Assurance,0.955
+da77fea290de.png,practitioner,Dr. Wendy Adams,0.9567
+da77fea290de.png,order_date,"Apr 17, 2026",0.92
+da77fea290de.png,item,Walker,0.96
+da77fea290de.png,quantity,,
+da77fea290de.png,diagnosis_code,M07.15,0.87
+dbfd03b1a792.png,patient_name,Omar Hughes,0.955
+dbfd03b1a792.png,date_of_birth,02/28/1973,0.96
+dbfd03b1a792.png,member_id,M972644803,0.65
+dbfd03b1a792.png,payer,Lakeshore Community Plan,0.96
+dbfd03b1a792.png,practitioner,"Zoe Kowalski, NP",0.96
+dbfd03b1a792.png,order_date,07/20/2026,0.96
+dbfd03b1a792.png,item,Patient lift with sling,0.955
+dbfd03b1a792.png,quantity,10,0.96
+dbfd03b1a792.png,diagnosis_code,S51.36,0.95
+dfeaa5ead245.jpg,patient_name,Grace Ito,0.85
+dfeaa5ead245.jpg,date_of_birth,06/16/1945,0.96
+dfeaa5ead245.jpg,member_id,2099-16237,0.96
+dfeaa5ead245.jpg,payer,Summit Valley Insurance,0.96
+dfeaa5ead245.jpg,practitioner,"Quinn Reed, NP",0.9533
+dfeaa5ead245.jpg,order_date,08/31/2026,0.96
+dfeaa5ead245.jpg,item,Heated humidifier,0.96
+dfeaa5ead245.jpg,quantity,5,0.96
+dfeaa5ead245.jpg,diagnosis_code,E95.69,0.92
+e281923cf0d2.png,patient_name,Victor Lopez,0.96
+e281923cf0d2.png,date_of_birth,"Apr 20, 1983",0.95
+e281923cf0d2.png,member_id,,
+e281923cf0d2.png,payer,Evergreen Assurance,0.96
+e281923cf0d2.png,practitioner,Dr. Wendy Adams,0.9533
+e281923cf0d2.png,order_date,"Apr 17, 2026",0.96
+e281923cf0d2.png,item,Walker,0.96
+e281923cf0d2.png,quantity,5,0.94
+e281923cf0d2.png,diagnosis_code,M07.15,0.68
+e321e162adf4.png,patient_name,Elena Turner,0.96
+e321e162adf4.png,date_of_birth,03/25/1951,0.95
+e321e162adf4.png,member_id,M752337932,0.91
+e321e162adf4.png,payer,Northfield Health,0.96
+e321e162adf4.png,practitioner,Dr. Dev Miller,0.96
+e321e162adf4.png,order_date,05/01/2026,0.96
+e321e162adf4.png,item,Oxygen concentrator,0.955
+e321e162adf4.png,quantity,10,0.96
+e321e162adf4.png,diagnosis_code,N45.3,0.9
+e5469e5d9497.png,patient_name,Ana Silva,0.96
+e5469e5d9497.png,date_of_birth,"Sep 30, 1973",0.9533
+e5469e5d9497.png,member_id,7611-28356,0.96
+e5469e5d9497.png,payer,Bluestone Mutual,0.96
+e5469e5d9497.png,practitioner,"Omar Adams, NP",0.9567
+e5469e5d9497.png,order_date,"Jan 26, 2026",0.9567
+e5469e5d9497.png,item,Standard wheelchair,0.92
+e5469e5d9497.png,quantity,3,0.96
+e5469e5d9497.png,diagnosis_code,Z63.22,0.49
+ec95b0f7a10d.jpg,patient_name,Tess Ito,0.96
+ec95b0f7a10d.jpg,date_of_birth,"Feb 27, 1952",0.9533
+ec95b0f7a10d.jpg,member_id,XVA-8261246,0.92
+ec95b0f7a10d.jpg,payer,Lakeshore Community Plan,0.96
+ec95b0f7a10d.jpg,practitioner,"Grace Marchetti, MD",0.96
+ec95b0f7a10d.jpg,order_date,"Apr 19, 2026",0.96
+ec95b0f7a10d.jpg,item,Heated humidifier,0.955
+ec95b0f7a10d.jpg,quantity,2,0.96
+ec95b0f7a10d.jpg,diagnosis_code,J29.7,0.83
+ef59dde2014d.png,patient_name,"Evans, Uma",0.95
+ef59dde2014d.png,date_of_birth,03-16-1987,0.96
+ef59dde2014d.png,member_id,0194-00732,0.96
+ef59dde2014d.png,payer,Pinewood Benefit Trust,0.9533
+ef59dde2014d.png,practitioner,"Victor Reed, MD",0.9567
+ef59dde2014d.png,order_date,09-21-2026,0.95
+ef59dde2014d.png,item,Folding commode chair,0.9567
+ef59dde2014d.png,quantity,4,0.96
+ef59dde2014d.png,diagnosis_code,I65.4,0.95
+f20c9a9d3d5e.jpg,patient_name,Jamal Hughes,0.96
+f20c9a9d3d5e.jpg,date_of_birth,11/23/1935,0.96
+f20c9a9d3d5e.jpg,member_id,M173739542,0.88
+f20c9a9d3d5e.jpg,payer,Bluestone Mutual,0.96
+f20c9a9d3d5e.jpg,practitioner,"Leo Owens, NP",0.96
+f20c9a9d3d5e.jpg,order_date,09/12/2026,0.96
+f20c9a9d3d5e.jpg,item,Nebulizer,0.96
+f20c9a9d3d5e.jpg,quantity,7,0.96
+f20c9a9d3d5e.jpg,diagnosis_code,G45.87,0.91
+f711ca8a79a1.png,patient_name,Dev Flores,0.96
+f711ca8a79a1.png,date_of_birth,"May 25, 1951",0.96
+f711ca8a79a1.png,member_id,0126-97066,0.95
+f711ca8a79a1.png,payer,,
+f711ca8a79a1.png,practitioner,"Dev Okafor, NP",0.9533
+f711ca8a79a1.png,order_date,"May 28, 2026",0.96
+f711ca8a79a1.png,item,Lightweight manual wheelchair,0.96
+f711ca8a79a1.png,quantity,7,0.96
+f711ca8a79a1.png,diagnosis_code,M81.9,0.89
+f72388a32f75.png,patient_name,Tess Ito,0.96
+f72388a32f75.png,date_of_birth,,
+f72388a32f75.png,member_id,XVA -8261246,0.83
+f72388a32f75.png,payer,Lakeshore Community Plan,0.9533
+f72388a32f75.png,practitioner,"Grace Marchetti, MD",0.9333
+f72388a32f75.png,order_date,"Apr 19, 2026",0.95
+f72388a32f75.png,item,Heated humidifier,0.95
+f72388a32f75.png,quantity,2,0.96
+f72388a32f75.png,diagnosis_code,J29.7,0.3
+f77cfac5ada3.jpg,patient_name,Victor Lopez,0.96
+f77cfac5ada3.jpg,date_of_birth,"Apr 20, 1983",0.9567
+f77cfac5ada3.jpg,member_id,,
+f77cfac5ada3.jpg,payer,Evergreen Assurance,0.96
+f77cfac5ada3.jpg,practitioner,Dr. Wendy Adams,0.96
+f77cfac5ada3.jpg,order_date,"Apr 17, 2026",0.96
+f77cfac5ada3.jpg,item,Walker,0.96
+f77cfac5ada3.jpg,quantity,5,0.96
+f77cfac5ada3.jpg,diagnosis_code,M00.7,0.39

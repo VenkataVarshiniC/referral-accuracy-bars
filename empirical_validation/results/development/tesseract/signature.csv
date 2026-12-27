@@ -1,0 +1,7 @@
+condition,truth,signature,images
+clean,signed,signed,12
+clean,unsigned,unsigned,12
+moderate,signed,signed,12
+moderate,unsigned,unsigned,12
+poor,signed,signed,12
+poor,unsigned,unsigned,12
