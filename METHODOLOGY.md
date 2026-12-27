@@ -1,5 +1,7 @@
 # Methodology
 
+This page explains the cost model, which the study calls Version 2. Its accuracies are assumed. [The extraction test](empirical_validation/REPORT.md) measured accuracy instead, for one small pipeline on fictional forms, and has its own methods and limits.
+
 ## Cost of one mistake
 
 **First version**, kept so the original 30 costs can be reproduced:
@@ -176,7 +178,7 @@ They break even at a **$70** denial cost. At $118, B is better ($11.90 against $
 - The cost of running separate bars is not estimated. The model only shows the most it could be.
 
 **Structure**
-- Real field accuracy won't follow these patterns, and it changes over time and by scan quality.
+- Real field accuracy won't follow these patterns, and it changes over time and by scan quality. In the extraction test, accuracy was 95% on familiar layouts and 49% on new ones, far from the 90% to 99.9% assumed here.
 - Real systems may automate some documents for a field and not others. This model can't show that.
 - Every field appears once per referral, so the ranking is cost per mistake, not total cost.
 - Proving a field meets a bar takes many checks. That cost is not in the policy comparison.

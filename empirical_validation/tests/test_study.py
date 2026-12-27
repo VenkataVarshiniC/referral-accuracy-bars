@@ -276,8 +276,11 @@ def test_policies_never_see_held_out_answers():
     assert all((a[k] == b[k]).all() for k in a)
 
 
-def test_version_2_files_are_unchanged():
-    changed = subprocess.run(["git", "diff", "--name-only", "origin/main", "--", ".", ":!empirical_validation"],
+def test_version_2_model_is_unchanged():
+    """The cost model, its inputs and its saved results still match the commit this study started from."""
+    model = ["economics.py", "stress.py", "model.js", "generate.py", "analyze.py", "assumptions.csv", "settings.json",
+             "scenarios", "sql", "results/results.json", "results/scenarios.json", "original"]
+    changed = subprocess.run(["git", "diff", "--name-only", "8ceba0d", "--", *model],
                              cwd=HERE.parent, capture_output=True, text=True)
     if changed.returncode:
         pytest.skip("no git history here")

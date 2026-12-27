@@ -132,7 +132,7 @@ python -m pytest -q tests   # 42 tests; the browser check needs Node.js
 
 | File | What it holds |
 |---|---|
-| `METHODOLOGY.md` | Formulas, assumptions, stress tests and limits |
+| `METHODOLOGY.md` | The cost model's formulas, assumptions, stress tests and limits |
 | `scenarios/` | Baseline, optimistic and pessimistic inputs, plus the stress-test settings |
 | `economics.py` | Costs, ranking and bar choice |
 | `stress.py` | Sensitivity tests and tipping points |
@@ -141,7 +141,7 @@ python -m pytest -q tests   # 42 tests; the browser check needs Node.js
 | `assumptions.csv`, `settings.json`, `generate.py`, `analyze.py`, `sql/` | The first version's inputs and code, unchanged |
 | `study_summary.py`, `results/extraction_study.json`, `images/` | The extraction test's figures and two example forms, copied for the dashboard |
 | `empirical_validation/` | The extraction test, with its own setup steps and tests |
-| `original/` | A frozen copy of the first version's page, README, code and results |
+| `original/` | Version 1: a frozen copy of the first page, README, code and results |
 | `tests/` | 17 original tests, plus 25 for the revised model and dashboard |
 
 ## Main limits

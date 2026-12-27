@@ -1,6 +1,6 @@
 # Empirical validation
 
-Tests Version 2's automation advice against the mistakes of a real extraction pipeline. Read [REPORT.md](REPORT.md) for the findings and [PREREGISTRATION.md](PREREGISTRATION.md) for the rules set in advance. Version 2 in the parent folder is unchanged.
+Tests Version 2's automation advice against the mistakes of a real extraction pipeline. Read [REPORT.md](REPORT.md) for the findings and [PREREGISTRATION.md](PREREGISTRATION.md) for the rules set in advance. Version 2 is the cost model in the parent folder, and this study didn't change it. For a short summary of the whole project, see the [main README](../README.md).
 
 Everything on the forms is fictional. Dollar figures are simulations. Findings describe the simple extraction pipeline tested here. This project is not affiliated with Tennr.
 
@@ -23,7 +23,7 @@ python explore.py                           # follow-up written after seeing the
 python sensitivity.py                       # post hoc review of the hypothesis tests
 python funsd.py                             # optional: downloads FUNSD, which has its own license
 python charts.py
-python -m pytest -q tests                   # from the parent folder, `pytest tests` runs the original 40
+python -m pytest -q tests                   # from the parent folder, `pytest tests` runs the cost model's 42
 ```
 
 I rebuilt everything from a fresh copy in a new Python environment on the same system. Predictions, results and charts matched exactly for both engines. Only processing times differed. Another version may read some characters differently.
